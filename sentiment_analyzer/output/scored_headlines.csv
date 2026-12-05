@@ -1,0 +1,497 @@
+date,ticker,headline,sentiment
+2025-12-08,DEMO,DEMO to present at industry conference,0.0
+2025-12-09,DEMO,DEMO misses revenue estimates,-1.0
+2025-12-10,DEMO,DEMO misses revenue estimates,-1.0
+2025-12-11,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2025-12-11,DEMO,DEMO raises dividend and announces buyback,1.0
+2025-12-12,DEMO,DEMO schedules quarterly results call,0.0
+2025-12-12,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2025-12-15,DEMO,DEMO shares surge on record sales,1.0
+2025-12-15,DEMO,DEMO schedules quarterly results call,0.0
+2025-12-15,DEMO,DEMO shares surge on record sales,1.0
+2025-12-16,DEMO,DEMO faces lawsuit over product recall,-1.0
+2025-12-16,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2025-12-17,DEMO,DEMO shares surge on record sales,1.0
+2025-12-18,DEMO,DEMO schedules quarterly results call,0.0
+2025-12-19,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2025-12-22,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2025-12-22,DEMO,DEMO wins regulatory approval for new product,1.0
+2025-12-22,DEMO,DEMO shares surge on record sales,1.0
+2025-12-23,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2025-12-23,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2025-12-23,DEMO,DEMO names new board member,0.0
+2025-12-24,DEMO,DEMO shares surge on record sales,1.0
+2025-12-24,DEMO,DEMO wins regulatory approval for new product,1.0
+2025-12-25,DEMO,DEMO shares surge on record sales,1.0
+2025-12-26,DEMO,DEMO raises dividend and announces buyback,1.0
+2025-12-29,DEMO,DEMO announces layoffs as sales decline,-1.0
+2025-12-30,DEMO,Regulators open probe into DEMO,-1.0
+2025-12-30,DEMO,DEMO names new board member,0.0
+2025-12-30,DEMO,DEMO to present at industry conference,0.0
+2025-12-31,DEMO,DEMO announces layoffs as sales decline,-1.0
+2025-12-31,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-01-01,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-01-01,DEMO,DEMO to present at industry conference,0.0
+2026-01-02,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-01-05,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-01-05,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-01-06,DEMO,DEMO shares surge on record sales,1.0
+2026-01-06,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-01-07,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-01-08,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-01-09,DEMO,DEMO misses revenue estimates,-1.0
+2026-01-09,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-01-12,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-01-12,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-01-12,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-01-13,DEMO,DEMO to present at industry conference,0.0
+2026-01-13,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-01-14,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-01-14,DEMO,DEMO beats earnings expectations,1.0
+2026-01-15,DEMO,DEMO misses revenue estimates,-1.0
+2026-01-15,DEMO,DEMO schedules quarterly results call,0.0
+2026-01-15,DEMO,DEMO misses revenue estimates,-1.0
+2026-01-16,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-01-16,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-01-16,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-01-19,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-01-19,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-01-20,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-01-20,DEMO,DEMO beats earnings expectations,1.0
+2026-01-20,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-01-21,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-01-21,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-01-21,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-01-22,DEMO,DEMO shares surge on record sales,1.0
+2026-01-23,DEMO,DEMO names new board member,0.0
+2026-01-23,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-01-26,DEMO,DEMO schedules quarterly results call,0.0
+2026-01-26,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-01-27,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-01-28,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-01-29,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-01-30,DEMO,DEMO names new board member,0.0
+2026-02-02,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-02-03,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-02-03,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-02-03,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-02-04,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-02-05,DEMO,Regulators open probe into DEMO,-1.0
+2026-02-06,DEMO,DEMO beats earnings expectations,1.0
+2026-02-06,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-02-09,DEMO,Regulators open probe into DEMO,-1.0
+2026-02-09,DEMO,Regulators open probe into DEMO,-1.0
+2026-02-09,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-02-10,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-02-10,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-02-11,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-02-11,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-02-12,DEMO,DEMO misses revenue estimates,-1.0
+2026-02-12,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-02-12,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-02-13,DEMO,DEMO to present at industry conference,0.0
+2026-02-16,DEMO,DEMO beats earnings expectations,1.0
+2026-02-16,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-02-16,DEMO,DEMO shares surge on record sales,1.0
+2026-02-17,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-02-17,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-02-18,DEMO,DEMO to present at industry conference,0.0
+2026-02-18,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-02-19,DEMO,DEMO misses revenue estimates,-1.0
+2026-02-19,DEMO,Regulators open probe into DEMO,-1.0
+2026-02-20,DEMO,DEMO shares surge on record sales,1.0
+2026-02-23,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-02-23,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-02-23,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-02-24,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-02-24,DEMO,DEMO beats earnings expectations,1.0
+2026-02-25,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-02-25,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-02-26,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-02-26,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-02-27,DEMO,DEMO shares surge on record sales,1.0
+2026-02-27,DEMO,DEMO to present at industry conference,0.0
+2026-02-27,DEMO,DEMO schedules quarterly results call,0.0
+2026-03-02,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-03-03,DEMO,DEMO names new board member,0.0
+2026-03-03,DEMO,DEMO to present at industry conference,0.0
+2026-03-04,DEMO,DEMO schedules quarterly results call,0.0
+2026-03-04,DEMO,DEMO to present at industry conference,0.0
+2026-03-05,DEMO,DEMO misses revenue estimates,-1.0
+2026-03-05,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-03-06,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-03-09,DEMO,DEMO shares surge on record sales,1.0
+2026-03-10,DEMO,DEMO schedules quarterly results call,0.0
+2026-03-10,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-03-11,DEMO,DEMO schedules quarterly results call,0.0
+2026-03-11,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-03-12,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-03-12,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-03-13,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-03-13,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-03-13,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-03-16,DEMO,DEMO misses revenue estimates,-1.0
+2026-03-16,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-03-16,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-03-17,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-03-17,DEMO,DEMO names new board member,0.0
+2026-03-18,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-03-18,DEMO,DEMO names new board member,0.0
+2026-03-19,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-03-20,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-03-20,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-03-23,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-03-23,DEMO,DEMO schedules quarterly results call,0.0
+2026-03-24,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-03-24,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-03-25,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-03-25,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-03-26,DEMO,Regulators open probe into DEMO,-1.0
+2026-03-26,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-03-27,DEMO,DEMO shares surge on record sales,1.0
+2026-03-27,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-03-30,DEMO,DEMO to present at industry conference,0.0
+2026-03-31,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-03-31,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-03-31,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-04-01,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-04-01,DEMO,DEMO schedules quarterly results call,0.0
+2026-04-02,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-04-02,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-04-02,DEMO,DEMO shares surge on record sales,1.0
+2026-04-03,DEMO,DEMO names new board member,0.0
+2026-04-03,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-04-06,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-04-06,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-04-06,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-04-07,DEMO,DEMO shares surge on record sales,1.0
+2026-04-08,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-04-09,DEMO,DEMO schedules quarterly results call,0.0
+2026-04-09,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-04-10,DEMO,DEMO names new board member,0.0
+2026-04-13,DEMO,DEMO beats earnings expectations,1.0
+2026-04-14,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-04-14,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-04-14,DEMO,DEMO shares surge on record sales,1.0
+2026-04-15,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-04-15,DEMO,DEMO to present at industry conference,0.0
+2026-04-16,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-04-17,DEMO,DEMO names new board member,0.0
+2026-04-17,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-04-20,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-04-21,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-04-21,DEMO,DEMO names new board member,0.0
+2026-04-21,DEMO,DEMO shares surge on record sales,1.0
+2026-04-22,DEMO,DEMO beats earnings expectations,1.0
+2026-04-22,DEMO,DEMO beats earnings expectations,1.0
+2026-04-22,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-04-23,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-04-23,DEMO,DEMO beats earnings expectations,1.0
+2026-04-24,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-04-27,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-04-27,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-04-28,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-04-28,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-04-29,DEMO,DEMO names new board member,0.0
+2026-04-29,DEMO,DEMO beats earnings expectations,1.0
+2026-04-30,DEMO,DEMO names new board member,0.0
+2026-05-01,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-05-01,DEMO,DEMO schedules quarterly results call,0.0
+2026-05-04,DEMO,DEMO misses revenue estimates,-1.0
+2026-05-04,DEMO,DEMO misses revenue estimates,-1.0
+2026-05-05,DEMO,DEMO beats earnings expectations,1.0
+2026-05-05,DEMO,DEMO misses revenue estimates,-1.0
+2026-05-05,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-05-06,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-05-06,DEMO,DEMO misses revenue estimates,-1.0
+2026-05-06,DEMO,DEMO shares surge on record sales,1.0
+2026-05-07,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-05-08,DEMO,Regulators open probe into DEMO,-1.0
+2026-05-08,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-05-08,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-05-11,DEMO,DEMO to present at industry conference,0.0
+2026-05-11,DEMO,DEMO schedules quarterly results call,0.0
+2026-05-12,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-05-12,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-05-12,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-05-13,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-05-14,DEMO,DEMO shares surge on record sales,1.0
+2026-05-15,DEMO,DEMO to present at industry conference,0.0
+2026-05-15,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-05-15,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-05-18,DEMO,DEMO shares surge on record sales,1.0
+2026-05-18,DEMO,DEMO shares surge on record sales,1.0
+2026-05-18,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-05-19,DEMO,DEMO names new board member,0.0
+2026-05-19,DEMO,DEMO beats earnings expectations,1.0
+2026-05-19,DEMO,DEMO to present at industry conference,0.0
+2026-05-20,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-05-20,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-05-21,DEMO,DEMO beats earnings expectations,1.0
+2026-05-21,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-05-21,DEMO,DEMO to present at industry conference,0.0
+2026-05-22,DEMO,DEMO shares surge on record sales,1.0
+2026-05-22,DEMO,DEMO beats earnings expectations,1.0
+2026-05-25,DEMO,Regulators open probe into DEMO,-1.0
+2026-05-26,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-05-27,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-05-27,DEMO,Regulators open probe into DEMO,-1.0
+2026-05-27,DEMO,DEMO names new board member,0.0
+2026-05-28,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-05-28,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-05-28,DEMO,DEMO shares surge on record sales,1.0
+2026-05-29,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-05-29,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-05-29,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-06-01,DEMO,DEMO to present at industry conference,0.0
+2026-06-01,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-06-01,DEMO,DEMO misses revenue estimates,-1.0
+2026-06-02,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-06-02,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-06-03,DEMO,DEMO shares surge on record sales,1.0
+2026-06-03,DEMO,DEMO to present at industry conference,0.0
+2026-06-04,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-06-04,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-06-04,DEMO,DEMO to present at industry conference,0.0
+2026-06-05,DEMO,DEMO beats earnings expectations,1.0
+2026-06-05,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-06-08,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-06-09,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-06-10,DEMO,DEMO shares surge on record sales,1.0
+2026-06-10,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-06-11,DEMO,DEMO beats earnings expectations,1.0
+2026-06-11,DEMO,DEMO to present at industry conference,0.0
+2026-06-12,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-06-12,DEMO,DEMO beats earnings expectations,1.0
+2026-06-12,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-06-15,DEMO,DEMO names new board member,0.0
+2026-06-16,DEMO,Regulators open probe into DEMO,-1.0
+2026-06-16,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-06-17,DEMO,DEMO shares surge on record sales,1.0
+2026-06-18,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-06-18,DEMO,DEMO shares surge on record sales,1.0
+2026-06-19,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-06-22,DEMO,DEMO misses revenue estimates,-1.0
+2026-06-22,DEMO,DEMO misses revenue estimates,-1.0
+2026-06-23,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-06-24,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-06-25,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-06-25,DEMO,DEMO misses revenue estimates,-1.0
+2026-06-26,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-06-26,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-06-29,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-06-29,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-06-29,DEMO,DEMO schedules quarterly results call,0.0
+2026-06-30,DEMO,DEMO misses revenue estimates,-1.0
+2026-06-30,DEMO,DEMO to present at industry conference,0.0
+2026-07-01,DEMO,DEMO beats earnings expectations,1.0
+2026-07-01,DEMO,DEMO to present at industry conference,0.0
+2026-07-02,DEMO,DEMO to present at industry conference,0.0
+2026-07-02,DEMO,Regulators open probe into DEMO,-1.0
+2026-07-02,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-07-03,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-07-06,DEMO,DEMO names new board member,0.0
+2026-07-07,DEMO,DEMO beats earnings expectations,1.0
+2026-07-08,DEMO,DEMO names new board member,0.0
+2026-07-08,DEMO,DEMO shares surge on record sales,1.0
+2026-07-08,DEMO,DEMO misses revenue estimates,-1.0
+2026-07-09,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-07-09,DEMO,DEMO beats earnings expectations,1.0
+2026-07-10,DEMO,Regulators open probe into DEMO,-1.0
+2026-07-10,DEMO,DEMO to present at industry conference,0.0
+2026-07-10,DEMO,Regulators open probe into DEMO,-1.0
+2026-07-13,DEMO,DEMO schedules quarterly results call,0.0
+2026-07-14,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-07-14,DEMO,DEMO shares surge on record sales,1.0
+2026-07-14,DEMO,DEMO beats earnings expectations,1.0
+2026-07-15,DEMO,DEMO beats earnings expectations,1.0
+2026-07-16,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-07-16,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-07-16,DEMO,Regulators open probe into DEMO,-1.0
+2026-07-17,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-07-17,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-07-17,DEMO,DEMO misses revenue estimates,-1.0
+2026-07-20,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-07-20,DEMO,DEMO beats earnings expectations,1.0
+2026-07-21,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-07-22,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-07-22,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-07-23,DEMO,DEMO to present at industry conference,0.0
+2026-07-24,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-07-24,DEMO,DEMO to present at industry conference,0.0
+2026-07-24,DEMO,DEMO schedules quarterly results call,0.0
+2026-07-27,DEMO,DEMO beats earnings expectations,1.0
+2026-07-27,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-07-28,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-07-28,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-07-29,DEMO,DEMO misses revenue estimates,-1.0
+2026-07-29,DEMO,Regulators open probe into DEMO,-1.0
+2026-07-29,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-07-30,DEMO,DEMO beats earnings expectations,1.0
+2026-07-30,DEMO,DEMO names new board member,0.0
+2026-07-31,DEMO,Regulators open probe into DEMO,-1.0
+2026-07-31,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-07-31,DEMO,DEMO shares surge on record sales,1.0
+2026-08-03,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-08-04,DEMO,DEMO to present at industry conference,0.0
+2026-08-04,DEMO,DEMO to present at industry conference,0.0
+2026-08-04,DEMO,DEMO names new board member,0.0
+2026-08-05,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-08-06,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-08-06,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-08-06,DEMO,DEMO to present at industry conference,0.0
+2026-08-07,DEMO,DEMO beats earnings expectations,1.0
+2026-08-10,DEMO,DEMO shares surge on record sales,1.0
+2026-08-11,DEMO,DEMO to present at industry conference,0.0
+2026-08-11,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-08-12,DEMO,DEMO names new board member,0.0
+2026-08-12,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-08-13,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-08-13,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-08-14,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-08-17,DEMO,DEMO misses revenue estimates,-1.0
+2026-08-17,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-08-18,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-08-18,DEMO,DEMO misses revenue estimates,-1.0
+2026-08-19,DEMO,DEMO schedules quarterly results call,0.0
+2026-08-19,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-08-19,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-08-20,DEMO,DEMO names new board member,0.0
+2026-08-21,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-08-21,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-08-21,DEMO,DEMO misses revenue estimates,-1.0
+2026-08-24,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-08-25,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-08-25,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-08-25,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-08-26,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-08-27,DEMO,DEMO schedules quarterly results call,0.0
+2026-08-27,DEMO,DEMO beats earnings expectations,1.0
+2026-08-27,DEMO,DEMO beats earnings expectations,1.0
+2026-08-28,DEMO,DEMO to present at industry conference,0.0
+2026-08-28,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-08-31,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-08-31,DEMO,DEMO shares surge on record sales,1.0
+2026-09-01,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-09-01,DEMO,Regulators open probe into DEMO,-1.0
+2026-09-01,DEMO,DEMO to present at industry conference,0.0
+2026-09-02,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-09-02,DEMO,DEMO names new board member,0.0
+2026-09-03,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-09-03,DEMO,Regulators open probe into DEMO,-1.0
+2026-09-04,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-09-07,DEMO,DEMO schedules quarterly results call,0.0
+2026-09-08,DEMO,DEMO schedules quarterly results call,0.0
+2026-09-08,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-09-08,DEMO,DEMO schedules quarterly results call,0.0
+2026-09-09,DEMO,DEMO beats earnings expectations,1.0
+2026-09-09,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-09-09,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-09-10,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-09-10,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-09-11,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-09-14,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-09-14,DEMO,DEMO shares surge on record sales,1.0
+2026-09-14,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-09-15,DEMO,DEMO to present at industry conference,0.0
+2026-09-15,DEMO,DEMO names new board member,0.0
+2026-09-15,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-09-16,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-09-17,DEMO,DEMO beats earnings expectations,1.0
+2026-09-17,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-09-17,DEMO,DEMO to present at industry conference,0.0
+2026-09-18,DEMO,Regulators open probe into DEMO,-1.0
+2026-09-18,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-09-18,DEMO,DEMO schedules quarterly results call,0.0
+2026-09-21,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-09-21,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-09-21,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-09-22,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-09-23,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-09-23,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-09-24,DEMO,DEMO to present at industry conference,0.0
+2026-09-24,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-09-24,DEMO,DEMO schedules quarterly results call,0.0
+2026-09-25,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-09-25,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-09-25,DEMO,DEMO misses revenue estimates,-1.0
+2026-09-28,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-09-29,DEMO,DEMO misses revenue estimates,-1.0
+2026-09-29,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-09-29,DEMO,DEMO shares surge on record sales,1.0
+2026-09-30,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-09-30,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-09-30,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-10-01,DEMO,DEMO schedules quarterly results call,0.0
+2026-10-02,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-10-02,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-10-05,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-10-05,DEMO,Regulators open probe into DEMO,-1.0
+2026-10-06,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-10-07,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-10-08,DEMO,DEMO beats earnings expectations,1.0
+2026-10-08,DEMO,DEMO beats earnings expectations,1.0
+2026-10-08,DEMO,DEMO to present at industry conference,0.0
+2026-10-09,DEMO,Regulators open probe into DEMO,-1.0
+2026-10-12,DEMO,DEMO schedules quarterly results call,0.0
+2026-10-12,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-10-12,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-10-13,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-10-13,DEMO,DEMO beats earnings expectations,1.0
+2026-10-14,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-10-14,DEMO,DEMO to present at industry conference,0.0
+2026-10-15,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-10-15,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-10-16,DEMO,DEMO schedules quarterly results call,0.0
+2026-10-16,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-10-16,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-10-19,DEMO,DEMO beats earnings expectations,1.0
+2026-10-19,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-10-20,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-10-20,DEMO,Regulators open probe into DEMO,-1.0
+2026-10-21,DEMO,DEMO names new board member,0.0
+2026-10-21,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-10-22,DEMO,DEMO schedules quarterly results call,0.0
+2026-10-23,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-10-26,DEMO,DEMO beats earnings expectations,1.0
+2026-10-26,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-10-27,DEMO,DEMO schedules quarterly results call,0.0
+2026-10-27,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-10-28,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-10-29,DEMO,DEMO beats earnings expectations,1.0
+2026-10-30,DEMO,DEMO beats earnings expectations,1.0
+2026-10-30,DEMO,DEMO shares surge on record sales,1.0
+2026-11-02,DEMO,DEMO beats earnings expectations,1.0
+2026-11-02,DEMO,DEMO beats earnings expectations,1.0
+2026-11-02,DEMO,DEMO to present at industry conference,0.0
+2026-11-03,DEMO,DEMO misses revenue estimates,-1.0
+2026-11-03,DEMO,DEMO beats earnings expectations,1.0
+2026-11-03,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-11-04,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-11-04,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-11-05,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-11-05,DEMO,DEMO shares surge on record sales,1.0
+2026-11-05,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-11-06,DEMO,DEMO names new board member,0.0
+2026-11-09,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-11-09,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-11-10,DEMO,Analysts upgrade DEMO after strong quarter,1.0
+2026-11-10,DEMO,DEMO wins regulatory approval for new product,1.0
+2026-11-11,DEMO,"DEMO expands partnership, growth outlook robust",1.0
+2026-11-11,DEMO,DEMO beats earnings expectations,1.0
+2026-11-12,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-11-12,DEMO,DEMO schedules quarterly results call,0.0
+2026-11-12,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-11-13,DEMO,DEMO raises dividend and announces buyback,1.0
+2026-11-13,DEMO,DEMO shares plunge after profit warning,-0.3333333333333333
+2026-11-16,DEMO,Regulators open probe into DEMO,-1.0
+2026-11-16,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-11-16,DEMO,Analysts downgrade DEMO on weak demand,-1.0
+2026-11-17,DEMO,Regulators open probe into DEMO,-1.0
+2026-11-18,DEMO,DEMO shares surge on record sales,1.0
+2026-11-18,DEMO,DEMO shares surge on record sales,1.0
+2026-11-18,DEMO,DEMO names new board member,0.0
+2026-11-19,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-11-19,DEMO,DEMO announces layoffs as sales decline,-1.0
+2026-11-19,DEMO,DEMO faces lawsuit over product recall,-1.0
+2026-11-20,DEMO,Regulators open probe into DEMO,-1.0

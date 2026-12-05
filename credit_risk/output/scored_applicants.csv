@@ -1,0 +1,2501 @@
+age,income,loan_amount,credit_history_years,late_payments,employment,purpose,debt_to_income,prob_default,credit_score,decision,actual_default
+44,103400.0,39100.0,22,1,self-employed,medical,0.403,0.348,429,decline,1
+26,65600.0,39000.0,4,0,employed,debt consolidation,0.34,0.3703,422,decline,1
+42,42200.0,22900.0,21,1,employed,home,0.073,0.1311,520,approve,0
+44,59800.0,28100.0,24,0,employed,home,0.292,0.1344,518,approve,0
+42,27700.0,8000.0,18,0,employed,debt consolidation,0.109,0.1212,527,approve,0
+42,35200.0,13700.0,17,1,employed,medical,0.329,0.2801,452,decline,0
+62,41800.0,35100.0,42,0,employed,debt consolidation,0.196,0.1105,534,approve,0
+46,,5200.0,18,0,employed,medical,0.322,0.1068,537,approve,0
+53,75700.0,38000.0,33,0,employed,education,0.162,0.0787,561,approve,0
+54,55600.0,21500.0,29,1,employed,debt consolidation,0.087,0.0666,574,approve,0
+21,39500.0,21100.0,0,0,employed,medical,0.193,0.2949,447,decline,0
+47,57900.0,5100.0,23,3,employed,medical,0.195,0.1506,509,approve,0
+25,50800.0,18600.0,5,1,employed,home,0.201,0.2253,473,approve,0
+64,59800.0,21000.0,35,2,employed,car,0.407,0.1872,490,approve,0
+62,32600.0,29500.0,34,0,employed,medical,0.281,0.2986,445,decline,1
+51,40300.0,9500.0,28,3,employed,debt consolidation,0.116,0.1358,517,approve,0
+32,80600.0,3400.0,9,2,employed,car,0.293,0.1799,493,approve,0
+23,53600.0,11400.0,0,0,employed,debt consolidation,0.284,0.2118,479,approve,0
+53,54500.0,31500.0,27,0,employed,medical,0.068,0.1826,492,approve,1
+49,98400.0,31400.0,23,1,employed,car,0.107,0.1521,508,approve,0
+44,57000.0,5600.0,19,0,employed,medical,0.277,0.1059,538,approve,0
+42,74100.0,31700.0,19,1,employed,debt consolidation,0.13,0.1787,494,approve,0
+68,23000.0,15100.0,48,0,self-employed,medical,0.018,0.1341,518,approve,0
+62,53100.0,22400.0,38,1,self-employed,home,0.149,0.0927,548,approve,0
+53,18900.0,8300.0,28,0,self-employed,home,0.348,0.2253,473,approve,1
+25,155800.0,4500.0,2,0,unemployed,debt consolidation,0.469,0.3531,428,decline,1
+63,49700.0,6300.0,37,3,employed,education,0.243,0.1372,517,approve,0
+52,47300.0,11700.0,27,1,employed,education,0.405,0.2069,481,approve,0
+41,74100.0,22600.0,20,2,employed,home,0.228,0.2106,479,approve,1
+37,53800.0,7700.0,16,0,employed,car,0.13,0.0605,582,approve,0
+30,69300.0,32200.0,2,1,self-employed,medical,0.321,0.4573,396,decline,0
+42,67700.0,34500.0,15,0,self-employed,home,0.195,0.193,487,approve,1
+24,104400.0,3100.0,0,1,employed,debt consolidation,0.514,0.2846,450,decline,0
+35,51300.0,35200.0,12,1,employed,debt consolidation,0.338,0.3147,440,decline,1
+64,17500.0,32200.0,38,1,employed,home,0.113,0.4828,389,decline,0
+38,39600.0,36800.0,16,1,self-employed,home,0.187,0.3247,437,decline,1
+31,61700.0,22300.0,8,1,employed,car,0.129,0.1269,523,approve,0
+24,61300.0,1200.0,0,1,self-employed,home,0.314,0.2257,473,approve,1
+26,62400.0,7800.0,0,1,self-employed,medical,0.279,0.2638,458,decline,0
+40,69200.0,11600.0,12,1,employed,education,0.235,0.1873,490,approve,0
+42,24900.0,26500.0,17,0,employed,home,0.392,0.3785,420,decline,0
+53,65700.0,12800.0,28,1,unemployed,car,0.32,0.1941,487,approve,0
+64,56300.0,23400.0,38,0,self-employed,debt consolidation,0.067,0.1094,535,approve,1
+53,89700.0,12700.0,26,0,employed,home,0.06,0.0359,621,approve,0
+50,51200.0,11900.0,26,0,employed,education,0.092,0.0549,589,approve,0
+55,117000.0,6200.0,28,0,employed,home,0.206,0.0758,564,approve,0
+61,27800.0,38700.0,37,1,employed,education,0.212,0.4163,408,decline,0
+67,79500.0,4400.0,40,0,self-employed,car,0.345,0.0852,555,approve,0
+50,11100.0,35700.0,21,1,employed,medical,0.206,0.666,334,decline,1
+30,77100.0,27400.0,7,0,employed,home,0.132,0.1365,517,approve,0
+69,63700.0,35100.0,48,0,employed,medical,0.064,0.1447,512,approve,0
+29,33600.0,17900.0,3,0,employed,car,0.238,0.2705,455,decline,0
+27,41100.0,34800.0,1,0,employed,medical,0.412,0.5752,362,decline,0
+46,87000.0,11700.0,26,0,unemployed,home,0.112,0.1238,525,approve,1
+42,52300.0,10400.0,16,1,employed,car,0.196,0.1487,510,approve,0
+42,88500.0,28200.0,16,0,employed,education,0.458,0.2777,453,decline,0
+49,26200.0,1600.0,20,1,self-employed,home,0.174,0.1634,502,approve,0
+38,28800.0,34500.0,10,0,employed,car,0.131,0.4744,391,decline,1
+39,126400.0,2600.0,12,2,employed,home,0.071,0.137,517,approve,0
+22,51800.0,35200.0,2,2,self-employed,car,0.332,0.5106,381,decline,1
+62,40200.0,17000.0,38,0,employed,car,0.595,0.1161,530,approve,0
+38,64700.0,36200.0,10,1,employed,debt consolidation,0.028,0.2318,470,approve,1
+38,108100.0,10100.0,18,0,employed,car,0.166,0.0611,581,approve,0
+22,117000.0,34300.0,0,0,employed,education,0.082,0.2357,469,approve,0
+51,66500.0,4300.0,23,1,self-employed,car,0.134,0.0854,555,approve,0
+26,80200.0,28200.0,0,0,self-employed,home,0.148,0.3049,443,decline,0
+29,31700.0,39500.0,6,0,employed,medical,0.339,0.5759,362,decline,1
+67,39200.0,32200.0,38,1,employed,car,0.231,0.2164,477,approve,0
+59,45100.0,36500.0,36,1,employed,car,0.137,0.1503,509,approve,0
+41,48900.0,15900.0,14,0,employed,education,0.153,0.0847,556,approve,0
+52,41700.0,11900.0,28,0,employed,car,0.232,0.0789,561,approve,0
+65,43200.0,18200.0,42,0,unemployed,car,0.307,0.1966,485,approve,0
+60,23800.0,14400.0,37,1,employed,debt consolidation,0.184,0.0951,546,approve,1
+65,68100.0,33600.0,40,2,employed,education,0.317,0.2503,463,decline,0
+44,54100.0,18400.0,21,0,employed,education,0.142,0.0711,569,approve,0
+50,42200.0,35900.0,21,1,employed,debt consolidation,0.391,0.3761,420,decline,0
+45,20800.0,11500.0,22,1,unemployed,medical,0.259,0.4336,403,decline,1
+50,20500.0,18100.0,30,2,employed,home,0.135,0.2997,445,decline,0
+31,39400.0,4300.0,11,1,employed,home,0.375,0.2552,461,decline,0
+57,42500.0,10900.0,34,2,employed,home,0.184,0.095,546,approve,0
+64,,32100.0,35,0,employed,medical,0.386,0.2988,445,decline,0
+32,60300.0,35200.0,12,1,employed,car,0.075,0.2184,476,approve,0
+55,26100.0,29100.0,35,1,employed,home,0.376,0.5107,381,decline,1
+66,24200.0,5200.0,45,1,employed,medical,0.386,0.1631,502,approve,0
+56,51700.0,16000.0,30,0,employed,car,0.24,0.0911,550,approve,0
+55,25400.0,38300.0,33,1,employed,education,0.204,0.5465,370,decline,1
+28,40100.0,25000.0,3,0,employed,car,0.138,0.2638,458,decline,1
+57,52700.0,3400.0,37,0,self-employed,car,0.237,0.0616,580,approve,0
+28,51800.0,36000.0,1,2,employed,medical,0.09,0.4566,396,decline,0
+56,,23800.0,28,0,self-employed,debt consolidation,0.243,0.1709,498,approve,0
+34,48200.0,22300.0,12,0,employed,home,0.16,0.1221,526,approve,0
+55,65900.0,30500.0,28,0,employed,debt consolidation,0.076,0.1249,524,approve,0
+44,53300.0,21700.0,24,0,employed,education,0.285,0.1378,516,approve,0
+62,36200.0,37100.0,38,1,employed,medical,0.281,0.3383,432,decline,0
+62,33100.0,4000.0,34,0,employed,home,0.296,0.0435,607,approve,0
+68,46300.0,21300.0,48,1,employed,car,0.2,0.0672,574,approve,0
+29,,22500.0,5,2,unemployed,debt consolidation,0.308,0.4686,393,decline,1
+66,63800.0,20200.0,41,1,employed,medical,0.205,0.0606,582,approve,0
+58,77400.0,31200.0,36,0,unemployed,medical,0.2,0.2001,484,approve,0
+42,48100.0,30100.0,15,2,employed,car,0.166,0.3123,441,decline,1
+59,25900.0,22700.0,36,0,employed,home,0.446,0.1865,490,approve,0
+22,75500.0,9100.0,0,0,employed,education,0.175,0.118,529,approve,0
+64,31100.0,38600.0,41,1,unemployed,education,0.541,0.4412,401,decline,0
+25,44500.0,15600.0,0,0,self-employed,home,0.168,0.2148,477,approve,0
+57,51900.0,38700.0,33,0,employed,medical,0.21,0.2094,480,approve,0
+43,36200.0,34800.0,18,0,employed,medical,0.095,0.2263,473,approve,0
+49,70300.0,2800.0,24,1,employed,medical,0.141,0.0699,571,approve,0
+63,59000.0,8700.0,34,0,employed,car,0.303,0.0507,595,approve,0
+42,45600.0,33500.0,18,0,employed,car,0.019,0.1178,529,approve,0
+24,87300.0,32100.0,4,0,employed,education,0.126,0.1696,498,approve,1
+69,77600.0,27500.0,47,0,self-employed,debt consolidation,0.232,0.1245,525,approve,0
+39,27900.0,36000.0,19,1,employed,debt consolidation,0.241,0.5206,378,decline,1
+62,56100.0,23300.0,34,0,employed,medical,0.231,0.1165,530,approve,0
+32,29700.0,3600.0,4,0,employed,home,0.289,0.2197,475,approve,1
+59,62200.0,23000.0,39,0,unemployed,car,0.3,0.1598,504,approve,0
+25,62900.0,27600.0,0,0,employed,home,0.241,0.2166,477,approve,0
+51,74500.0,12700.0,25,0,employed,medical,0.077,0.0526,592,approve,0
+32,44100.0,28500.0,10,1,employed,education,0.118,0.3392,432,decline,0
+57,97600.0,28000.0,37,1,employed,home,0.171,0.105,538,approve,0
+38,26600.0,13200.0,17,0,employed,debt consolidation,0.139,0.1311,520,approve,0
+26,59200.0,7200.0,0,0,employed,home,0.119,0.1084,536,approve,1
+55,107400.0,10700.0,32,1,employed,home,0.189,0.0645,577,approve,0
+56,44900.0,30100.0,35,0,self-employed,home,0.261,0.171,498,approve,0
+42,79800.0,34100.0,21,0,employed,education,0.254,0.1286,522,approve,1
+28,63300.0,2200.0,7,2,self-employed,car,0.166,0.1817,492,approve,1
+42,37900.0,16800.0,21,0,employed,car,0.094,0.138,516,approve,0
+62,49600.0,23200.0,37,1,self-employed,home,0.175,0.1001,542,approve,0
+54,82200.0,2700.0,28,0,employed,car,0.333,0.0826,558,approve,0
+21,84700.0,19300.0,0,0,employed,car,0.338,0.2032,482,approve,1
+56,,39100.0,36,0,employed,medical,0.165,0.2236,474,approve,0
+35,75700.0,8900.0,14,2,employed,debt consolidation,0.303,0.204,482,approve,0
+50,25400.0,19600.0,30,1,self-employed,car,0.152,0.2183,476,approve,0
+23,72000.0,3500.0,0,0,employed,car,0.084,0.0741,566,approve,0
+43,54600.0,8100.0,22,1,self-employed,education,0.292,0.1723,497,approve,0
+61,28700.0,16800.0,37,0,self-employed,education,0.139,0.1195,528,approve,0
+35,48200.0,25000.0,15,0,employed,education,0.117,0.1191,528,approve,0
+55,40500.0,27100.0,28,1,employed,home,0.182,0.1282,522,approve,0
+68,71100.0,39900.0,41,0,employed,education,0.334,0.174,496,approve,0
+66,42900.0,20100.0,38,0,self-employed,car,0.416,0.1434,513,approve,0
+64,35100.0,39300.0,36,0,employed,debt consolidation,0.179,0.1989,484,approve,0
+68,54700.0,30300.0,42,2,employed,car,0.05,0.2015,483,approve,1
+45,29200.0,30300.0,18,2,employed,home,0.337,0.5266,376,decline,0
+31,49100.0,14900.0,11,1,employed,home,0.104,0.1672,500,approve,0
+21,22700.0,9300.0,0,0,employed,car,0.228,0.2828,451,decline,0
+62,51400.0,38000.0,34,0,employed,debt consolidation,0.232,0.1653,501,approve,0
+50,37100.0,33500.0,25,0,employed,home,0.34,0.2758,454,decline,0
+26,102100.0,2700.0,5,0,self-employed,car,0.32,0.1502,509,approve,0
+32,32800.0,33700.0,6,1,employed,debt consolidation,0.055,0.3658,424,decline,0
+37,31100.0,18100.0,12,0,employed,debt consolidation,0.157,0.1683,499,approve,0
+51,19500.0,17100.0,28,0,employed,home,0.15,0.1769,495,approve,1
+65,72600.0,24000.0,37,1,employed,debt consolidation,0.081,0.1016,541,approve,0
+25,76300.0,19000.0,0,0,self-employed,medical,0.136,0.2048,482,approve,0
+29,41900.0,14900.0,6,0,employed,medical,0.288,0.2279,472,approve,0
+57,29500.0,37800.0,36,0,self-employed,medical,0.286,0.3727,421,decline,1
+63,43100.0,33400.0,37,0,employed,medical,0.142,0.2207,475,approve,1
+47,59100.0,28800.0,24,1,employed,education,0.083,0.1339,519,approve,0
+69,68300.0,24000.0,49,0,employed,home,0.223,0.0655,576,approve,0
+37,92600.0,38600.0,17,0,employed,home,0.014,0.1471,511,approve,0
+66,31300.0,12600.0,45,1,unemployed,debt consolidation,0.356,0.2172,476,approve,0
+59,46500.0,11800.0,38,1,employed,home,0.12,0.0224,656,approve,0
+29,37200.0,14600.0,7,0,employed,car,0.374,0.2459,465,approve,0
+67,116700.0,30800.0,43,0,self-employed,car,0.49,0.2337,470,approve,0
+54,72300.0,13600.0,27,0,employed,debt consolidation,0.175,0.04,613,approve,0
+38,28300.0,16900.0,11,1,self-employed,car,0.18,0.291,448,decline,0
+33,35500.0,35900.0,8,0,employed,medical,0.263,0.4763,391,decline,0
+50,104300.0,15500.0,27,0,employed,education,0.122,0.0567,587,approve,0
+65,40300.0,30500.0,45,0,employed,debt consolidation,0.108,0.1213,527,approve,0
+37,181800.0,17800.0,8,1,employed,education,0.241,0.2154,477,approve,0
+57,88200.0,17400.0,32,1,employed,car,0.481,0.2007,484,approve,0
+61,104600.0,3000.0,34,1,employed,home,0.303,0.0827,557,approve,0
+66,52700.0,39100.0,39,0,employed,car,0.108,0.1222,526,approve,0
+63,30400.0,23300.0,36,0,employed,car,0.076,0.0977,544,approve,0
+60,28900.0,25400.0,37,0,employed,medical,0.217,0.177,495,approve,0
+41,40400.0,8500.0,16,1,employed,home,0.16,0.1187,528,approve,0
+36,48400.0,23400.0,13,1,employed,debt consolidation,0.204,0.1738,496,approve,0
+21,52300.0,18000.0,0,0,self-employed,education,0.098,0.1754,496,approve,0
+27,57500.0,17000.0,4,1,employed,medical,0.221,0.2229,474,approve,0
+38,28800.0,17000.0,13,0,employed,debt consolidation,0.31,0.21,479,approve,0
+42,68900.0,13300.0,19,1,employed,home,0.395,0.2339,469,approve,0
+59,81800.0,11200.0,30,1,employed,medical,0.301,0.0943,547,approve,0
+50,54500.0,26700.0,29,0,employed,home,0.325,0.1116,534,approve,0
+30,74200.0,30700.0,7,0,employed,debt consolidation,0.092,0.1724,497,approve,0
+51,76900.0,8200.0,24,0,employed,medical,0.315,0.0792,561,approve,0
+35,83400.0,36200.0,15,1,employed,education,0.536,0.3703,422,decline,0
+57,42300.0,15500.0,29,1,employed,home,0.146,0.0545,590,approve,0
+39,55400.0,28700.0,13,0,employed,home,0.121,0.1452,512,approve,0
+21,38800.0,21600.0,0,0,employed,debt consolidation,0.148,0.2201,475,approve,0
+48,,24100.0,24,0,employed,debt consolidation,0.045,0.0832,557,approve,0
+21,39500.0,38400.0,0,2,self-employed,education,0.263,0.5991,355,decline,1
+66,37700.0,27600.0,45,0,employed,debt consolidation,0.139,0.1006,542,approve,0
+25,49300.0,8600.0,0,2,employed,car,0.287,0.2961,446,decline,0
+56,28800.0,1200.0,36,2,self-employed,car,0.265,0.1797,493,approve,0
+52,37700.0,9100.0,29,0,employed,debt consolidation,0.205,0.0573,586,approve,0
+48,59800.0,22300.0,25,0,self-employed,car,0.496,0.2382,468,approve,0
+64,38000.0,20900.0,43,0,employed,education,0.278,0.0709,569,approve,0
+45,40200.0,39500.0,18,1,self-employed,medical,0.274,0.3602,425,decline,0
+21,,26000.0,0,2,employed,home,0.305,0.3672,423,decline,1
+57,44300.0,17700.0,37,1,self-employed,education,0.453,0.2033,482,approve,0
+63,118300.0,32800.0,42,2,employed,medical,0.263,0.2949,447,decline,0
+52,62700.0,27400.0,29,1,employed,medical,0.268,0.1952,486,approve,0
+28,70400.0,37300.0,4,1,employed,home,0.297,0.3475,429,decline,0
+25,35300.0,12800.0,0,0,employed,medical,0.082,0.1957,486,approve,0
+33,73700.0,31400.0,7,2,employed,education,0.269,0.345,430,decline,1
+25,52500.0,5900.0,0,0,employed,education,0.305,0.2117,479,approve,1
+35,17600.0,27400.0,6,0,employed,education,0.353,0.562,366,decline,1
+28,47300.0,15500.0,2,0,employed,home,0.317,0.2501,463,decline,0
+51,43700.0,7100.0,27,1,self-employed,education,0.009,0.1017,541,approve,0
+30,61100.0,24300.0,5,2,employed,home,0.118,0.2371,468,approve,0
+53,50300.0,36700.0,28,0,employed,car,0.26,0.1512,508,approve,0
+25,66700.0,18300.0,1,1,self-employed,debt consolidation,0.305,0.2921,448,decline,0
+63,39500.0,37700.0,38,0,employed,education,0.156,0.1408,514,approve,0
+40,38300.0,27600.0,16,1,self-employed,debt consolidation,0.504,0.4124,409,decline,0
+61,84000.0,14900.0,35,0,employed,car,0.253,0.0712,569,approve,0
+66,73200.0,23500.0,42,0,employed,car,0.415,0.0959,546,approve,1
+28,64800.0,25100.0,3,1,employed,debt consolidation,0.655,0.3907,416,decline,1
+34,64100.0,27100.0,7,0,employed,car,0.188,0.1531,507,approve,0
+39,48400.0,30800.0,14,0,employed,medical,0.251,0.2229,474,approve,1
+55,39300.0,17000.0,26,1,employed,education,0.091,0.0794,561,approve,0
+30,34300.0,25400.0,8,0,employed,car,0.13,0.2789,452,decline,0
+44,49500.0,7000.0,23,0,employed,car,0.103,0.0629,579,approve,0
+57,62300.0,7600.0,35,0,self-employed,debt consolidation,0.121,0.044,606,approve,0
+54,32200.0,15100.0,30,0,employed,education,0.247,0.0887,552,approve,0
+64,34000.0,35400.0,35,1,employed,home,0.286,0.2987,445,decline,1
+35,107000.0,7300.0,13,1,employed,education,0.277,0.1498,509,approve,0
+59,36600.0,20800.0,31,0,employed,car,0.18,0.0697,571,approve,0
+32,87100.0,5000.0,9,1,self-employed,education,0.132,0.1111,534,approve,0
+63,,17200.0,34,1,employed,medical,0.183,0.0982,544,approve,0
+23,,34900.0,0,0,employed,debt consolidation,0.061,0.3193,439,decline,0
+57,71400.0,2300.0,29,0,employed,medical,0.112,0.0405,612,approve,0
+45,104200.0,7500.0,24,0,employed,debt consolidation,0.314,0.1525,508,approve,0
+66,73500.0,39400.0,37,3,unemployed,car,0.161,0.2979,446,decline,1
+67,39700.0,17700.0,45,0,employed,debt consolidation,0.25,0.0741,566,approve,0
+54,28200.0,36900.0,32,0,employed,medical,0.245,0.4064,411,decline,1
+55,124900.0,2800.0,28,0,employed,home,0.386,0.1195,528,approve,0
+26,26700.0,17100.0,2,0,employed,home,0.25,0.4113,410,decline,0
+51,64300.0,29400.0,30,0,employed,medical,0.008,0.1542,507,approve,0
+68,74000.0,39000.0,43,0,employed,medical,0.28,0.1734,497,approve,0
+62,32400.0,14400.0,38,1,employed,home,0.416,0.0971,545,approve,0
+25,49000.0,20500.0,0,1,self-employed,debt consolidation,0.247,0.3362,433,decline,0
+55,20800.0,5200.0,30,0,employed,medical,0.325,0.1668,500,approve,0
+31,20500.0,19800.0,3,0,unemployed,car,0.361,0.5681,364,decline,1
+64,146600.0,30900.0,35,0,employed,car,0.285,0.1219,526,approve,0
+53,107100.0,29000.0,30,0,self-employed,medical,0.477,0.2831,451,decline,0
+62,59500.0,27500.0,39,0,employed,medical,0.233,0.1081,536,approve,0
+45,41400.0,39200.0,19,2,employed,medical,0.19,0.429,405,decline,1
+67,188500.0,5400.0,42,0,self-employed,medical,0.155,0.0596,583,approve,0
+39,71300.0,6000.0,19,0,employed,medical,0.216,0.1129,533,approve,0
+29,81700.0,22500.0,2,2,unemployed,education,0.364,0.441,401,decline,1
+27,31600.0,14600.0,2,1,employed,education,0.042,0.2549,461,decline,0
+57,40800.0,26700.0,31,0,self-employed,education,0.08,0.1328,519,approve,1
+27,47200.0,31400.0,1,1,employed,medical,0.092,0.3859,417,decline,0
+63,44000.0,21900.0,41,0,employed,car,0.139,0.0467,601,approve,0
+54,38300.0,20000.0,29,1,employed,medical,0.349,0.1612,503,approve,0
+33,27500.0,34800.0,8,0,employed,debt consolidation,0.291,0.6445,341,decline,0
+30,129200.0,14100.0,5,1,employed,medical,0.396,0.2893,449,decline,1
+48,111300.0,9300.0,19,0,employed,home,0.514,0.1796,494,approve,0
+40,21900.0,7600.0,19,0,employed,home,0.174,0.1587,504,approve,0
+35,69700.0,34100.0,9,0,employed,education,0.134,0.2219,474,approve,0
+64,61500.0,33800.0,42,2,self-employed,medical,0.292,0.3192,439,decline,1
+24,21700.0,23600.0,0,0,self-employed,education,0.119,0.451,398,decline,0
+65,45000.0,32700.0,42,0,employed,home,0.136,0.1013,541,approve,0
+52,80800.0,11300.0,23,1,employed,car,0.27,0.1425,513,approve,0
+41,34000.0,28000.0,13,1,employed,debt consolidation,0.123,0.2619,459,decline,0
+66,49200.0,11500.0,43,0,employed,medical,0.096,0.0442,606,approve,0
+52,86100.0,5400.0,32,0,employed,medical,0.412,0.1024,541,approve,0
+47,32000.0,11300.0,18,0,employed,debt consolidation,0.199,0.0914,550,approve,0
+66,75800.0,37200.0,42,0,self-employed,car,0.102,0.0949,547,approve,0
+26,97000.0,34400.0,0,1,employed,medical,0.274,0.4145,409,decline,1
+34,21600.0,30300.0,6,1,employed,debt consolidation,0.511,0.6966,324,decline,1
+41,126800.0,13100.0,18,0,self-employed,education,0.068,0.0879,553,approve,0
+67,48300.0,39800.0,47,0,employed,medical,0.187,0.2405,467,approve,0
+49,25100.0,4100.0,27,0,employed,car,0.539,0.201,483,approve,0
+24,75100.0,1100.0,0,1,employed,debt consolidation,0.218,0.1232,525,approve,1
+40,61500.0,16400.0,20,1,employed,education,0.121,0.1282,522,approve,0
+23,14100.0,6000.0,0,0,self-employed,medical,0.331,0.4115,410,decline,1
+42,35300.0,33100.0,19,0,unemployed,education,0.276,0.344,430,decline,1
+24,77200.0,32300.0,1,1,self-employed,home,0.137,0.3302,435,decline,1
+40,56400.0,18100.0,18,1,employed,car,0.25,0.2137,478,approve,0
+59,40300.0,6500.0,39,0,employed,car,0.314,0.057,586,approve,0
+60,29200.0,5200.0,39,1,self-employed,home,0.463,0.1896,489,approve,0
+63,,38800.0,40,0,employed,medical,0.363,0.2621,459,decline,1
+27,19500.0,25400.0,4,1,employed,education,0.153,0.5206,378,decline,0
+31,30700.0,19100.0,11,1,employed,education,0.193,0.3023,444,decline,0
+40,43500.0,29800.0,14,0,employed,medical,0.13,0.2389,467,approve,0
+61,24500.0,11300.0,40,1,employed,medical,0.161,0.1057,538,approve,0
+22,34700.0,29500.0,0,0,self-employed,car,0.252,0.493,386,decline,0
+34,26500.0,14700.0,9,0,employed,education,0.114,0.1857,491,approve,0
+63,66600.0,32400.0,41,2,employed,car,0.423,0.3202,438,decline,1
+48,74200.0,34300.0,26,0,employed,car,0.061,0.0895,551,approve,0
+26,72300.0,3000.0,2,0,employed,car,0.19,0.1127,533,approve,0
+47,55100.0,4900.0,19,1,self-employed,home,0.015,0.0616,580,approve,1
+23,35800.0,16300.0,0,2,employed,car,0.294,0.3901,416,decline,0
+25,126000.0,29700.0,0,1,employed,debt consolidation,0.167,0.261,459,decline,1
+33,38300.0,8600.0,7,0,employed,debt consolidation,0.223,0.1438,513,approve,0
+38,79700.0,24400.0,14,1,employed,home,0.219,0.1581,505,approve,0
+22,79100.0,7400.0,0,1,employed,education,0.161,0.1446,512,approve,0
+36,54600.0,38200.0,12,1,employed,debt consolidation,0.341,0.3068,443,decline,1
+69,16600.0,35000.0,43,0,employed,debt consolidation,0.326,0.438,402,decline,0
+30,36400.0,7100.0,6,2,employed,education,0.246,0.2834,451,decline,0
+46,26900.0,25400.0,20,0,employed,medical,0.086,0.2694,456,decline,0
+24,30200.0,10000.0,0,0,self-employed,home,0.041,0.2607,459,decline,1
+34,39700.0,25800.0,11,1,employed,medical,0.179,0.361,425,decline,0
+53,31000.0,36700.0,25,1,employed,home,0.141,0.2837,451,decline,0
+37,24400.0,36800.0,8,1,employed,home,0.353,0.7019,322,decline,1
+40,41800.0,27400.0,11,1,unemployed,home,0.094,0.3371,433,decline,0
+25,49000.0,14500.0,0,1,employed,education,0.214,0.2346,469,approve,1
+60,24600.0,4200.0,38,0,employed,car,0.28,0.0691,572,approve,0
+35,62600.0,1100.0,13,1,employed,car,0.145,0.0626,579,approve,1
+59,67500.0,31000.0,32,0,unemployed,debt consolidation,0.167,0.1714,498,approve,0
+61,38600.0,25600.0,38,1,self-employed,debt consolidation,0.109,0.144,513,approve,0
+39,,2400.0,18,1,employed,home,0.187,0.0907,550,approve,0
+51,58600.0,4400.0,26,0,employed,home,0.43,0.1199,528,approve,0
+47,25300.0,29300.0,24,0,employed,education,0.283,0.4982,384,decline,0
+37,38900.0,1300.0,13,0,unemployed,home,0.177,0.2351,469,approve,0
+30,123000.0,23000.0,3,0,employed,education,0.229,0.1916,488,approve,0
+33,26600.0,21500.0,6,0,employed,debt consolidation,0.163,0.3492,429,decline,0
+29,33700.0,34700.0,5,1,employed,debt consolidation,0.221,0.5106,381,decline,1
+22,68700.0,25400.0,0,0,employed,education,0.097,0.1603,503,approve,0
+61,32100.0,16700.0,34,0,employed,medical,0.307,0.1122,533,approve,0
+50,26600.0,14900.0,26,0,employed,medical,0.255,0.1363,517,approve,0
+50,16500.0,11500.0,27,1,employed,medical,0.038,0.2595,460,decline,0
+42,40000.0,29700.0,16,1,employed,home,0.101,0.1984,485,approve,0
+42,46900.0,17000.0,16,3,employed,education,0.225,0.2741,454,decline,0
+40,39900.0,19500.0,14,3,employed,debt consolidation,0.348,0.3538,427,decline,0
+41,97000.0,39700.0,14,2,employed,car,0.302,0.3418,431,decline,0
+22,47600.0,30800.0,0,2,unemployed,car,0.151,0.5508,369,decline,0
+30,45200.0,37000.0,10,1,employed,debt consolidation,0.12,0.3239,437,decline,1
+30,27600.0,1700.0,7,1,employed,debt consolidation,0.201,0.2415,466,approve,0
+28,43000.0,36500.0,8,0,employed,debt consolidation,0.189,0.3668,423,decline,0
+55,46300.0,30800.0,30,1,self-employed,education,0.114,0.1742,496,approve,0
+60,11400.0,4200.0,31,2,employed,medical,0.203,0.2217,475,approve,1
+22,46800.0,35600.0,0,0,employed,car,0.079,0.3446,430,decline,0
+30,39100.0,7300.0,5,0,employed,car,0.314,0.1621,502,approve,0
+48,101000.0,31500.0,22,2,employed,home,0.507,0.3931,415,decline,0
+52,39200.0,24800.0,26,0,self-employed,medical,0.11,0.143,513,approve,0
+50,63900.0,24600.0,26,1,employed,home,0.292,0.1542,507,approve,1
+52,28300.0,36200.0,25,0,employed,debt consolidation,0.522,0.5349,374,decline,0
+55,45100.0,39100.0,35,0,employed,home,0.422,0.3788,420,decline,1
+60,25000.0,9400.0,35,0,employed,education,0.14,0.0548,589,approve,0
+62,52400.0,21500.0,37,0,employed,debt consolidation,0.315,0.1016,541,approve,0
+59,35000.0,1700.0,30,0,employed,debt consolidation,0.463,0.132,520,approve,0
+27,54700.0,7400.0,1,0,employed,debt consolidation,0.233,0.1855,491,approve,1
+25,41400.0,6900.0,0,0,employed,car,0.266,0.1732,497,approve,0
+57,59900.0,31400.0,37,0,employed,home,0.135,0.0802,560,approve,0
+49,,26700.0,27,0,self-employed,debt consolidation,0.234,0.1708,498,approve,0
+31,116100.0,35900.0,8,0,unemployed,home,0.024,0.3565,427,decline,0
+23,31500.0,39800.0,0,3,employed,medical,0.214,0.6594,336,decline,1
+53,94800.0,11600.0,33,0,self-employed,debt consolidation,0.061,0.0459,603,approve,0
+52,53500.0,12700.0,31,1,self-employed,debt consolidation,0.175,0.0881,552,approve,0
+59,90400.0,19500.0,37,0,employed,education,0.372,0.0861,554,approve,0
+23,53300.0,37600.0,2,0,employed,education,0.272,0.3901,416,decline,0
+36,44900.0,15400.0,9,0,employed,home,0.28,0.1579,505,approve,0
+25,25900.0,18800.0,2,3,employed,debt consolidation,0.139,0.4747,391,decline,1
+45,22700.0,29300.0,20,0,employed,debt consolidation,0.295,0.5281,376,decline,1
+45,50300.0,38300.0,22,0,employed,education,0.185,0.1575,505,approve,0
+61,94300.0,12900.0,33,1,employed,debt consolidation,0.281,0.0958,546,approve,0
+69,48100.0,27500.0,43,0,employed,medical,0.213,0.1275,523,approve,0
+54,52000.0,37300.0,31,0,employed,debt consolidation,0.129,0.118,529,approve,0
+57,,32400.0,36,1,employed,education,0.1,0.1322,520,approve,1
+41,65200.0,21800.0,20,0,employed,education,0.269,0.1339,519,approve,0
+34,42700.0,30000.0,14,1,employed,medical,0.319,0.3825,418,decline,1
+58,31000.0,12500.0,29,0,employed,debt consolidation,0.248,0.1026,540,approve,0
+34,56400.0,39900.0,11,1,employed,debt consolidation,0.109,0.2364,468,approve,1
+62,27900.0,18600.0,37,0,employed,car,0.275,0.1263,523,approve,0
+59,37700.0,27500.0,37,1,employed,car,0.117,0.1408,514,approve,0
+49,44200.0,6400.0,20,1,self-employed,education,0.339,0.1941,487,approve,0
+60,50400.0,15000.0,38,0,self-employed,debt consolidation,0.13,0.0444,605,approve,0
+31,,32700.0,9,0,employed,car,0.476,0.427,405,decline,1
+65,44500.0,35900.0,43,0,employed,education,0.039,0.1046,539,approve,1
+44,79600.0,17400.0,17,2,self-employed,education,0.391,0.2843,451,decline,1
+58,36900.0,15200.0,29,2,employed,debt consolidation,0.114,0.1166,530,approve,0
+63,57600.0,4100.0,38,0,employed,debt consolidation,0.178,0.0234,653,approve,0
+52,70800.0,30800.0,29,2,employed,debt consolidation,0.131,0.2433,466,approve,1
+29,88700.0,33100.0,4,1,employed,medical,0.098,0.3091,442,decline,0
+51,91200.0,13000.0,23,1,employed,education,0.295,0.1274,523,approve,0
+59,37500.0,13900.0,32,2,employed,medical,0.08,0.1319,520,approve,0
+64,87500.0,38500.0,37,0,employed,medical,0.163,0.1723,497,approve,0
+24,44300.0,35700.0,2,0,employed,car,0.188,0.402,413,decline,0
+49,60600.0,28900.0,20,0,unemployed,home,0.191,0.1977,485,approve,0
+54,28000.0,21600.0,31,1,employed,debt consolidation,0.314,0.1739,496,approve,0
+31,58700.0,14000.0,9,1,employed,medical,0.26,0.2305,471,approve,0
+34,34100.0,5000.0,6,1,employed,home,0.318,0.2282,472,approve,0
+66,99500.0,33200.0,37,0,employed,education,0.216,0.0936,548,approve,0
+52,49100.0,20100.0,30,0,employed,debt consolidation,0.29,0.1435,513,approve,0
+47,,32600.0,24,0,employed,medical,0.354,0.2703,456,decline,0
+22,25500.0,39700.0,0,0,employed,medical,0.329,0.7553,303,decline,1
+56,39700.0,16100.0,27,0,employed,car,0.349,0.1306,521,approve,0
+46,94200.0,31900.0,23,0,employed,education,0.229,0.1335,519,approve,0
+45,76200.0,12000.0,23,0,employed,home,0.263,0.0999,542,approve,0
+26,41200.0,11400.0,0,0,employed,home,0.368,0.296,446,decline,1
+37,73700.0,23000.0,8,1,employed,education,0.232,0.1861,490,approve,0
+43,43700.0,22000.0,18,0,employed,education,0.354,0.1596,504,approve,1
+27,43600.0,19100.0,6,1,employed,medical,0.535,0.4271,405,decline,0
+48,38700.0,30100.0,21,2,employed,medical,0.24,0.4334,403,decline,0
+35,71800.0,7500.0,10,0,employed,home,0.254,0.1076,537,approve,1
+28,20200.0,4600.0,1,0,self-employed,medical,0.1,0.3092,442,decline,0
+58,19100.0,8500.0,32,0,employed,education,0.29,0.112,533,approve,0
+44,30500.0,28300.0,22,1,employed,car,0.346,0.3928,415,decline,0
+52,36800.0,7600.0,27,1,employed,home,0.34,0.1339,519,approve,0
+49,54200.0,10000.0,21,2,employed,medical,0.232,0.1671,500,approve,0
+51,28600.0,28900.0,26,0,employed,home,0.095,0.3056,443,decline,1
+31,51600.0,32000.0,6,0,employed,medical,0.058,0.2964,446,decline,0
+52,33700.0,1900.0,23,1,employed,home,0.258,0.1236,525,approve,0
+45,108200.0,37700.0,24,1,employed,education,0.344,0.1818,492,approve,0
+60,21000.0,6800.0,38,0,self-employed,medical,0.416,0.1863,490,approve,0
+51,29100.0,37100.0,29,0,self-employed,car,0.114,0.3128,441,decline,1
+69,15700.0,26000.0,46,0,employed,home,0.325,0.2659,457,decline,0
+30,27400.0,38600.0,4,0,self-employed,car,0.048,0.5333,374,decline,0
+45,39300.0,2300.0,25,1,employed,medical,0.214,0.1213,527,approve,0
+29,100800.0,14400.0,0,0,employed,education,0.182,0.1495,509,approve,0
+68,74400.0,27200.0,43,2,employed,education,0.188,0.1792,494,approve,0
+50,67800.0,34100.0,30,1,employed,medical,0.342,0.2343,469,approve,0
+32,42200.0,6100.0,9,0,employed,car,0.259,0.133,519,approve,0
+66,41300.0,12100.0,44,2,employed,debt consolidation,0.548,0.1967,485,approve,0
+21,23000.0,2400.0,0,0,self-employed,home,0.291,0.3117,441,decline,0
+30,34000.0,29300.0,3,1,employed,education,0.333,0.5001,384,decline,0
+43,21900.0,23800.0,16,1,self-employed,home,0.172,0.3706,422,decline,1
+32,27800.0,29800.0,9,0,employed,car,0.138,0.5449,371,decline,1
+58,83100.0,35000.0,29,1,employed,debt consolidation,0.199,0.1258,524,approve,0
+32,39300.0,12600.0,4,1,employed,car,0.317,0.2387,468,approve,1
+32,25600.0,28100.0,7,1,self-employed,car,0.125,0.5481,370,decline,1
+31,36300.0,24900.0,5,0,employed,debt consolidation,0.59,0.4394,401,decline,0
+61,49700.0,25000.0,40,1,self-employed,home,0.296,0.1538,507,approve,0
+33,46500.0,39100.0,8,0,employed,car,0.198,0.3076,442,decline,0
+33,55800.0,30600.0,12,3,employed,debt consolidation,0.055,0.3052,443,decline,0
+54,69100.0,5000.0,27,0,employed,car,0.363,0.1001,542,approve,0
+21,169000.0,14200.0,0,0,unemployed,home,0.092,0.2566,461,decline,1
+60,32900.0,5800.0,39,0,employed,debt consolidation,0.27,0.0599,583,approve,0
+56,15700.0,1200.0,27,0,employed,education,0.084,0.1628,502,approve,0
+49,78800.0,35000.0,29,1,employed,car,0.082,0.1216,527,approve,0
+43,55500.0,31600.0,23,0,self-employed,debt consolidation,0.139,0.1812,493,approve,0
+26,42400.0,7000.0,4,2,employed,medical,0.059,0.2875,449,decline,0
+24,32700.0,3900.0,1,1,employed,education,0.134,0.1722,497,approve,0
+45,27600.0,11200.0,16,2,employed,education,0.19,0.2561,461,decline,0
+27,82500.0,29800.0,5,1,self-employed,car,0.395,0.4258,405,decline,0
+39,67400.0,35000.0,18,0,employed,medical,0.233,0.1953,486,approve,0
+36,35900.0,9200.0,11,0,employed,home,0.334,0.1453,512,approve,0
+25,58400.0,38200.0,4,2,employed,medical,0.325,0.521,378,decline,0
+28,140700.0,32500.0,8,0,employed,education,0.166,0.1948,486,approve,0
+21,77800.0,27800.0,0,1,employed,home,0.348,0.2764,453,decline,0
+59,20900.0,32200.0,33,0,employed,car,0.331,0.5288,376,decline,0
+31,79100.0,36000.0,7,0,unemployed,car,0.222,0.3368,433,decline,1
+61,142600.0,21400.0,36,2,employed,home,0.181,0.1064,537,approve,0
+42,38900.0,23300.0,20,1,employed,debt consolidation,0.238,0.2176,476,approve,0
+47,37100.0,36700.0,22,1,employed,car,0.144,0.2476,464,approve,0
+25,38600.0,20000.0,0,0,employed,car,0.056,0.2165,477,approve,0
+60,39000.0,31200.0,37,0,employed,car,0.329,0.2196,475,approve,0
+33,54500.0,2400.0,7,0,employed,home,0.253,0.1343,518,approve,0
+30,67600.0,9000.0,8,0,employed,medical,0.065,0.0971,545,approve,0
+55,28700.0,31600.0,31,0,unemployed,education,0.443,0.4853,388,decline,0
+34,44300.0,2100.0,14,2,employed,home,0.208,0.1599,504,approve,1
+30,,34600.0,5,0,employed,debt consolidation,0.375,0.4518,398,decline,1
+29,31100.0,36500.0,1,0,self-employed,debt consolidation,0.297,0.5337,374,decline,1
+32,60300.0,25200.0,8,0,self-employed,debt consolidation,0.282,0.2284,472,approve,0
+47,,34300.0,23,1,employed,home,0.202,0.1995,484,approve,0
+46,56500.0,25600.0,20,0,employed,debt consolidation,0.229,0.141,514,approve,0
+50,39400.0,14600.0,23,0,employed,car,0.229,0.1184,529,approve,0
+29,29600.0,3700.0,3,0,employed,home,0.167,0.1918,488,approve,0
+41,100100.0,34700.0,13,0,employed,car,0.365,0.2279,472,approve,0
+40,47200.0,32800.0,19,0,employed,medical,0.219,0.2529,462,decline,1
+39,51200.0,27600.0,12,0,employed,home,0.295,0.177,495,approve,0
+32,49600.0,11900.0,8,0,employed,education,0.236,0.1919,488,approve,0
+36,24600.0,3200.0,12,1,employed,education,0.105,0.1558,506,approve,1
+29,147700.0,19300.0,2,2,employed,education,0.261,0.2691,456,decline,0
+31,105800.0,16100.0,6,1,employed,education,0.138,0.1633,502,approve,0
+35,134200.0,38600.0,14,2,employed,car,0.23,0.3169,439,decline,1
+44,41700.0,12600.0,17,0,self-employed,debt consolidation,0.035,0.0761,564,approve,0
+50,75500.0,21700.0,27,0,employed,debt consolidation,0.117,0.0629,579,approve,0
+23,49100.0,38700.0,3,1,employed,medical,0.21,0.4697,393,decline,1
+21,37200.0,19900.0,0,1,employed,home,0.106,0.2499,463,approve,1
+34,44500.0,29000.0,14,2,employed,medical,0.154,0.4231,406,decline,0
+38,47000.0,6300.0,12,0,employed,debt consolidation,0.092,0.0779,562,approve,0
+38,37600.0,32900.0,15,1,employed,home,0.107,0.227,472,approve,0
+34,51000.0,19200.0,9,1,employed,debt consolidation,0.276,0.2382,468,approve,0
+55,103000.0,30100.0,30,0,employed,education,0.178,0.0941,547,approve,0
+42,94200.0,24500.0,16,0,employed,home,0.023,0.0799,560,approve,0
+31,46700.0,16400.0,11,0,employed,medical,0.205,0.1888,489,approve,1
+51,60500.0,4100.0,25,0,employed,education,0.142,0.04,613,approve,0
+46,28100.0,24200.0,25,0,employed,education,0.136,0.1711,498,approve,0
+25,26900.0,10300.0,1,2,employed,debt consolidation,0.216,0.4081,411,decline,0
+45,61100.0,15000.0,17,0,employed,home,0.314,0.1081,536,approve,0
+56,46200.0,23800.0,31,2,employed,medical,0.212,0.2388,468,approve,0
+41,156100.0,5600.0,15,0,employed,medical,0.105,0.1084,536,approve,0
+43,57800.0,33600.0,15,0,employed,medical,0.275,0.1859,490,approve,0
+69,64700.0,18400.0,45,1,employed,medical,0.172,0.0607,582,approve,0
+32,26400.0,32500.0,5,1,employed,car,0.284,0.6738,332,decline,1
+66,115300.0,16300.0,42,0,employed,debt consolidation,0.286,0.0785,562,approve,0
+67,115500.0,30400.0,40,1,employed,car,0.097,0.0937,548,approve,0
+34,49000.0,16500.0,9,1,employed,education,0.173,0.2243,473,approve,0
+41,56000.0,39200.0,15,0,employed,home,0.13,0.1654,501,approve,0
+56,69400.0,17700.0,33,1,self-employed,home,0.45,0.1939,487,approve,0
+52,64700.0,3300.0,23,0,self-employed,education,0.238,0.1146,531,approve,0
+47,41100.0,26600.0,26,1,employed,home,0.042,0.1293,522,approve,0
+30,30600.0,12100.0,6,1,employed,debt consolidation,0.308,0.3016,444,decline,1
+23,92200.0,31000.0,0,0,self-employed,debt consolidation,0.26,0.3265,436,decline,0
+30,41500.0,9200.0,5,0,employed,home,0.161,0.0991,543,approve,0
+30,47000.0,37000.0,7,0,employed,education,0.104,0.3048,443,decline,1
+36,56000.0,38300.0,7,2,employed,education,0.183,0.4028,412,decline,1
+51,53600.0,16800.0,29,0,self-employed,car,0.174,0.0648,576,approve,0
+63,25000.0,27000.0,38,0,self-employed,car,0.31,0.262,459,decline,0
+43,65000.0,8800.0,14,1,employed,medical,0.161,0.1498,509,approve,0
+33,48200.0,14800.0,5,0,employed,home,0.139,0.0985,544,approve,1
+46,14500.0,27700.0,18,0,employed,car,0.099,0.4099,410,decline,1
+58,19300.0,7800.0,31,2,employed,home,0.582,0.2461,465,approve,1
+32,51000.0,21800.0,9,1,employed,car,0.085,0.1339,519,approve,1
+55,52300.0,22900.0,34,1,employed,medical,0.371,0.1558,506,approve,0
+42,53400.0,9200.0,20,0,employed,car,0.258,0.1213,527,approve,0
+21,28400.0,17700.0,0,1,unemployed,education,0.075,0.4434,400,decline,0
+40,52000.0,1600.0,14,1,employed,medical,0.13,0.1274,523,approve,0
+23,27000.0,37800.0,0,0,self-employed,education,0.035,0.5803,361,decline,1
+56,42000.0,26700.0,27,0,employed,car,0.035,0.0677,573,approve,1
+47,38400.0,1600.0,27,0,employed,education,0.344,0.0966,545,approve,0
+56,74100.0,26900.0,27,1,self-employed,home,0.019,0.0929,548,approve,0
+58,148000.0,4500.0,35,2,employed,car,0.569,0.197,485,approve,0
+33,91100.0,15700.0,11,0,self-employed,car,0.102,0.1115,534,approve,0
+26,57500.0,31800.0,1,0,employed,medical,0.284,0.3969,414,decline,0
+67,44500.0,11700.0,46,0,self-employed,home,0.266,0.0671,574,approve,0
+23,57200.0,15200.0,0,1,self-employed,debt consolidation,0.283,0.2751,454,decline,0
+60,36400.0,7000.0,37,0,self-employed,education,0.243,0.0948,547,approve,0
+38,36100.0,11200.0,9,0,employed,car,0.221,0.1282,522,approve,0
+58,52800.0,20000.0,31,0,employed,debt consolidation,0.245,0.1108,534,approve,0
+34,43100.0,26700.0,11,1,employed,medical,0.242,0.3616,425,decline,0
+39,,16200.0,11,0,employed,education,0.16,0.1434,513,approve,0
+45,97800.0,26100.0,21,0,employed,medical,0.303,0.1413,514,approve,0
+30,24100.0,18900.0,5,0,employed,car,0.407,0.4391,402,decline,0
+33,74200.0,7500.0,5,0,employed,medical,0.144,0.0933,548,approve,0
+52,46700.0,28200.0,28,0,self-employed,debt consolidation,0.427,0.3316,434,decline,0
+30,76600.0,35200.0,7,1,unemployed,education,0.085,0.3543,427,decline,1
+64,50000.0,1800.0,42,0,employed,home,0.221,0.0359,621,approve,0
+62,37100.0,17000.0,35,1,employed,education,0.188,0.0487,598,approve,0
+24,37800.0,5200.0,4,1,employed,education,0.193,0.1845,491,approve,0
+42,74400.0,26500.0,14,0,employed,education,0.234,0.1116,534,approve,0
+42,55800.0,22000.0,17,0,employed,home,0.206,0.0903,551,approve,0
+44,29400.0,22600.0,24,1,self-employed,debt consolidation,0.178,0.2315,470,approve,0
+34,20600.0,20400.0,5,0,unemployed,medical,0.066,0.4879,387,decline,1
+22,73900.0,4400.0,0,2,employed,car,0.055,0.1584,504,approve,1
+36,42700.0,9900.0,7,0,employed,education,0.012,0.1155,531,approve,0
+63,54200.0,24900.0,37,3,employed,car,0.135,0.1853,491,approve,0
+48,84800.0,39000.0,20,0,employed,home,0.261,0.1674,500,approve,0
+62,,2200.0,37,1,employed,car,0.239,0.0738,566,approve,0
+50,56600.0,31300.0,22,1,employed,debt consolidation,0.251,0.2215,475,approve,0
+50,47800.0,28600.0,28,0,employed,debt consolidation,0.359,0.1883,489,approve,0
+39,108300.0,23400.0,15,3,self-employed,debt consolidation,0.135,0.2577,460,decline,0
+41,95700.0,39300.0,16,1,employed,home,0.041,0.1701,498,approve,0
+27,38500.0,1500.0,7,1,employed,car,0.081,0.1469,511,approve,0
+69,38300.0,31200.0,47,0,employed,home,0.373,0.2195,475,approve,0
+67,,25100.0,44,1,employed,car,0.493,0.2016,483,approve,0
+48,60000.0,12700.0,28,0,employed,home,0.131,0.0616,580,approve,0
+54,47100.0,23000.0,32,0,employed,debt consolidation,0.136,0.058,585,approve,0
+21,51900.0,9800.0,0,0,employed,debt consolidation,0.227,0.1659,500,approve,0
+61,40900.0,35700.0,40,2,self-employed,debt consolidation,0.163,0.2983,446,decline,0
+56,77000.0,28300.0,32,0,employed,car,0.338,0.1256,524,approve,0
+64,69000.0,16400.0,39,0,self-employed,medical,0.443,0.13,521,approve,0
+37,71900.0,21600.0,8,2,employed,home,0.046,0.1807,493,approve,0
+35,23900.0,37200.0,13,0,employed,debt consolidation,0.105,0.5503,369,decline,1
+53,32700.0,23000.0,33,0,employed,debt consolidation,0.371,0.1639,501,approve,0
+39,76200.0,20100.0,18,2,employed,car,0.351,0.268,456,decline,1
+26,49800.0,29400.0,0,0,self-employed,medical,0.192,0.4502,398,decline,0
+60,25400.0,39400.0,32,0,employed,car,0.07,0.4003,413,decline,0
+30,97800.0,9500.0,8,1,employed,education,0.152,0.1349,518,approve,0
+41,87500.0,11000.0,13,0,employed,education,0.289,0.1232,525,approve,1
+39,44100.0,9200.0,17,0,self-employed,car,0.252,0.1152,531,approve,0
+68,46000.0,27700.0,41,1,employed,medical,0.083,0.1853,491,approve,0
+29,86200.0,10000.0,2,3,employed,education,0.325,0.2662,457,decline,0
+37,52500.0,5300.0,12,2,self-employed,medical,0.182,0.2372,468,approve,0
+48,299900.0,23400.0,27,0,employed,medical,0.118,0.0989,543,approve,0
+57,36000.0,12800.0,32,0,employed,home,0.217,0.0636,578,approve,0
+23,40500.0,25700.0,0,2,employed,debt consolidation,0.218,0.4268,405,decline,1
+43,33800.0,19600.0,15,1,employed,education,0.373,0.2728,455,decline,1
+41,49400.0,3300.0,15,1,employed,education,0.343,0.1504,509,approve,0
+38,80800.0,9000.0,18,0,employed,education,0.518,0.1737,496,approve,0
+33,59800.0,25200.0,13,2,employed,car,0.428,0.4022,413,decline,1
+64,36600.0,20300.0,37,0,employed,home,0.385,0.0752,565,approve,0
+45,74600.0,19600.0,22,1,employed,home,0.326,0.1435,513,approve,0
+23,8900.0,12700.0,3,2,self-employed,home,0.25,0.4994,384,decline,1
+55,115400.0,35300.0,32,1,employed,car,0.428,0.3178,439,decline,1
+29,40400.0,18200.0,6,2,employed,car,0.256,0.3502,428,decline,1
+33,145200.0,23400.0,8,0,self-employed,education,0.111,0.1754,496,approve,0
+45,91700.0,29200.0,21,0,employed,home,0.257,0.1593,504,approve,0
+48,,21400.0,24,0,employed,car,0.194,0.0924,549,approve,0
+68,39200.0,24000.0,48,1,self-employed,debt consolidation,0.424,0.2222,474,approve,0
+26,39200.0,9500.0,0,1,self-employed,car,0.052,0.2587,460,decline,1
+23,37800.0,35700.0,0,1,employed,debt consolidation,0.195,0.5253,377,decline,1
+67,17800.0,9600.0,42,1,employed,home,0.546,0.1721,497,approve,0
+58,70600.0,16200.0,33,0,employed,education,0.245,0.0937,548,approve,0
+61,65600.0,21700.0,38,1,employed,home,0.187,0.0474,600,approve,0
+44,45800.0,11500.0,15,1,employed,home,0.262,0.1858,490,approve,0
+36,120400.0,35500.0,7,1,employed,education,0.063,0.2685,456,decline,0
+52,42300.0,19200.0,24,1,employed,car,0.309,0.1993,484,approve,0
+28,80200.0,32600.0,5,0,employed,home,0.172,0.2037,482,approve,0
+69,38000.0,23200.0,40,1,employed,medical,0.101,0.1194,528,approve,1
+24,42000.0,15300.0,0,0,employed,debt consolidation,0.26,0.2156,477,approve,0
+68,27900.0,33000.0,47,0,employed,home,0.112,0.2531,462,decline,0
+67,46000.0,33900.0,44,0,employed,car,0.343,0.146,511,approve,0
+21,,20900.0,0,0,employed,home,0.086,0.141,514,approve,0
+43,41100.0,9100.0,21,1,self-employed,medical,0.214,0.1734,497,approve,1
+39,67000.0,25200.0,16,1,employed,debt consolidation,0.231,0.2099,480,approve,0
+57,51600.0,13400.0,35,2,employed,home,0.36,0.1723,497,approve,0
+61,30000.0,29100.0,41,1,self-employed,medical,0.133,0.3435,431,decline,0
+26,61700.0,3200.0,5,3,employed,car,0.129,0.158,505,approve,1
+53,40800.0,18500.0,33,1,employed,debt consolidation,0.34,0.1428,513,approve,0
+29,67300.0,12300.0,5,0,employed,home,0.465,0.2811,452,decline,0
+63,38300.0,6600.0,42,0,employed,medical,0.183,0.0311,632,approve,0
+38,55700.0,5800.0,16,0,employed,home,0.117,0.0609,581,approve,0
+64,57200.0,13500.0,39,0,employed,medical,0.348,0.0558,588,approve,0
+41,40000.0,29800.0,18,1,self-employed,education,0.105,0.2378,468,approve,0
+49,39100.0,5400.0,29,0,employed,debt consolidation,0.404,0.1566,505,approve,1
+43,71400.0,32600.0,18,1,employed,debt consolidation,0.296,0.2078,480,approve,0
+52,68600.0,5400.0,24,1,employed,debt consolidation,0.34,0.1694,499,approve,1
+36,85000.0,3300.0,15,1,employed,education,0.192,0.0736,567,approve,0
+67,35000.0,14900.0,41,1,employed,education,0.181,0.0258,646,approve,0
+22,143100.0,25300.0,0,1,employed,education,0.238,0.2203,475,approve,0
+39,65100.0,15400.0,12,1,employed,medical,0.282,0.2585,460,decline,1
+39,92200.0,10100.0,13,0,self-employed,home,0.284,0.1496,509,approve,0
+23,46600.0,16300.0,3,0,employed,education,0.184,0.1851,491,approve,1
+52,12300.0,15100.0,24,0,self-employed,medical,0.271,0.2993,445,decline,0
+68,40200.0,7200.0,39,1,employed,medical,0.166,0.0419,610,approve,0
+63,33500.0,1900.0,38,0,employed,education,0.096,0.028,640,approve,0
+36,14700.0,15900.0,9,0,employed,car,0.159,0.3075,442,decline,0
+29,48200.0,12800.0,9,0,self-employed,home,0.159,0.156,506,approve,0
+69,138200.0,39500.0,49,0,self-employed,car,0.174,0.1443,512,approve,0
+53,91100.0,3400.0,25,0,self-employed,education,0.192,0.0795,561,approve,0
+32,47200.0,28200.0,8,1,self-employed,debt consolidation,0.281,0.4301,404,decline,0
+49,55800.0,38200.0,27,0,employed,education,0.51,0.366,424,decline,0
+36,28500.0,7400.0,8,1,employed,debt consolidation,0.199,0.2255,473,approve,0
+26,70000.0,35500.0,0,0,employed,car,0.103,0.2674,457,decline,0
+55,79700.0,19700.0,29,0,employed,debt consolidation,0.185,0.0505,595,approve,0
+53,34500.0,27300.0,33,0,self-employed,debt consolidation,0.248,0.1812,493,approve,0
+56,39400.0,15700.0,28,1,employed,medical,0.173,0.086,554,approve,0
+41,43700.0,15700.0,12,0,employed,car,0.235,0.1533,507,approve,0
+21,64000.0,35700.0,0,0,employed,car,0.093,0.2841,451,decline,0
+56,88000.0,26800.0,32,0,employed,medical,0.173,0.0948,547,approve,0
+64,46600.0,21700.0,44,0,employed,education,0.215,0.0613,581,approve,0
+56,53700.0,26800.0,33,1,employed,medical,0.134,0.1572,505,approve,0
+55,101200.0,16800.0,28,0,self-employed,medical,0.084,0.0662,575,approve,0
+38,70400.0,13800.0,16,2,unemployed,medical,0.064,0.2621,459,decline,0
+27,83400.0,28900.0,2,0,employed,medical,0.205,0.3194,438,decline,0
+40,32300.0,10400.0,11,0,employed,education,0.309,0.1848,491,approve,0
+65,,17900.0,44,1,employed,debt consolidation,0.105,0.0564,587,approve,1
+61,118400.0,36000.0,41,1,employed,medical,0.237,0.1866,490,approve,0
+29,47800.0,7400.0,1,0,employed,medical,0.612,0.3283,436,decline,0
+59,69600.0,9600.0,35,0,employed,car,0.055,0.0269,643,approve,0
+54,51900.0,6900.0,28,1,employed,education,0.178,0.064,577,approve,1
+41,56700.0,20100.0,12,0,self-employed,debt consolidation,0.344,0.1998,484,approve,0
+38,114200.0,23600.0,14,1,employed,education,0.524,0.3178,439,decline,0
+68,101900.0,5800.0,47,0,employed,debt consolidation,0.168,0.0295,636,approve,0
+44,,3900.0,19,0,employed,car,0.25,0.105,538,approve,0
+40,66600.0,33200.0,18,0,self-employed,car,0.161,0.1516,508,approve,0
+31,73000.0,35800.0,10,1,employed,debt consolidation,0.02,0.226,473,approve,0
+63,73800.0,30700.0,36,2,employed,home,0.147,0.2069,481,approve,0
+29,70000.0,8300.0,0,2,employed,education,0.207,0.2016,483,approve,0
+31,87300.0,6800.0,9,1,employed,car,0.579,0.3005,445,decline,0
+43,35000.0,31400.0,17,2,self-employed,home,0.404,0.4766,391,decline,0
+58,22000.0,15000.0,35,0,self-employed,car,0.327,0.1805,493,approve,0
+48,19900.0,7900.0,20,1,employed,medical,0.033,0.2654,457,decline,0
+52,66600.0,37800.0,29,0,employed,medical,0.107,0.1647,501,approve,0
+63,82800.0,24500.0,40,0,employed,education,0.225,0.0831,557,approve,0
+59,60200.0,11800.0,33,0,employed,debt consolidation,0.379,0.0925,549,approve,1
+35,,15600.0,9,2,self-employed,car,0.323,0.2983,446,decline,1
+33,68300.0,7600.0,9,0,employed,medical,0.102,0.1112,534,approve,0
+67,27100.0,4900.0,47,0,employed,car,0.2,0.0677,573,approve,0
+39,39900.0,36600.0,14,0,self-employed,education,0.35,0.2914,448,decline,0
+33,82900.0,4100.0,13,3,employed,home,0.154,0.1409,514,approve,0
+66,72700.0,25300.0,37,0,employed,debt consolidation,0.68,0.1697,498,approve,0
+22,43000.0,14100.0,2,1,employed,car,0.286,0.2427,466,approve,1
+51,50900.0,21600.0,27,0,unemployed,car,0.218,0.1613,503,approve,0
+64,35200.0,33600.0,35,0,employed,car,0.097,0.1528,507,approve,1
+69,32100.0,13300.0,48,2,employed,debt consolidation,0.217,0.1103,535,approve,0
+55,36600.0,12300.0,35,2,employed,medical,0.211,0.139,515,approve,0
+51,58600.0,39500.0,27,2,employed,education,0.231,0.2837,451,decline,0
+52,46400.0,2900.0,31,1,employed,home,0.396,0.1759,495,approve,0
+55,65400.0,7200.0,28,1,employed,home,0.316,0.1046,539,approve,0
+48,148600.0,32500.0,25,0,employed,debt consolidation,0.143,0.1622,502,approve,0
+38,72900.0,17100.0,16,1,employed,medical,0.083,0.1719,497,approve,0
+41,109400.0,37700.0,14,0,employed,car,0.1,0.1232,525,approve,0
+30,,30100.0,10,1,employed,car,0.094,0.2134,478,approve,0
+51,65000.0,13000.0,26,1,employed,car,0.293,0.1396,515,approve,1
+66,51000.0,15500.0,43,1,self-employed,car,0.215,0.0677,573,approve,0
+49,96400.0,30100.0,21,0,employed,education,0.239,0.1415,514,approve,0
+23,39200.0,24400.0,1,1,employed,education,0.608,0.46,395,decline,1
+69,21600.0,9100.0,41,0,self-employed,home,0.213,0.1192,528,approve,0
+51,48600.0,32700.0,31,0,employed,car,0.355,0.192,488,approve,0
+50,25200.0,23700.0,27,0,employed,home,0.284,0.19,488,approve,0
+31,29200.0,27500.0,8,1,employed,education,0.249,0.4858,388,decline,1
+68,46900.0,17600.0,46,0,self-employed,education,0.342,0.1132,532,approve,0
+68,64300.0,23300.0,39,3,self-employed,debt consolidation,0.262,0.2588,460,decline,0
+36,42300.0,20500.0,10,1,employed,home,0.064,0.1635,502,approve,0
+57,119300.0,15100.0,35,1,employed,home,0.33,0.0965,545,approve,0
+60,41500.0,7100.0,36,1,unemployed,debt consolidation,0.084,0.1026,540,approve,0
+30,,34900.0,1,0,employed,debt consolidation,0.316,0.3783,420,decline,0
+21,34400.0,5300.0,0,2,employed,education,0.11,0.2888,449,decline,0
+51,70800.0,22200.0,22,0,employed,medical,0.189,0.0931,548,approve,0
+62,79200.0,7400.0,38,0,employed,car,0.069,0.0272,642,approve,0
+37,34700.0,33500.0,10,0,self-employed,debt consolidation,0.093,0.3556,427,decline,0
+29,46300.0,33700.0,5,1,self-employed,debt consolidation,0.021,0.3498,429,decline,0
+27,,16700.0,1,1,employed,car,0.17,0.2183,476,approve,1
+64,50200.0,19900.0,41,1,employed,debt consolidation,0.138,0.042,609,approve,0
+69,72800.0,17100.0,45,1,employed,home,0.563,0.1369,517,approve,0
+48,16700.0,23700.0,24,1,employed,debt consolidation,0.162,0.359,426,decline,1
+32,72500.0,6900.0,11,0,self-employed,home,0.131,0.0968,545,approve,0
+67,141700.0,3800.0,41,2,employed,medical,0.064,0.0858,555,approve,0
+37,36300.0,28700.0,12,1,employed,car,0.327,0.359,426,decline,1
+61,40100.0,37300.0,35,0,employed,debt consolidation,0.198,0.1631,502,approve,0
+66,128000.0,12600.0,38,1,self-employed,home,0.101,0.0645,577,approve,0
+21,29900.0,1400.0,0,0,employed,home,0.076,0.2123,478,approve,0
+66,19200.0,34300.0,41,0,employed,home,0.133,0.4148,409,decline,0
+64,,10600.0,41,1,employed,home,0.154,0.0196,666,approve,0
+37,61000.0,12300.0,8,0,employed,education,0.431,0.2159,477,approve,0
+65,39100.0,14800.0,36,0,employed,debt consolidation,0.236,0.0625,579,approve,1
+68,40200.0,3800.0,41,2,employed,education,0.475,0.1907,488,approve,0
+38,47700.0,23900.0,16,0,employed,car,0.135,0.0906,550,approve,1
+46,23400.0,8800.0,20,1,employed,debt consolidation,0.214,0.2027,483,approve,0
+50,26800.0,13600.0,22,0,employed,medical,0.085,0.1357,517,approve,0
+56,30200.0,7300.0,33,0,self-employed,car,0.472,0.168,499,approve,0
+63,28100.0,9600.0,38,0,employed,home,0.056,0.0532,592,approve,0
+49,41300.0,39600.0,23,2,employed,home,0.125,0.3451,430,decline,0
+24,27500.0,5900.0,0,1,self-employed,car,0.162,0.3538,427,decline,0
+65,49300.0,30200.0,44,0,employed,car,0.284,0.1143,532,approve,1
+47,43500.0,29300.0,25,0,employed,debt consolidation,0.159,0.1787,494,approve,0
+51,56800.0,28800.0,27,1,employed,medical,0.205,0.2411,467,approve,0
+41,83100.0,19400.0,15,0,employed,education,0.098,0.0786,561,approve,0
+50,,5400.0,29,0,employed,education,0.148,0.0539,591,approve,0
+61,81800.0,31800.0,34,0,employed,home,0.396,0.2247,473,approve,0
+52,26300.0,9000.0,27,0,employed,education,0.215,0.0833,557,approve,0
+29,23300.0,6900.0,9,0,employed,education,0.081,0.1846,491,approve,0
+22,48000.0,6800.0,0,1,employed,medical,0.268,0.2596,460,decline,0
+27,64500.0,19200.0,1,1,employed,medical,0.306,0.2587,460,decline,0
+60,37800.0,24100.0,40,1,self-employed,debt consolidation,0.348,0.2021,483,approve,0
+46,38300.0,4200.0,22,1,self-employed,medical,0.112,0.1193,528,approve,0
+37,120300.0,20300.0,10,1,employed,home,0.043,0.1399,515,approve,0
+49,26500.0,24300.0,22,1,employed,car,0.155,0.2774,453,decline,0
+26,42800.0,28000.0,2,1,employed,medical,0.359,0.4695,393,decline,1
+44,39800.0,21300.0,16,0,unemployed,education,0.267,0.2973,446,decline,0
+26,28400.0,4400.0,0,1,self-employed,car,0.21,0.3209,438,decline,0
+42,43400.0,18600.0,14,0,self-employed,education,0.243,0.1844,491,approve,0
+67,112400.0,9200.0,44,1,employed,debt consolidation,0.2,0.0415,610,approve,0
+57,70900.0,11200.0,35,0,employed,car,0.243,0.0673,574,approve,0
+43,49400.0,4200.0,14,1,employed,car,0.203,0.1168,530,approve,0
+53,44900.0,17100.0,31,1,employed,home,0.157,0.0694,571,approve,0
+46,53600.0,37900.0,21,0,employed,debt consolidation,0.354,0.2093,480,approve,0
+49,40700.0,18100.0,21,0,employed,car,0.063,0.1011,542,approve,0
+64,106800.0,28200.0,44,0,employed,education,0.27,0.1101,535,approve,0
+30,49700.0,18600.0,6,0,employed,medical,0.31,0.2446,465,approve,0
+38,40500.0,5200.0,9,1,unemployed,medical,0.114,0.3211,438,decline,1
+37,32200.0,2600.0,10,0,employed,education,0.161,0.1159,530,approve,0
+68,98200.0,37600.0,46,3,employed,medical,0.358,0.3457,430,decline,1
+50,110900.0,6700.0,25,1,self-employed,medical,0.167,0.1079,536,approve,0
+54,68000.0,35500.0,30,0,employed,education,0.017,0.0778,562,approve,0
+53,96200.0,32900.0,28,0,self-employed,medical,0.168,0.1756,495,approve,0
+44,40500.0,26700.0,24,0,self-employed,education,0.401,0.3204,438,decline,0
+23,46100.0,37600.0,0,0,unemployed,home,0.207,0.5657,365,decline,1
+67,36500.0,20500.0,43,1,self-employed,car,0.51,0.2054,481,approve,1
+31,38000.0,13900.0,5,0,employed,debt consolidation,0.112,0.1307,521,approve,0
+44,21200.0,37300.0,19,2,employed,medical,0.164,0.6734,332,decline,1
+69,87300.0,5100.0,45,3,employed,home,0.228,0.1251,524,approve,0
+61,64100.0,27900.0,38,0,employed,medical,0.364,0.1456,512,approve,0
+25,45200.0,21500.0,0,0,employed,education,0.339,0.3186,439,decline,1
+32,54900.0,27500.0,11,1,employed,home,0.118,0.1932,487,approve,0
+63,74300.0,22900.0,41,0,employed,medical,0.31,0.0728,567,approve,0
+60,14300.0,8900.0,35,0,unemployed,debt consolidation,0.248,0.2569,461,decline,0
+56,22600.0,32200.0,34,1,employed,education,0.058,0.5092,381,decline,0
+32,,12800.0,7,0,self-employed,education,0.442,0.2954,447,decline,0
+40,58800.0,26900.0,19,0,unemployed,debt consolidation,0.154,0.2128,478,approve,0
+33,75900.0,26400.0,13,3,employed,car,0.465,0.4247,406,decline,0
+60,27900.0,18100.0,31,0,employed,debt consolidation,0.257,0.1559,506,approve,0
+35,67500.0,37800.0,13,1,self-employed,debt consolidation,0.276,0.2869,450,decline,0
+52,45900.0,34200.0,25,0,employed,car,0.1,0.119,528,approve,0
+34,135200.0,18200.0,6,1,employed,car,0.171,0.1624,502,approve,1
+30,41800.0,3800.0,9,0,employed,home,0.389,0.2192,476,approve,1
+62,44400.0,3200.0,39,0,self-employed,education,0.417,0.133,519,approve,0
+52,24000.0,38300.0,25,1,employed,home,0.252,0.6035,354,decline,0
+54,61200.0,39900.0,31,1,employed,medical,0.105,0.2128,478,approve,0
+63,54000.0,29600.0,38,1,employed,medical,0.116,0.2266,472,approve,0
+32,89300.0,18500.0,11,0,self-employed,car,0.288,0.1483,510,approve,0
+57,40100.0,25300.0,32,0,employed,car,0.29,0.1434,513,approve,0
+69,42800.0,34000.0,44,0,employed,medical,0.031,0.1933,487,approve,0
+55,80500.0,33700.0,30,2,self-employed,home,0.33,0.2773,453,decline,1
+42,35800.0,4100.0,18,0,self-employed,medical,0.375,0.2091,480,approve,0
+62,29000.0,16700.0,41,0,self-employed,home,0.281,0.145,512,approve,0
+27,112400.0,4400.0,0,0,employed,car,0.238,0.15,509,approve,0
+53,108200.0,7400.0,33,3,employed,car,0.107,0.1094,535,approve,0
+54,48900.0,14200.0,33,0,employed,education,0.069,0.0472,601,approve,0
+62,38900.0,22000.0,34,0,employed,car,0.298,0.0974,544,approve,0
+41,75000.0,8100.0,16,0,employed,medical,0.439,0.1634,502,approve,1
+39,39700.0,9100.0,15,1,employed,education,0.295,0.185,491,approve,0
+49,56800.0,8500.0,27,0,self-employed,education,0.342,0.1422,514,approve,0
+28,,8400.0,0,0,self-employed,medical,0.387,0.2918,448,decline,1
+26,50100.0,33400.0,0,0,employed,car,0.235,0.3338,434,decline,0
+32,56200.0,18700.0,12,1,self-employed,medical,0.25,0.2717,455,decline,1
+26,34900.0,25100.0,0,0,self-employed,education,0.159,0.3294,435,decline,1
+21,30100.0,35700.0,0,0,employed,car,0.096,0.5802,361,decline,0
+45,72700.0,23500.0,17,0,self-employed,home,0.056,0.1114,534,approve,0
+36,56400.0,30500.0,16,0,employed,car,0.208,0.1314,520,approve,0
+43,59200.0,22300.0,22,0,self-employed,debt consolidation,0.284,0.1666,500,approve,0
+25,39600.0,34200.0,1,0,employed,car,0.307,0.4623,395,decline,1
+68,56700.0,31900.0,41,0,self-employed,medical,0.073,0.2065,481,approve,0
+31,47100.0,9300.0,5,0,self-employed,home,0.232,0.1584,504,approve,0
+43,34300.0,10000.0,23,3,employed,home,0.273,0.2676,457,decline,0
+42,41800.0,34300.0,16,2,unemployed,medical,0.457,0.5486,370,decline,1
+53,31900.0,25300.0,25,0,employed,medical,0.527,0.2995,445,decline,0
+42,,16800.0,13,1,employed,car,0.111,0.1812,493,approve,0
+64,28400.0,18600.0,38,1,employed,car,0.198,0.0934,548,approve,0
+40,24400.0,9500.0,15,0,employed,car,0.272,0.1576,505,approve,1
+64,75600.0,28500.0,37,1,self-employed,education,0.329,0.1673,500,approve,0
+35,70800.0,4800.0,10,0,unemployed,medical,0.102,0.2406,467,approve,0
+63,35500.0,27900.0,43,0,employed,car,0.456,0.2234,474,approve,1
+26,53800.0,17600.0,5,1,self-employed,debt consolidation,0.084,0.2476,464,approve,0
+58,32000.0,39000.0,34,2,employed,debt consolidation,0.356,0.3939,415,decline,1
+38,37100.0,2000.0,18,0,employed,medical,0.124,0.0959,546,approve,0
+23,64900.0,37500.0,0,1,self-employed,education,0.242,0.4333,403,decline,0
+51,84800.0,31600.0,23,0,employed,debt consolidation,0.091,0.1517,508,approve,0
+23,68300.0,14600.0,0,1,employed,medical,0.034,0.1755,496,approve,0
+46,42700.0,22800.0,20,0,employed,home,0.172,0.0764,564,approve,0
+48,36300.0,11800.0,23,0,employed,car,0.08,0.0849,555,approve,0
+47,58400.0,19200.0,23,1,employed,debt consolidation,0.102,0.1081,536,approve,0
+40,53800.0,38600.0,19,1,self-employed,medical,0.248,0.3314,435,decline,0
+50,39600.0,11500.0,26,0,employed,debt consolidation,0.336,0.1431,513,approve,0
+25,51100.0,35200.0,3,1,employed,home,0.106,0.3364,433,decline,1
+42,,39600.0,19,0,employed,debt consolidation,0.427,0.4179,408,decline,1
+39,179000.0,8500.0,15,0,employed,medical,0.146,0.0994,543,approve,0
+21,22800.0,4100.0,0,1,self-employed,car,0.217,0.3465,430,decline,0
+27,43500.0,37800.0,0,3,employed,medical,0.295,0.6174,349,decline,1
+48,23700.0,28200.0,20,0,employed,medical,0.127,0.4873,388,decline,0
+40,43600.0,12100.0,15,0,self-employed,car,0.181,0.1025,540,approve,0
+39,103000.0,24700.0,16,1,self-employed,debt consolidation,0.342,0.2522,462,decline,0
+35,17800.0,32500.0,11,0,employed,education,0.308,0.6456,341,decline,1
+58,24200.0,17900.0,32,1,self-employed,car,0.161,0.1983,485,approve,1
+50,44800.0,7300.0,24,2,unemployed,home,0.398,0.3119,441,decline,0
+39,34300.0,4400.0,17,2,self-employed,debt consolidation,0.119,0.2096,480,approve,0
+49,34700.0,6300.0,26,1,employed,medical,0.123,0.0779,562,approve,0
+60,47900.0,7300.0,33,1,self-employed,medical,0.441,0.1743,496,approve,1
+29,35100.0,15400.0,2,1,self-employed,home,0.197,0.308,442,decline,0
+45,150500.0,27400.0,21,0,employed,education,0.104,0.0939,547,approve,0
+58,32900.0,36800.0,36,1,employed,debt consolidation,0.645,0.4423,401,decline,1
+43,72200.0,30100.0,23,2,employed,car,0.142,0.2423,466,approve,0
+55,67100.0,5200.0,26,0,employed,car,0.034,0.0423,609,approve,0
+21,63500.0,22100.0,0,0,employed,medical,0.273,0.2416,466,approve,1
+23,43700.0,37900.0,0,1,employed,medical,0.365,0.6187,349,decline,0
+42,52300.0,21500.0,14,1,unemployed,education,0.364,0.337,433,decline,0
+50,24800.0,38400.0,25,1,employed,debt consolidation,0.21,0.611,351,decline,0
+64,30500.0,30200.0,35,0,self-employed,medical,0.073,0.3097,442,decline,0
+47,33600.0,1200.0,26,0,employed,education,0.356,0.0955,546,approve,0
+44,20100.0,17800.0,16,0,employed,education,0.181,0.2294,471,approve,0
+67,29000.0,34500.0,46,0,employed,car,0.257,0.2461,465,approve,0
+69,25700.0,29400.0,46,1,employed,medical,0.175,0.4199,407,decline,0
+42,55400.0,37100.0,17,0,unemployed,medical,0.323,0.3303,435,decline,1
+29,20700.0,18200.0,3,0,self-employed,debt consolidation,0.263,0.4817,389,decline,0
+68,21100.0,6100.0,42,0,employed,debt consolidation,0.083,0.073,567,approve,0
+55,46700.0,27400.0,33,1,employed,debt consolidation,0.293,0.1824,492,approve,1
+59,39400.0,29900.0,34,0,employed,education,0.092,0.1463,511,approve,0
+68,44200.0,31800.0,47,1,self-employed,car,0.078,0.1553,506,approve,0
+36,66700.0,19400.0,16,0,employed,education,0.069,0.0703,570,approve,0
+40,24000.0,32300.0,17,0,self-employed,medical,0.351,0.5341,374,decline,0
+58,37400.0,19100.0,32,1,employed,medical,0.266,0.1375,516,approve,0
+25,46500.0,6300.0,3,1,employed,home,0.064,0.1812,493,approve,0
+60,32300.0,38600.0,37,1,unemployed,debt consolidation,0.242,0.3307,435,decline,0
+22,23700.0,16300.0,0,1,employed,car,0.22,0.356,427,decline,0
+30,35200.0,34400.0,7,0,employed,education,0.564,0.5118,381,decline,0
+69,67300.0,30200.0,46,0,unemployed,medical,0.374,0.2449,465,approve,0
+30,50100.0,19900.0,4,0,employed,home,0.282,0.1924,487,approve,0
+50,23700.0,3600.0,23,0,employed,medical,0.197,0.1168,530,approve,0
+30,24900.0,20000.0,10,2,employed,car,0.489,0.5004,384,decline,1
+46,42000.0,11800.0,25,1,employed,medical,0.335,0.2082,480,approve,0
+41,28800.0,22700.0,20,0,unemployed,debt consolidation,0.489,0.4523,398,decline,0
+62,38400.0,4200.0,39,0,self-employed,medical,0.327,0.0844,556,approve,0
+51,54400.0,27100.0,27,1,self-employed,education,0.047,0.126,524,approve,1
+24,33500.0,22100.0,0,0,unemployed,education,0.549,0.498,384,decline,1
+21,69000.0,19500.0,0,1,employed,medical,0.512,0.3462,430,decline,1
+29,26500.0,16900.0,1,0,employed,car,0.364,0.4237,406,decline,0
+33,81000.0,38900.0,10,1,employed,education,0.286,0.3046,443,decline,0
+68,53600.0,22000.0,47,1,employed,home,0.097,0.0546,590,approve,0
+21,27200.0,17000.0,0,0,employed,education,0.299,0.4102,410,decline,0
+44,45900.0,34800.0,15,1,employed,education,0.171,0.1758,495,approve,0
+37,38100.0,28200.0,8,1,employed,home,0.156,0.3736,421,decline,0
+43,48700.0,8000.0,16,0,employed,car,0.164,0.0633,578,approve,0
+39,19600.0,32100.0,10,2,unemployed,home,0.064,0.6189,349,decline,1
+52,42300.0,20800.0,30,1,employed,medical,0.316,0.15,509,approve,0
+31,58800.0,38200.0,10,0,employed,education,0.223,0.2585,460,decline,0
+65,53100.0,20600.0,36,2,employed,debt consolidation,0.186,0.1039,539,approve,0
+47,124900.0,31100.0,22,0,employed,car,0.345,0.1566,505,approve,1
+27,60600.0,10000.0,7,1,employed,medical,0.145,0.1765,495,approve,0
+66,68600.0,30800.0,44,1,self-employed,debt consolidation,0.149,0.1354,518,approve,1
+28,22900.0,39000.0,5,1,employed,education,0.107,0.6253,347,decline,1
+31,21300.0,35300.0,7,1,employed,medical,0.257,0.7395,309,decline,1
+29,17400.0,33700.0,1,1,employed,debt consolidation,0.534,0.7134,318,decline,1
+49,53400.0,12300.0,20,0,employed,education,0.553,0.1967,485,approve,1
+27,59900.0,24100.0,1,0,self-employed,medical,0.187,0.28,452,decline,1
+21,58300.0,35600.0,0,0,employed,debt consolidation,0.203,0.3709,422,decline,0
+36,22400.0,36600.0,15,0,self-employed,debt consolidation,0.171,0.5692,364,decline,0
+68,120500.0,12900.0,41,2,employed,debt consolidation,0.092,0.0791,561,approve,0
+52,56900.0,2800.0,27,1,employed,education,0.115,0.037,619,approve,0
+69,52400.0,9900.0,42,1,employed,home,0.004,0.0241,651,approve,0
+38,19900.0,14700.0,9,0,self-employed,medical,0.158,0.2876,449,decline,0
+37,150300.0,15900.0,16,0,employed,car,0.348,0.1046,539,approve,0
+55,83000.0,4500.0,35,1,employed,home,0.325,0.0752,565,approve,0
+68,66100.0,33700.0,45,1,employed,home,0.059,0.0921,549,approve,0
+57,59200.0,34300.0,29,2,unemployed,car,0.059,0.2566,461,decline,0
+40,78000.0,29500.0,20,2,employed,medical,0.245,0.3391,432,decline,0
+48,,27300.0,21,0,employed,medical,0.136,0.1336,519,approve,0
+52,119800.0,25900.0,23,0,self-employed,home,0.137,0.1219,526,approve,0
+68,81700.0,12000.0,41,1,employed,car,0.147,0.0359,621,approve,0
+63,31100.0,27900.0,38,0,self-employed,debt consolidation,0.14,0.1564,505,approve,0
+47,36700.0,26600.0,22,2,employed,home,0.263,0.3352,433,decline,1
+36,84000.0,13100.0,10,0,employed,education,0.258,0.1417,514,approve,0
+47,46400.0,5800.0,23,2,employed,home,0.103,0.1256,524,approve,0
+63,61800.0,36300.0,34,0,employed,debt consolidation,0.106,0.1146,531,approve,0
+69,58300.0,15700.0,40,0,employed,car,0.288,0.0579,585,approve,0
+21,,3400.0,0,0,employed,debt consolidation,0.179,0.1267,523,approve,0
+58,32100.0,21200.0,35,0,self-employed,car,0.3,0.1327,519,approve,0
+22,36300.0,22300.0,0,0,employed,debt consolidation,0.089,0.2453,465,approve,0
+50,91900.0,4200.0,21,0,employed,home,0.4,0.1147,531,approve,0
+32,20300.0,18500.0,6,1,employed,car,0.181,0.4307,404,decline,0
+58,27200.0,23100.0,30,1,unemployed,home,0.047,0.3071,443,decline,0
+21,25300.0,22400.0,0,0,self-employed,education,0.382,0.507,382,decline,1
+39,49800.0,22300.0,14,1,self-employed,home,0.334,0.2472,464,approve,0
+35,91600.0,3100.0,9,0,employed,medical,0.157,0.1073,537,approve,0
+56,34600.0,5900.0,27,0,employed,medical,0.224,0.0668,574,approve,0
+25,60500.0,1500.0,4,0,employed,car,0.426,0.2172,476,approve,0
+31,55000.0,12600.0,10,0,employed,home,0.319,0.1766,495,approve,0
+29,73600.0,19500.0,1,0,employed,car,0.142,0.1135,532,approve,0
+31,57600.0,21900.0,3,0,self-employed,debt consolidation,0.518,0.3543,427,decline,0
+58,101100.0,24300.0,29,0,employed,home,0.347,0.1387,516,approve,0
+62,42300.0,38900.0,38,1,unemployed,home,0.083,0.257,460,decline,0
+25,75000.0,35700.0,0,3,employed,car,0.095,0.3658,424,decline,0
+51,63600.0,21000.0,30,0,employed,debt consolidation,0.053,0.0655,576,approve,0
+51,,1700.0,27,0,self-employed,medical,0.232,0.0882,552,approve,0
+51,53800.0,6600.0,27,2,employed,home,0.052,0.0717,569,approve,0
+24,50100.0,8000.0,0,0,employed,education,0.475,0.3091,442,decline,0
+22,58600.0,35900.0,0,1,employed,education,0.438,0.5124,380,decline,0
+59,74500.0,30100.0,30,1,employed,medical,0.322,0.2244,473,approve,0
+66,53700.0,20300.0,45,0,employed,home,0.247,0.0431,607,approve,0
+60,45800.0,3800.0,32,1,employed,education,0.203,0.0493,597,approve,0
+55,54300.0,22900.0,35,0,employed,medical,0.143,0.0848,555,approve,0
+22,45700.0,7000.0,2,0,employed,car,0.08,0.0865,554,approve,0
+54,58300.0,39200.0,28,0,self-employed,debt consolidation,0.333,0.2428,466,approve,1
+60,110500.0,34000.0,32,1,employed,medical,0.514,0.3053,443,decline,0
+35,36800.0,17900.0,6,1,employed,debt consolidation,0.069,0.2329,470,approve,0
+51,30600.0,29900.0,27,0,employed,car,0.2,0.2263,473,approve,0
+59,30700.0,32500.0,33,0,employed,home,0.073,0.211,479,approve,1
+37,73400.0,29900.0,16,0,employed,car,0.157,0.1026,540,approve,0
+51,66400.0,20100.0,31,1,employed,medical,0.386,0.1487,510,approve,0
+60,69400.0,39600.0,36,1,employed,education,0.133,0.1256,524,approve,0
+51,62500.0,20800.0,26,0,employed,debt consolidation,0.256,0.115,531,approve,0
+55,33700.0,12000.0,28,0,employed,car,0.043,0.0434,607,approve,0
+68,33900.0,37000.0,42,1,employed,medical,0.141,0.2758,454,decline,1
+54,49400.0,26000.0,25,2,employed,education,0.334,0.2672,457,decline,0
+40,50100.0,1100.0,14,1,employed,debt consolidation,0.048,0.0952,546,approve,0
+23,14500.0,33500.0,0,1,employed,debt consolidation,0.055,0.6065,353,decline,1
+53,62100.0,10300.0,24,1,employed,car,0.195,0.103,540,approve,0
+59,39100.0,22400.0,35,2,self-employed,medical,0.251,0.2593,460,decline,1
+40,43100.0,31400.0,15,0,self-employed,education,0.432,0.3889,416,decline,0
+34,20400.0,34000.0,12,0,employed,debt consolidation,0.176,0.6517,339,decline,0
+57,61500.0,6500.0,33,0,self-employed,education,0.219,0.0979,544,approve,0
+56,78300.0,15300.0,28,0,self-employed,medical,0.255,0.0974,544,approve,0
+42,32300.0,22700.0,20,1,self-employed,home,0.321,0.2671,457,decline,1
+28,15700.0,38100.0,3,1,employed,medical,0.465,0.7731,295,decline,1
+39,43900.0,27300.0,14,1,self-employed,education,0.496,0.4109,410,decline,1
+33,31700.0,11000.0,11,0,employed,home,0.45,0.3001,445,decline,0
+61,46900.0,7200.0,33,1,employed,education,0.205,0.0431,608,approve,0
+34,58000.0,34700.0,12,0,employed,car,0.113,0.2129,478,approve,0
+25,89000.0,3900.0,5,0,employed,medical,0.291,0.1724,497,approve,0
+59,36000.0,8400.0,37,0,employed,education,0.089,0.0294,636,approve,0
+60,48200.0,13800.0,39,0,employed,debt consolidation,0.105,0.0307,633,approve,0
+52,53600.0,7800.0,24,0,employed,car,0.362,0.1222,526,approve,1
+67,19600.0,7300.0,46,1,self-employed,debt consolidation,0.089,0.1479,510,approve,0
+23,37900.0,4100.0,0,2,employed,medical,0.187,0.3308,435,decline,1
+65,75400.0,7200.0,45,0,employed,education,0.073,0.0292,637,approve,0
+25,71100.0,24300.0,1,1,employed,medical,0.125,0.2073,481,approve,0
+44,31200.0,14200.0,15,1,unemployed,car,0.05,0.2971,446,decline,0
+31,103200.0,20700.0,2,1,employed,medical,0.194,0.2248,473,approve,1
+43,68000.0,24200.0,23,1,employed,debt consolidation,0.205,0.1497,509,approve,0
+35,34100.0,24600.0,8,1,self-employed,car,0.331,0.3347,433,decline,1
+42,42500.0,10200.0,19,0,employed,debt consolidation,0.086,0.0702,570,approve,0
+63,75800.0,4800.0,39,0,employed,education,0.327,0.0516,594,approve,0
+37,57500.0,16100.0,17,0,employed,education,0.201,0.0711,569,approve,0
+47,16000.0,2500.0,25,1,employed,home,0.067,0.2316,470,approve,0
+26,43700.0,8600.0,0,0,employed,debt consolidation,0.507,0.3191,439,decline,0
+35,51500.0,20500.0,9,0,self-employed,car,0.2,0.156,506,approve,0
+62,39300.0,24500.0,41,0,self-employed,education,0.163,0.1161,530,approve,1
+50,36300.0,18000.0,27,2,self-employed,medical,0.12,0.2029,483,approve,0
+54,65400.0,33600.0,27,0,self-employed,home,0.416,0.2819,451,decline,0
+58,81100.0,17400.0,29,2,employed,car,0.255,0.1651,501,approve,0
+50,36100.0,17000.0,22,0,employed,home,0.074,0.078,562,approve,0
+33,71000.0,16300.0,10,1,employed,car,0.219,0.1418,514,approve,0
+64,44200.0,18700.0,43,0,employed,education,0.099,0.0456,603,approve,0
+44,32700.0,26100.0,19,0,employed,car,0.437,0.3562,427,decline,0
+63,47200.0,8900.0,42,1,self-employed,medical,0.122,0.0632,578,approve,0
+60,38400.0,15900.0,36,0,unemployed,medical,0.356,0.2226,474,approve,0
+45,33600.0,25100.0,23,0,employed,medical,0.128,0.1622,502,approve,0
+53,74200.0,29500.0,27,0,employed,car,0.187,0.0844,556,approve,0
+48,39400.0,25600.0,28,1,employed,debt consolidation,0.083,0.1489,510,approve,0
+53,36000.0,24000.0,32,1,self-employed,education,0.115,0.1466,511,approve,0
+40,29300.0,36900.0,18,0,employed,medical,0.168,0.4506,398,decline,1
+29,41500.0,1700.0,7,0,self-employed,car,0.347,0.1732,497,approve,0
+34,,39400.0,11,1,unemployed,home,0.053,0.3924,415,decline,1
+44,37800.0,22400.0,15,2,employed,medical,0.324,0.3402,432,decline,0
+32,161300.0,28100.0,11,0,employed,medical,0.049,0.227,472,approve,0
+37,20600.0,16000.0,14,0,employed,education,0.576,0.3426,431,decline,1
+47,47300.0,31800.0,27,0,employed,car,0.087,0.1362,517,approve,0
+37,47300.0,10200.0,13,0,employed,car,0.072,0.0616,580,approve,0
+40,53000.0,39100.0,14,0,employed,debt consolidation,0.123,0.1664,500,approve,0
+37,41400.0,39900.0,16,0,self-employed,education,0.432,0.4571,396,decline,1
+42,53500.0,17900.0,15,0,employed,education,0.367,0.1378,516,approve,0
+32,161500.0,9300.0,12,1,self-employed,debt consolidation,0.185,0.1785,494,approve,0
+55,75000.0,6600.0,26,0,self-employed,medical,0.297,0.0916,549,approve,0
+51,26800.0,21000.0,22,2,employed,debt consolidation,0.301,0.2861,450,decline,0
+64,101200.0,2200.0,37,0,employed,home,0.543,0.0904,550,approve,0
+25,49500.0,35400.0,0,0,employed,education,0.16,0.3635,424,decline,0
+52,24500.0,10100.0,32,1,employed,home,0.258,0.1181,529,approve,0
+40,69300.0,9800.0,12,0,employed,medical,0.345,0.168,499,approve,0
+53,,18000.0,30,0,employed,car,0.374,0.1745,496,approve,0
+31,102000.0,36800.0,10,1,employed,debt consolidation,0.132,0.2464,465,approve,1
+32,35900.0,39500.0,9,0,self-employed,home,0.107,0.4292,404,decline,0
+38,14300.0,17200.0,16,0,employed,debt consolidation,0.045,0.2883,449,decline,0
+44,36700.0,19900.0,23,0,employed,medical,0.213,0.143,513,approve,0
+63,32900.0,23500.0,42,0,self-employed,debt consolidation,0.27,0.1742,496,approve,0
+53,52400.0,27700.0,33,2,employed,medical,0.239,0.3135,440,decline,0
+27,55600.0,22900.0,0,0,employed,home,0.216,0.2053,482,approve,0
+22,38800.0,13600.0,0,1,employed,medical,0.252,0.2757,454,decline,0
+31,76300.0,25700.0,3,1,self-employed,debt consolidation,0.018,0.2279,472,approve,0
+37,34000.0,35300.0,16,1,self-employed,medical,0.154,0.4018,413,decline,0
+53,64600.0,21800.0,27,0,employed,car,0.15,0.0422,609,approve,0
+35,30300.0,5500.0,13,0,self-employed,medical,0.022,0.1776,494,approve,0
+54,51000.0,19400.0,27,1,employed,home,0.079,0.0583,585,approve,1
+64,27000.0,22300.0,39,1,employed,debt consolidation,0.236,0.1491,510,approve,0
+49,27200.0,19200.0,25,2,employed,education,0.111,0.261,459,decline,1
+28,56900.0,27500.0,1,0,employed,education,0.337,0.3415,431,decline,0
+22,57300.0,32400.0,0,1,employed,education,0.239,0.3929,415,decline,1
+28,39600.0,35600.0,6,0,employed,home,0.339,0.5096,381,decline,1
+50,44100.0,16700.0,28,3,employed,car,0.244,0.2381,468,approve,0
+24,22400.0,14200.0,3,0,employed,home,0.048,0.2749,454,decline,0
+54,80500.0,11500.0,26,0,employed,education,0.164,0.0439,606,approve,0
+35,45400.0,9800.0,10,0,self-employed,home,0.037,0.1152,531,approve,0
+37,76300.0,21400.0,14,0,employed,home,0.127,0.0679,573,approve,1
+45,44400.0,13100.0,22,0,employed,debt consolidation,0.082,0.0614,581,approve,0
+45,123800.0,14100.0,20,0,self-employed,car,0.086,0.06,582,approve,0
+35,15500.0,16100.0,13,3,self-employed,education,0.182,0.4172,408,decline,1
+63,43800.0,9400.0,34,1,employed,car,0.394,0.1187,529,approve,0
+22,42100.0,1500.0,0,1,employed,car,0.315,0.2196,475,approve,0
+65,35400.0,1300.0,43,1,self-employed,home,0.06,0.0556,588,approve,0
+66,57700.0,37800.0,43,0,self-employed,car,0.521,0.2989,445,decline,1
+59,35700.0,35500.0,31,2,employed,car,0.142,0.3169,439,decline,0
+64,34700.0,34800.0,44,0,employed,medical,0.12,0.2124,478,approve,0
+31,29500.0,38400.0,8,1,employed,medical,0.261,0.6648,334,decline,1
+62,110700.0,21400.0,35,1,employed,education,0.198,0.0745,566,approve,0
+42,66600.0,29300.0,20,0,employed,medical,0.211,0.1797,493,approve,0
+34,99700.0,23200.0,6,0,employed,medical,0.035,0.1516,508,approve,0
+30,30600.0,32900.0,2,1,employed,car,0.305,0.5208,378,decline,1
+23,,14100.0,0,0,employed,debt consolidation,0.16,0.1095,535,approve,0
+65,71700.0,31100.0,43,0,employed,debt consolidation,0.148,0.1024,540,approve,0
+52,82100.0,24800.0,25,2,employed,home,0.04,0.1669,500,approve,0
+49,45800.0,12300.0,20,2,employed,education,0.248,0.2073,481,approve,0
+49,32400.0,6700.0,27,1,employed,home,0.411,0.1964,486,approve,0
+45,26500.0,12800.0,25,0,employed,car,0.102,0.0997,543,approve,0
+24,,7700.0,1,0,employed,medical,0.108,0.134,519,approve,0
+67,44100.0,22400.0,42,1,self-employed,home,0.224,0.101,542,approve,0
+56,30500.0,10900.0,29,1,employed,home,0.412,0.1965,486,approve,1
+43,18700.0,33500.0,23,0,employed,debt consolidation,0.137,0.5831,360,decline,1
+54,30800.0,35800.0,34,0,employed,education,0.093,0.2404,467,approve,0
+32,95000.0,14400.0,4,0,employed,debt consolidation,0.207,0.1032,540,approve,0
+67,18200.0,27000.0,47,1,self-employed,debt consolidation,0.171,0.3015,445,decline,1
+64,43800.0,34100.0,36,1,employed,education,0.235,0.1829,492,approve,1
+23,29300.0,12100.0,0,0,employed,debt consolidation,0.392,0.3219,438,decline,1
+40,96800.0,25400.0,15,1,employed,medical,0.202,0.2246,473,approve,0
+34,52200.0,10200.0,9,0,employed,car,0.214,0.1252,524,approve,0
+42,83300.0,17300.0,16,0,unemployed,education,0.48,0.2952,447,decline,0
+48,21700.0,2900.0,19,3,self-employed,medical,0.546,0.3825,418,decline,1
+51,33700.0,27100.0,29,1,employed,car,0.177,0.1665,500,approve,0
+37,115700.0,29300.0,8,1,employed,education,0.594,0.401,413,decline,0
+33,39800.0,25600.0,6,0,employed,home,0.245,0.291,448,decline,1
+23,48500.0,9900.0,0,0,employed,car,0.152,0.1133,532,approve,0
+38,93800.0,31700.0,18,1,employed,education,0.084,0.1483,510,approve,0
+24,33300.0,16500.0,0,1,self-employed,debt consolidation,0.047,0.3144,440,decline,0
+52,,8500.0,31,1,employed,home,0.02,0.0732,567,approve,0
+46,61400.0,3800.0,23,1,employed,education,0.007,0.0617,580,approve,0
+60,51900.0,34700.0,40,1,employed,medical,0.183,0.2464,465,approve,0
+42,,18000.0,14,1,self-employed,medical,0.249,0.2661,457,decline,0
+68,69900.0,4700.0,47,1,employed,medical,0.226,0.0442,606,approve,0
+27,84000.0,29400.0,0,0,employed,medical,0.225,0.3388,432,decline,0
+30,53200.0,16900.0,1,1,employed,education,0.279,0.257,460,decline,1
+60,84600.0,7300.0,37,3,unemployed,home,0.462,0.255,461,decline,0
+44,51700.0,25200.0,24,0,employed,debt consolidation,0.318,0.156,506,approve,1
+41,32500.0,36200.0,13,1,self-employed,home,0.092,0.3203,438,decline,0
+46,34600.0,8100.0,17,1,employed,medical,0.197,0.1565,505,approve,0
+29,30600.0,13000.0,2,1,employed,home,0.168,0.274,454,decline,0
+58,25200.0,30700.0,29,0,employed,medical,0.085,0.4972,385,decline,1
+44,56600.0,33600.0,20,0,self-employed,home,0.038,0.1264,523,approve,0
+41,49900.0,12300.0,12,1,employed,car,0.17,0.1652,501,approve,0
+32,60900.0,31200.0,6,1,employed,car,0.328,0.2906,448,decline,1
+58,132200.0,6100.0,37,1,employed,home,0.085,0.0447,605,approve,0
+65,59400.0,32400.0,45,0,employed,education,0.165,0.0818,558,approve,0
+63,60500.0,1800.0,43,0,employed,debt consolidation,0.203,0.025,648,approve,0
+26,43500.0,39400.0,5,1,employed,education,0.035,0.3671,423,decline,0
+43,49600.0,1900.0,21,0,employed,home,0.142,0.0378,617,approve,0
+42,32700.0,11600.0,21,0,unemployed,medical,0.087,0.2668,457,decline,1
+50,33900.0,15700.0,26,1,unemployed,home,0.175,0.2161,477,approve,0
+29,58800.0,2200.0,3,1,employed,education,0.319,0.1624,502,approve,0
+45,67500.0,13200.0,22,0,employed,education,0.318,0.1254,524,approve,0
+68,85300.0,18100.0,47,1,employed,medical,0.123,0.0477,600,approve,0
+45,43200.0,5400.0,16,0,employed,debt consolidation,0.27,0.1388,516,approve,0
+32,49400.0,30200.0,11,0,employed,home,0.426,0.3922,415,decline,1
+29,33000.0,5600.0,3,1,self-employed,debt consolidation,0.377,0.35,429,decline,0
+55,29800.0,2500.0,29,2,employed,education,0.013,0.1247,524,approve,0
+37,18000.0,3800.0,12,0,employed,debt consolidation,0.214,0.2387,468,approve,0
+64,29500.0,3000.0,38,2,employed,education,0.272,0.1292,522,approve,0
+54,37100.0,24800.0,28,2,employed,medical,0.258,0.3111,441,decline,0
+57,58200.0,32500.0,31,1,employed,debt consolidation,0.085,0.1598,504,approve,1
+41,40900.0,9700.0,14,2,employed,debt consolidation,0.191,0.2129,478,approve,0
+59,,34500.0,37,0,employed,car,0.336,0.1464,511,approve,1
+40,25300.0,26500.0,20,1,employed,medical,0.287,0.4381,402,decline,1
+44,48800.0,35800.0,16,0,employed,car,0.191,0.1264,523,approve,0
+61,25300.0,10100.0,37,0,employed,debt consolidation,0.471,0.1401,515,approve,0
+36,66800.0,17500.0,15,2,employed,education,0.24,0.2092,480,approve,0
+67,68900.0,5300.0,41,0,employed,debt consolidation,0.389,0.0588,584,approve,0
+59,99100.0,27400.0,39,2,employed,debt consolidation,0.038,0.1706,498,approve,1
+50,25600.0,16400.0,22,0,employed,debt consolidation,0.085,0.1037,540,approve,1
+54,32000.0,16400.0,30,0,unemployed,car,0.236,0.214,478,approve,0
+32,56400.0,26100.0,8,0,employed,home,0.125,0.1548,506,approve,1
+48,39100.0,20700.0,25,1,employed,education,0.31,0.1813,493,approve,1
+56,48100.0,15800.0,34,2,employed,debt consolidation,0.319,0.1806,493,approve,1
+56,39300.0,29400.0,35,1,unemployed,home,0.401,0.3807,419,decline,0
+45,182100.0,26300.0,25,0,employed,medical,0.056,0.1176,529,approve,0
+61,64300.0,30900.0,38,0,employed,education,0.207,0.0839,556,approve,0
+23,26300.0,11200.0,1,1,employed,medical,0.419,0.4317,404,decline,1
+55,39200.0,13700.0,28,2,employed,debt consolidation,0.211,0.1223,526,approve,0
+48,57000.0,14500.0,26,2,self-employed,education,0.194,0.1426,513,approve,0
+35,39300.0,37300.0,9,0,employed,debt consolidation,0.104,0.3568,426,decline,0
+49,77400.0,30400.0,22,0,employed,medical,0.281,0.1521,508,approve,0
+60,31300.0,3200.0,33,0,employed,debt consolidation,0.125,0.0287,638,approve,0
+69,58400.0,18300.0,41,1,employed,medical,0.063,0.0584,584,approve,1
+49,22900.0,32800.0,25,1,unemployed,education,0.113,0.6074,352,decline,1
+42,93100.0,32600.0,17,0,self-employed,car,0.143,0.1542,507,approve,0
+60,37500.0,36300.0,32,0,employed,education,0.131,0.1781,494,approve,0
+38,36600.0,2500.0,12,0,employed,education,0.19,0.1061,538,approve,0
+65,,14000.0,45,0,unemployed,car,0.359,0.1848,491,approve,0
+30,46000.0,17400.0,7,1,self-employed,debt consolidation,0.432,0.3856,418,decline,0
+35,46300.0,30600.0,8,0,unemployed,car,0.305,0.4253,406,decline,1
+47,36000.0,13900.0,23,2,employed,education,0.269,0.2387,468,approve,0
+28,37400.0,1900.0,0,0,employed,car,0.156,0.1109,534,approve,0
+31,28600.0,3400.0,3,0,employed,car,0.073,0.1632,502,approve,0
+57,70200.0,5100.0,33,0,employed,education,0.282,0.0675,573,approve,0
+45,61700.0,34400.0,21,0,employed,medical,0.156,0.1862,490,approve,1
+30,189700.0,20200.0,7,0,employed,education,0.463,0.3118,441,decline,1
+47,41100.0,11700.0,21,0,self-employed,medical,0.306,0.1371,517,approve,0
+66,54000.0,11400.0,39,1,employed,debt consolidation,0.15,0.0269,643,approve,0
+36,27300.0,2000.0,10,0,employed,debt consolidation,0.175,0.1563,506,approve,1
+69,44100.0,11000.0,44,2,self-employed,home,0.187,0.1216,527,approve,0
+51,47800.0,23900.0,28,1,employed,education,0.163,0.1129,533,approve,0
+60,80100.0,10200.0,35,0,employed,debt consolidation,0.267,0.0652,576,approve,0
+63,43900.0,9300.0,41,0,employed,home,0.14,0.0174,675,approve,0
+39,134600.0,20000.0,16,2,employed,debt consolidation,0.026,0.1854,491,approve,0
+28,65100.0,19700.0,4,2,employed,education,0.245,0.2496,463,approve,1
+44,61600.0,25100.0,16,0,self-employed,education,0.057,0.1287,522,approve,0
+58,89200.0,38900.0,29,3,employed,home,0.558,0.4218,407,decline,1
+32,24300.0,3200.0,4,0,employed,debt consolidation,0.11,0.1791,494,approve,0
+51,46300.0,32200.0,25,3,employed,education,0.094,0.291,448,decline,1
+47,32400.0,32900.0,24,0,employed,home,0.074,0.1845,491,approve,0
+53,200200.0,34200.0,31,1,employed,car,0.119,0.1342,518,approve,0
+25,22700.0,1200.0,3,1,employed,education,0.067,0.2536,462,decline,0
+49,47800.0,27900.0,20,1,employed,medical,0.248,0.2504,463,decline,1
+22,62000.0,30300.0,2,1,self-employed,medical,0.157,0.421,407,decline,1
+39,49700.0,30600.0,17,0,employed,medical,0.334,0.2463,465,approve,0
+58,65400.0,1000.0,37,2,employed,home,0.129,0.0526,593,approve,0
+56,65000.0,36000.0,32,1,self-employed,car,0.238,0.1915,488,approve,1
+33,21100.0,18600.0,5,1,employed,medical,0.45,0.5615,366,decline,1
+45,142100.0,19000.0,17,0,employed,debt consolidation,0.111,0.0898,551,approve,0
+27,38000.0,21400.0,0,1,employed,car,0.033,0.2638,458,decline,0
+53,36600.0,17100.0,25,2,self-employed,car,0.071,0.183,492,approve,0
+28,97300.0,4400.0,8,1,unemployed,debt consolidation,0.094,0.2516,463,decline,0
+41,41700.0,29500.0,15,0,employed,car,0.094,0.1427,513,approve,1
+45,32200.0,27900.0,24,0,employed,debt consolidation,0.172,0.149,510,approve,0
+68,38600.0,25600.0,45,0,employed,car,0.26,0.1112,534,approve,1
+25,76100.0,12700.0,0,1,employed,debt consolidation,0.351,0.2138,478,approve,0
+33,128800.0,34100.0,5,1,unemployed,education,0.281,0.3936,415,decline,0
+58,43200.0,27300.0,31,1,employed,medical,0.205,0.2142,478,approve,0
+53,26900.0,25000.0,31,1,employed,education,0.232,0.269,456,decline,0
+53,35100.0,31700.0,25,0,employed,medical,0.375,0.3639,424,decline,0
+51,45000.0,14400.0,22,0,employed,medical,0.463,0.208,480,approve,0
+53,37600.0,8400.0,33,0,employed,car,0.175,0.0361,621,approve,0
+40,28200.0,2300.0,15,1,self-employed,debt consolidation,0.252,0.2318,470,approve,0
+68,25100.0,29600.0,41,0,self-employed,education,0.174,0.3383,432,decline,0
+41,57100.0,29500.0,18,0,employed,car,0.435,0.3302,435,decline,0
+66,,7400.0,40,0,unemployed,education,0.353,0.1728,497,approve,0
+25,52400.0,37900.0,0,0,employed,car,0.314,0.4123,409,decline,1
+23,31700.0,6100.0,0,1,employed,car,0.314,0.2631,458,decline,0
+28,66200.0,28400.0,0,0,unemployed,education,0.116,0.3502,428,decline,1
+56,39900.0,39600.0,29,0,employed,education,0.156,0.195,486,approve,0
+49,51800.0,31000.0,27,0,employed,debt consolidation,0.324,0.1897,489,approve,0
+48,99400.0,6800.0,22,1,self-employed,medical,0.146,0.1235,525,approve,0
+65,97000.0,34000.0,44,1,employed,home,0.313,0.1493,509,approve,0
+33,45900.0,22700.0,5,0,employed,debt consolidation,0.211,0.1875,490,approve,0
+51,147000.0,36800.0,22,0,employed,car,0.374,0.2015,483,approve,0
+68,49500.0,9600.0,39,0,self-employed,car,0.137,0.0457,603,approve,0
+53,22200.0,39400.0,30,0,unemployed,home,0.176,0.5648,365,decline,1
+49,55400.0,12100.0,25,0,employed,home,0.4,0.1431,513,approve,0
+62,30100.0,17000.0,42,1,self-employed,education,0.144,0.1192,528,approve,0
+38,39700.0,19900.0,9,1,employed,medical,0.337,0.347,430,decline,0
+30,74600.0,9300.0,2,0,self-employed,medical,0.147,0.1429,513,approve,0
+60,39100.0,14400.0,40,0,employed,debt consolidation,0.089,0.0228,655,approve,0
+49,34800.0,9600.0,20,1,employed,debt consolidation,0.367,0.1871,490,approve,0
+28,54900.0,37400.0,6,1,self-employed,medical,0.304,0.489,387,decline,1
+43,30000.0,30300.0,20,0,employed,debt consolidation,0.193,0.3082,442,decline,0
+48,64400.0,23400.0,25,0,employed,debt consolidation,0.334,0.1583,504,approve,0
+58,110900.0,19500.0,35,1,self-employed,car,0.226,0.0883,552,approve,0
+58,110900.0,38100.0,33,0,employed,debt consolidation,0.367,0.1615,503,approve,0
+65,49300.0,6200.0,43,0,self-employed,home,0.132,0.0415,610,approve,0
+59,41200.0,12400.0,37,0,employed,education,0.159,0.0263,644,approve,0
+49,95500.0,20300.0,21,0,self-employed,car,0.151,0.0867,554,approve,0
+58,21100.0,13500.0,33,1,self-employed,home,0.118,0.1925,487,approve,0
+50,121800.0,7500.0,25,1,employed,medical,0.364,0.1495,509,approve,0
+48,70800.0,36000.0,19,1,employed,home,0.231,0.1726,497,approve,1
+29,49300.0,22400.0,5,0,employed,home,0.078,0.1653,501,approve,0
+46,44600.0,1600.0,23,1,employed,debt consolidation,0.367,0.1893,489,approve,0
+65,31900.0,19200.0,45,0,employed,debt consolidation,0.248,0.0847,556,approve,0
+36,64600.0,35500.0,11,0,unemployed,car,0.096,0.32,438,decline,0
+59,55900.0,32300.0,33,0,employed,education,0.114,0.1216,527,approve,0
+29,35300.0,8000.0,8,0,employed,debt consolidation,0.073,0.1185,529,approve,1
+50,62000.0,28500.0,27,1,employed,medical,0.145,0.2272,472,approve,0
+35,26600.0,18700.0,9,0,employed,education,0.227,0.2788,452,decline,0
+67,43100.0,33600.0,42,1,employed,debt consolidation,0.261,0.2106,479,approve,0
+50,31400.0,29400.0,24,0,unemployed,car,0.093,0.2787,453,decline,0
+42,94800.0,2900.0,14,0,employed,medical,0.086,0.0782,562,approve,0
+28,108700.0,36900.0,6,2,employed,car,0.221,0.3745,421,decline,0
+32,32700.0,33300.0,5,1,employed,home,0.085,0.3882,417,decline,1
+25,68900.0,14500.0,5,1,employed,home,0.178,0.1674,500,approve,0
+52,61600.0,36900.0,29,0,employed,education,0.103,0.101,542,approve,0
+47,,34900.0,25,0,self-employed,debt consolidation,0.042,0.1679,499,approve,0
+66,11100.0,10400.0,46,0,unemployed,car,0.468,0.3123,441,decline,1
+31,45100.0,17500.0,3,0,self-employed,education,0.215,0.2281,472,approve,0
+25,38500.0,4700.0,3,2,self-employed,debt consolidation,0.463,0.4512,398,decline,1
+28,13600.0,7300.0,4,1,self-employed,home,0.286,0.4458,400,decline,0
+29,151800.0,39800.0,8,0,employed,car,0.192,0.2501,463,decline,1
+57,71000.0,36800.0,28,0,employed,medical,0.214,0.1514,508,approve,0
+53,68700.0,19700.0,30,0,self-employed,debt consolidation,0.227,0.1139,532,approve,0
+47,63200.0,5200.0,26,0,employed,debt consolidation,0.084,0.0443,605,approve,0
+56,52500.0,37500.0,31,0,employed,medical,0.253,0.1924,487,approve,0
+69,36500.0,6400.0,42,0,employed,medical,0.021,0.0395,614,approve,0
+35,59100.0,4300.0,6,1,employed,education,0.272,0.1387,516,approve,0
+65,173300.0,14400.0,44,1,unemployed,debt consolidation,0.281,0.1694,499,approve,0
+21,49700.0,23600.0,1,1,employed,education,0.235,0.2525,462,decline,0
+64,95100.0,38800.0,37,0,self-employed,debt consolidation,0.41,0.2825,451,decline,1
+38,23400.0,32600.0,15,0,employed,car,0.499,0.593,357,decline,1
+41,31300.0,9500.0,12,0,employed,car,0.207,0.1288,522,approve,0
+53,108500.0,11800.0,32,0,employed,car,0.384,0.1305,521,approve,0
+31,119200.0,3200.0,9,1,employed,education,0.166,0.1083,536,approve,0
+40,27100.0,22100.0,18,0,employed,home,0.133,0.1837,491,approve,0
+48,51200.0,22000.0,24,0,employed,medical,0.332,0.1357,517,approve,1
+45,63400.0,13900.0,24,0,employed,education,0.143,0.0583,585,approve,0
+60,46500.0,21700.0,40,0,employed,home,0.106,0.0478,600,approve,0
+22,69800.0,32400.0,0,0,employed,medical,0.233,0.3791,419,decline,0
+29,27100.0,13400.0,4,0,employed,home,0.39,0.3577,426,decline,1
+64,58800.0,23900.0,40,0,unemployed,medical,0.181,0.1241,525,approve,0
+23,40100.0,28600.0,0,0,employed,medical,0.196,0.4551,397,decline,0
+41,44700.0,23300.0,17,1,self-employed,debt consolidation,0.299,0.2603,459,decline,0
+32,69400.0,3100.0,11,1,employed,car,0.31,0.1334,519,approve,1
+51,23600.0,36900.0,23,0,employed,home,0.62,0.5904,358,decline,0
+34,61700.0,38900.0,10,0,employed,debt consolidation,0.15,0.2301,471,approve,0
+25,19900.0,21200.0,0,0,employed,medical,0.266,0.5514,369,decline,1
+50,35400.0,31200.0,23,0,self-employed,debt consolidation,0.143,0.2067,481,approve,0
+50,61400.0,21500.0,24,1,self-employed,home,0.12,0.0886,552,approve,0
+33,110100.0,22700.0,8,0,self-employed,home,0.218,0.1751,496,approve,0
+29,39300.0,9200.0,9,0,self-employed,home,0.113,0.1593,504,approve,0
+52,76100.0,13600.0,32,0,employed,home,0.384,0.1096,535,approve,0
+32,41100.0,22300.0,3,1,employed,debt consolidation,0.225,0.2676,457,decline,0
+27,34800.0,34400.0,0,0,employed,home,0.126,0.45,398,decline,0
+49,42800.0,36200.0,24,1,employed,medical,0.28,0.316,440,decline,1
+67,134500.0,8300.0,47,0,employed,medical,0.23,0.0496,597,approve,0
+58,79300.0,8000.0,38,1,unemployed,debt consolidation,0.129,0.0728,567,approve,0
+27,45000.0,17400.0,0,1,self-employed,car,0.214,0.2916,448,decline,0
+31,52900.0,22600.0,10,0,employed,car,0.117,0.1036,540,approve,0
+48,53600.0,37500.0,27,1,self-employed,car,0.469,0.4403,401,decline,0
+39,33800.0,32400.0,12,0,self-employed,debt consolidation,0.153,0.2912,448,decline,1
+38,40900.0,32600.0,17,2,employed,home,0.135,0.36,425,decline,0
+24,41600.0,28900.0,0,0,self-employed,car,0.169,0.4412,401,decline,0
+42,62300.0,30000.0,15,0,employed,education,0.538,0.2894,449,decline,0
+33,103700.0,4800.0,12,0,employed,home,0.013,0.0784,562,approve,0
+63,38700.0,39500.0,38,1,self-employed,education,0.021,0.2057,481,approve,0
+26,,6100.0,0,0,employed,education,0.149,0.1185,529,approve,0
+45,54800.0,16600.0,16,1,employed,medical,0.359,0.2317,470,approve,1
+34,65200.0,35700.0,5,0,self-employed,medical,0.438,0.5003,384,decline,0
+59,63200.0,7200.0,39,0,employed,car,0.265,0.0469,601,approve,0
+28,48800.0,8800.0,5,2,employed,education,0.17,0.2512,463,decline,0
+50,66000.0,11400.0,28,1,employed,education,0.255,0.1087,536,approve,0
+33,21500.0,11300.0,7,0,employed,car,0.321,0.3236,437,decline,0
+39,37100.0,35700.0,10,1,employed,car,0.368,0.4596,396,decline,0
+32,65800.0,15200.0,11,0,employed,medical,0.132,0.1113,534,approve,0
+53,36900.0,33900.0,30,1,employed,car,0.19,0.2356,469,approve,0
+40,62700.0,11800.0,12,1,self-employed,medical,0.186,0.2263,473,approve,0
+37,99200.0,15900.0,15,0,unemployed,medical,0.141,0.2105,479,approve,0
+27,26600.0,20100.0,0,1,employed,education,0.104,0.4179,408,decline,0
+49,87100.0,2200.0,21,0,unemployed,car,0.186,0.1377,516,approve,1
+23,43600.0,5000.0,0,0,self-employed,home,0.238,0.1998,484,approve,0
+58,64000.0,20400.0,36,0,employed,medical,0.086,0.0733,567,approve,0
+66,67200.0,8900.0,38,0,employed,debt consolidation,0.107,0.0228,655,approve,0
+67,141800.0,38600.0,40,1,unemployed,car,0.197,0.1922,487,approve,1
+42,20800.0,27600.0,22,2,employed,medical,0.32,0.6038,354,decline,1
+58,,9400.0,32,0,employed,education,0.089,0.053,592,approve,0
+55,49500.0,24300.0,33,1,self-employed,education,0.343,0.1977,485,approve,0
+40,35600.0,18800.0,13,1,employed,debt consolidation,0.353,0.2895,449,decline,0
+49,36500.0,26400.0,20,0,employed,education,0.352,0.1889,489,approve,0
+60,58300.0,21700.0,38,0,employed,medical,0.204,0.0825,558,approve,0
+42,38000.0,28900.0,16,0,employed,debt consolidation,0.243,0.1986,485,approve,0
+57,93200.0,31400.0,32,0,unemployed,car,0.219,0.1554,506,approve,1
+55,39900.0,12500.0,35,1,employed,debt consolidation,0.209,0.0595,583,approve,0
+66,38000.0,19600.0,38,0,self-employed,debt consolidation,0.034,0.0794,561,approve,0
+36,62800.0,25300.0,10,0,employed,medical,0.111,0.1896,489,approve,0
+44,68600.0,3400.0,20,0,employed,education,0.236,0.0853,555,approve,0
+69,27300.0,13000.0,44,0,self-employed,home,0.23,0.1085,536,approve,0
+39,34600.0,36700.0,14,0,employed,home,0.266,0.2699,456,decline,0
+36,49800.0,4400.0,7,1,unemployed,car,0.088,0.2469,464,approve,0
+45,37700.0,16400.0,23,0,employed,debt consolidation,0.086,0.0819,558,approve,0
+61,46700.0,38700.0,34,0,employed,home,0.162,0.1472,511,approve,0
+54,117400.0,7800.0,31,0,self-employed,home,0.232,0.1025,540,approve,0
+52,18600.0,33600.0,25,1,unemployed,debt consolidation,0.121,0.6397,343,decline,1
+61,56100.0,1600.0,33,1,employed,medical,0.215,0.0603,582,approve,0
+37,52700.0,9100.0,17,0,self-employed,home,0.159,0.088,553,approve,0
+34,97000.0,3200.0,6,0,employed,education,0.104,0.0936,548,approve,0
+24,65200.0,9600.0,3,0,self-employed,education,0.219,0.1637,502,approve,0
+35,52700.0,26700.0,7,0,employed,car,0.063,0.144,513,approve,0
+24,104100.0,39100.0,0,1,self-employed,car,0.139,0.3485,429,decline,0
+61,56100.0,26900.0,37,1,self-employed,debt consolidation,0.026,0.1402,515,approve,0
+53,50300.0,27100.0,33,1,employed,home,0.307,0.1531,507,approve,1
+39,106700.0,9700.0,13,2,employed,medical,0.126,0.1993,484,approve,0
+60,43500.0,31800.0,36,0,employed,car,0.1,0.0944,547,approve,0
+52,12600.0,16900.0,31,1,employed,home,0.223,0.2676,457,decline,1
+43,49700.0,30200.0,22,0,employed,home,0.312,0.141,514,approve,0
+35,27700.0,9100.0,12,1,employed,debt consolidation,0.259,0.2267,472,approve,0
+26,100400.0,14200.0,0,0,employed,education,0.16,0.1329,519,approve,0
+68,,27100.0,44,1,employed,car,0.114,0.1115,534,approve,0
+53,23000.0,15600.0,30,0,employed,education,0.39,0.2075,481,approve,0
+54,55900.0,16400.0,28,1,employed,debt consolidation,0.152,0.0606,582,approve,0
+22,,23100.0,2,2,employed,home,0.135,0.2942,447,decline,1
+42,72300.0,22800.0,16,0,employed,education,0.144,0.0838,556,approve,0
+61,51200.0,33100.0,39,0,self-employed,education,0.296,0.1921,487,approve,1
+29,36000.0,39600.0,9,2,unemployed,debt consolidation,0.081,0.5416,372,decline,1
+36,112900.0,3400.0,11,1,employed,home,0.229,0.1127,533,approve,0
+50,62200.0,12300.0,28,0,employed,debt consolidation,0.182,0.0531,592,approve,0
+42,36700.0,8600.0,15,2,self-employed,car,0.369,0.3286,435,decline,0
+50,68300.0,17500.0,22,0,employed,debt consolidation,0.394,0.1575,505,approve,0
+53,58700.0,12000.0,29,1,employed,home,0.501,0.2252,473,approve,0
+69,49000.0,20400.0,45,1,employed,debt consolidation,0.364,0.1053,538,approve,1
+32,37400.0,37500.0,4,0,employed,car,0.221,0.3937,415,decline,1
+31,23800.0,23800.0,4,0,employed,debt consolidation,0.082,0.36,425,decline,0
+59,140200.0,32500.0,38,0,employed,education,0.077,0.0799,560,approve,0
+41,57900.0,18000.0,21,1,employed,medical,0.156,0.1829,492,approve,0
+68,96800.0,35800.0,42,1,self-employed,medical,0.305,0.2477,464,approve,0
+57,78600.0,20000.0,32,0,employed,car,0.12,0.0346,624,approve,0
+41,22600.0,5500.0,21,2,self-employed,education,0.242,0.3083,442,decline,0
+26,93200.0,7300.0,0,1,unemployed,car,0.472,0.3897,416,decline,1
+29,42900.0,18400.0,0,0,employed,medical,0.226,0.2544,461,decline,0
+27,38500.0,8000.0,0,0,self-employed,education,0.346,0.2605,459,decline,1
+52,70600.0,30500.0,24,1,employed,home,0.011,0.1075,537,approve,0
+57,28200.0,33200.0,36,0,self-employed,car,0.402,0.4128,409,decline,0
+66,34600.0,3800.0,44,0,employed,medical,0.369,0.0671,574,approve,0
+41,59500.0,3200.0,16,1,employed,home,0.076,0.0694,571,approve,0
+50,19500.0,31200.0,24,2,employed,medical,0.022,0.6258,347,decline,1
+55,76700.0,37300.0,31,0,employed,debt consolidation,0.285,0.1161,530,approve,0
+33,49600.0,35200.0,13,0,employed,home,0.149,0.2156,477,approve,0
+48,69300.0,24900.0,22,0,employed,car,0.054,0.0737,566,approve,0
+49,31100.0,19800.0,25,0,employed,home,0.172,0.1041,539,approve,0
+61,,38200.0,38,1,employed,medical,0.045,0.2352,469,approve,0
+58,47000.0,34000.0,35,0,employed,debt consolidation,0.156,0.1264,523,approve,0
+64,81800.0,5800.0,40,1,employed,medical,0.082,0.0317,630,approve,0
+50,23500.0,2000.0,25,2,employed,home,0.136,0.1633,502,approve,0
+57,33200.0,26300.0,29,0,unemployed,medical,0.219,0.2327,470,approve,0
+68,52600.0,33200.0,46,0,employed,home,0.246,0.1342,518,approve,0
+31,141000.0,13400.0,6,0,employed,debt consolidation,0.166,0.0969,545,approve,0
+45,39100.0,8500.0,18,0,employed,home,0.116,0.0433,607,approve,0
+45,35200.0,11000.0,25,0,employed,car,0.131,0.055,589,approve,0
+42,52200.0,34400.0,13,1,employed,education,0.435,0.3877,417,decline,0
+29,39800.0,23500.0,0,1,employed,home,0.288,0.3419,431,decline,1
+68,53600.0,18000.0,47,1,employed,medical,0.241,0.0934,548,approve,0
+67,45100.0,25300.0,39,2,employed,medical,0.15,0.2589,460,decline,0
+21,52600.0,38600.0,0,0,employed,car,0.517,0.5054,382,decline,1
+46,46000.0,13000.0,26,2,employed,education,0.519,0.3272,436,decline,0
+26,,39700.0,2,1,employed,home,0.085,0.3227,437,decline,0
+38,54000.0,10600.0,13,0,self-employed,education,0.58,0.2322,470,approve,1
+48,64000.0,20400.0,20,3,employed,education,0.186,0.1653,501,approve,0
+45,56600.0,19500.0,17,0,self-employed,car,0.158,0.082,558,approve,0
+29,20800.0,40000.0,1,2,employed,home,0.359,0.7582,301,decline,1
+57,18200.0,8700.0,37,1,employed,home,0.243,0.1386,516,approve,0
+63,62900.0,8900.0,36,1,self-employed,home,0.566,0.1516,508,approve,0
+42,33200.0,4600.0,13,0,employed,debt consolidation,0.143,0.1044,539,approve,0
+58,41300.0,21300.0,29,0,employed,home,0.135,0.0547,589,approve,0
+21,30600.0,12000.0,0,1,unemployed,home,0.359,0.4636,394,decline,1
+67,46500.0,32800.0,38,0,employed,home,0.307,0.1715,498,approve,0
+63,17600.0,38000.0,41,4,self-employed,debt consolidation,0.209,0.5074,382,decline,1
+31,43500.0,17500.0,3,0,employed,medical,0.106,0.1831,492,approve,0
+43,77200.0,33100.0,17,1,unemployed,education,0.095,0.2098,480,approve,1
+43,94600.0,24400.0,20,0,self-employed,debt consolidation,0.459,0.2822,451,decline,0
+28,56000.0,38800.0,7,0,self-employed,car,0.065,0.2604,459,decline,1
+46,59100.0,14400.0,18,0,self-employed,home,0.118,0.0653,576,approve,0
+65,48000.0,8700.0,39,2,employed,education,0.416,0.1551,506,approve,0
+32,45400.0,26700.0,8,0,employed,medical,0.145,0.2619,459,decline,0
+29,33300.0,6700.0,9,1,employed,medical,0.148,0.2134,478,approve,0
+42,83100.0,22700.0,15,2,employed,education,0.315,0.2571,460,decline,1
+38,43400.0,14800.0,14,0,employed,medical,0.358,0.1599,504,approve,0
+25,30600.0,18100.0,0,1,self-employed,debt consolidation,0.137,0.3842,418,decline,1
+35,48100.0,17500.0,13,2,employed,car,0.195,0.2372,468,approve,1
+50,148400.0,5800.0,27,0,employed,car,0.058,0.044,606,approve,0
+47,35700.0,7300.0,22,1,employed,car,0.188,0.1494,509,approve,0
+37,50000.0,11700.0,8,0,unemployed,car,0.192,0.2466,464,approve,0
+63,32300.0,4300.0,43,0,employed,medical,0.17,0.0366,620,approve,0
+66,51600.0,16700.0,41,1,self-employed,car,0.297,0.1113,534,approve,0
+28,26000.0,22700.0,0,1,employed,medical,0.132,0.4455,400,decline,0
+44,54800.0,1200.0,15,1,employed,education,0.192,0.0738,566,approve,0
+48,43000.0,39300.0,20,0,self-employed,car,0.265,0.2566,461,decline,0
+31,61300.0,34800.0,4,0,employed,home,0.17,0.2797,452,decline,0
+25,78300.0,25500.0,0,1,employed,debt consolidation,0.247,0.2107,479,approve,0
+26,35200.0,15800.0,4,0,employed,debt consolidation,0.107,0.1864,490,approve,0
+65,17900.0,32700.0,37,2,self-employed,medical,0.14,0.5099,381,decline,1
+32,59700.0,26400.0,11,0,employed,education,0.374,0.2887,449,decline,0
+28,,6600.0,5,0,employed,education,0.276,0.1916,488,approve,0
+40,80900.0,22500.0,17,1,unemployed,car,0.144,0.2537,462,decline,1
+29,21300.0,14800.0,7,1,employed,education,0.078,0.3298,435,decline,0
+60,36700.0,25000.0,39,0,employed,home,0.041,0.0653,576,approve,0
+44,47400.0,33100.0,21,0,self-employed,home,0.322,0.1988,484,approve,1
+68,56000.0,36800.0,41,1,self-employed,education,0.358,0.2205,475,approve,0
+46,40000.0,30100.0,26,1,employed,car,0.429,0.4536,397,decline,1
+41,27300.0,17500.0,17,2,employed,education,0.314,0.3829,418,decline,1
+27,67000.0,17300.0,1,0,unemployed,education,0.22,0.2905,448,decline,1
+52,32300.0,26600.0,27,0,employed,debt consolidation,0.06,0.1027,540,approve,0
+33,49300.0,20400.0,4,0,employed,car,0.043,0.1296,521,approve,0
+21,16400.0,35600.0,0,0,employed,car,0.232,0.7362,310,decline,0
+63,38500.0,29300.0,42,0,employed,home,0.226,0.1068,537,approve,0
+30,103200.0,23300.0,8,0,employed,home,0.482,0.3245,437,decline,0
+40,21800.0,21100.0,13,1,employed,debt consolidation,0.242,0.3855,418,decline,0
+64,123400.0,5500.0,36,0,employed,debt consolidation,0.128,0.0307,633,approve,0
+51,57600.0,29200.0,24,0,employed,medical,0.351,0.1934,487,approve,0
+59,34200.0,33900.0,30,0,employed,education,0.304,0.2805,452,decline,0
+68,173300.0,36700.0,42,0,employed,debt consolidation,0.241,0.1302,521,approve,0
+67,68100.0,7900.0,39,0,unemployed,car,0.053,0.0825,558,approve,0
+40,90100.0,15300.0,19,0,employed,debt consolidation,0.104,0.0869,554,approve,0
+37,53900.0,21200.0,17,1,employed,education,0.262,0.2024,483,approve,0
+61,98800.0,3500.0,32,1,employed,debt consolidation,0.203,0.052,593,approve,0
+43,,6400.0,14,0,employed,home,0.167,0.0602,582,approve,0
+34,48400.0,6500.0,11,2,employed,debt consolidation,0.217,0.2068,481,approve,1
+28,44700.0,11500.0,0,0,employed,home,0.08,0.1552,506,approve,0
+54,36300.0,25100.0,31,0,employed,home,0.406,0.2066,481,approve,0
+27,34800.0,1600.0,7,1,employed,education,0.256,0.1914,488,approve,1
+48,52700.0,2500.0,27,1,employed,debt consolidation,0.19,0.0772,563,approve,0
+29,30700.0,3900.0,3,0,employed,home,0.244,0.1814,493,approve,0
+26,58800.0,6400.0,2,0,employed,debt consolidation,0.262,0.154,507,approve,0
+51,94700.0,13900.0,30,0,employed,home,0.171,0.0569,586,approve,0
+57,18700.0,19000.0,37,1,employed,medical,0.144,0.2161,477,approve,0
+31,78200.0,35700.0,3,0,employed,car,0.149,0.2432,466,approve,0
+47,107300.0,6400.0,23,2,employed,home,0.11,0.0978,544,approve,0
+66,49500.0,11600.0,43,0,self-employed,education,0.105,0.0518,594,approve,0
+27,35700.0,36900.0,5,0,employed,medical,0.099,0.4298,404,decline,0
+40,29600.0,40000.0,11,0,employed,debt consolidation,0.187,0.4871,388,decline,0
+50,55400.0,17500.0,30,1,employed,education,0.585,0.2322,470,approve,0
+58,84400.0,1900.0,29,0,employed,education,0.14,0.0379,617,approve,0
+55,53100.0,6700.0,34,2,employed,home,0.092,0.0545,590,approve,0
+38,57100.0,21600.0,10,1,employed,medical,0.074,0.1945,486,approve,0
+53,50600.0,13400.0,28,0,employed,medical,0.116,0.0409,612,approve,0
+25,33600.0,8600.0,0,0,self-employed,debt consolidation,0.23,0.2394,467,approve,0
+50,92400.0,5800.0,29,1,employed,medical,0.253,0.0918,549,approve,1
+23,48500.0,30100.0,0,0,employed,car,0.166,0.2975,446,decline,1
+69,93500.0,8200.0,47,1,employed,debt consolidation,0.102,0.0334,627,approve,0
+27,74500.0,6900.0,0,0,self-employed,home,0.053,0.1489,510,approve,0
+42,43000.0,28400.0,20,0,unemployed,car,0.209,0.2764,453,decline,0
+23,23600.0,12300.0,0,0,employed,medical,0.43,0.3962,414,decline,0
+38,67100.0,2000.0,18,0,employed,education,0.29,0.0784,562,approve,0
+67,59000.0,10300.0,47,1,employed,education,0.141,0.0256,646,approve,0
+66,39000.0,6600.0,43,2,employed,car,0.305,0.1404,515,approve,0
+56,40600.0,36500.0,31,0,employed,debt consolidation,0.132,0.138,516,approve,0
+30,33500.0,13200.0,2,1,employed,home,0.199,0.2503,463,decline,0
+65,166400.0,19300.0,44,2,employed,education,0.166,0.1036,540,approve,0
+42,45700.0,22000.0,17,0,employed,debt consolidation,0.208,0.1062,538,approve,0
+66,46800.0,3800.0,46,0,employed,car,0.397,0.1033,540,approve,0
+21,71300.0,16000.0,0,1,employed,debt consolidation,0.374,0.2538,462,decline,0
+46,58900.0,15100.0,21,1,self-employed,medical,0.162,0.132,520,approve,0
+43,47500.0,26100.0,16,1,employed,medical,0.126,0.2331,470,approve,0
+25,60700.0,39300.0,3,0,employed,car,0.184,0.308,442,decline,0
+69,47900.0,8700.0,43,1,employed,car,0.17,0.0541,590,approve,0
+39,50700.0,28800.0,10,0,employed,car,0.102,0.1688,499,approve,0
+41,38600.0,2400.0,17,0,employed,medical,0.104,0.1052,538,approve,0
+27,65700.0,35300.0,0,0,employed,education,0.131,0.2788,452,decline,0
+63,54700.0,38500.0,40,0,employed,car,0.221,0.0944,547,approve,0
+21,72700.0,33500.0,0,0,employed,medical,0.029,0.2929,447,decline,0
+60,28900.0,10600.0,36,0,employed,car,0.185,0.0547,589,approve,0
+65,60000.0,11100.0,45,2,self-employed,home,0.376,0.1863,490,approve,0
+66,49400.0,25800.0,43,0,employed,medical,0.132,0.1021,541,approve,0
+34,59400.0,3700.0,8,0,employed,medical,0.47,0.2622,459,decline,0
+39,35500.0,17300.0,17,0,employed,medical,0.119,0.1602,503,approve,0
+56,52700.0,32700.0,28,2,self-employed,debt consolidation,0.159,0.2617,459,decline,0
+53,38300.0,7800.0,26,1,employed,car,0.381,0.1823,492,approve,0
+21,39100.0,4700.0,0,0,self-employed,debt consolidation,0.503,0.3072,443,decline,0
+37,35900.0,1600.0,13,0,employed,education,0.07,0.075,565,approve,1
+34,56800.0,8200.0,11,2,employed,debt consolidation,0.187,0.1748,496,approve,0
+36,76000.0,6200.0,9,0,employed,medical,0.346,0.1853,491,approve,0
+52,16600.0,38500.0,30,1,unemployed,debt consolidation,0.167,0.6438,341,decline,1
+33,20200.0,31900.0,10,0,employed,debt consolidation,0.122,0.6019,354,decline,1
+25,88000.0,12300.0,5,1,unemployed,car,0.473,0.3976,414,decline,0
+30,30500.0,11600.0,8,0,employed,car,0.154,0.1563,506,approve,0
+23,22100.0,25100.0,0,0,employed,home,0.312,0.5562,368,decline,0
+65,57600.0,11100.0,45,0,employed,home,0.062,0.0205,663,approve,0
+41,32600.0,19700.0,18,0,employed,education,0.169,0.1591,504,approve,0
+61,28000.0,26600.0,33,0,employed,debt consolidation,0.244,0.206,481,approve,1
+48,47300.0,23400.0,26,0,employed,home,0.256,0.1299,521,approve,0
+58,21000.0,30400.0,32,0,unemployed,education,0.203,0.5261,376,decline,0
+56,23600.0,18300.0,31,2,employed,home,0.161,0.2079,480,approve,0
+54,70300.0,34000.0,34,0,employed,home,0.351,0.1313,520,approve,0
+54,45100.0,1500.0,30,0,employed,debt consolidation,0.241,0.0816,559,approve,0
+54,43800.0,7900.0,31,1,employed,medical,0.199,0.0773,563,approve,0
+35,22000.0,35500.0,15,2,self-employed,medical,0.094,0.6364,344,decline,0
+32,43300.0,6200.0,9,0,employed,debt consolidation,0.073,0.0789,561,approve,0
+28,51200.0,13200.0,8,0,employed,education,0.173,0.1772,495,approve,0
+36,61000.0,33500.0,13,0,unemployed,education,0.447,0.3823,419,decline,0
+28,42000.0,10300.0,0,1,employed,car,0.239,0.2285,472,approve,0
+24,40900.0,24000.0,0,1,employed,car,0.27,0.2857,450,decline,1
+37,33800.0,39400.0,10,0,employed,car,0.466,0.5306,375,decline,1
+67,70400.0,26600.0,38,0,employed,home,0.525,0.1409,514,approve,0
+40,48300.0,31400.0,16,1,employed,car,0.081,0.1787,494,approve,0
+37,49200.0,20700.0,14,0,employed,car,0.272,0.1165,530,approve,0
+58,32200.0,29400.0,29,0,employed,debt consolidation,0.185,0.1756,495,approve,1
+54,60100.0,34200.0,28,0,employed,debt consolidation,0.198,0.1304,521,approve,0
+59,35100.0,33100.0,32,0,employed,home,0.189,0.1698,498,approve,0
+26,67600.0,40000.0,6,0,employed,medical,0.329,0.4125,409,decline,0
+30,25000.0,23100.0,2,2,employed,car,0.21,0.4616,395,decline,1
+45,76900.0,27100.0,16,0,employed,car,0.239,0.1139,532,approve,0
+69,70800.0,35100.0,42,1,employed,education,0.095,0.0903,551,approve,0
+68,97100.0,15100.0,45,1,employed,medical,0.25,0.076,564,approve,0
+65,64300.0,12300.0,42,0,employed,car,0.171,0.0276,641,approve,0
+37,24200.0,12400.0,15,1,employed,debt consolidation,0.16,0.226,473,approve,0
+26,248100.0,5400.0,6,0,employed,home,0.15,0.1192,528,approve,1
+57,37500.0,40000.0,34,1,employed,debt consolidation,0.017,0.1962,486,approve,0
+31,43500.0,38000.0,7,0,employed,debt consolidation,0.197,0.3629,425,decline,1
+55,60500.0,22500.0,26,0,self-employed,education,0.261,0.1685,499,approve,0
+58,,10700.0,30,0,employed,car,0.279,0.1,542,approve,1
+34,62100.0,26900.0,7,0,employed,debt consolidation,0.274,0.1864,490,approve,0
+54,,27700.0,31,0,employed,car,0.03,0.0724,568,approve,1
+25,37600.0,27700.0,0,0,employed,debt consolidation,0.419,0.4878,387,decline,1
+38,56900.0,14000.0,13,0,employed,home,0.442,0.1908,488,approve,0
+36,57900.0,4100.0,13,0,self-employed,debt consolidation,0.389,0.1598,504,approve,0
+54,24800.0,36000.0,26,0,self-employed,home,0.368,0.5276,376,decline,1
+51,42100.0,19600.0,27,0,employed,debt consolidation,0.32,0.1475,510,approve,0
+38,79700.0,21900.0,14,1,self-employed,medical,0.177,0.2292,471,approve,0
+49,113500.0,16900.0,20,1,self-employed,debt consolidation,0.136,0.1138,532,approve,0
+63,43800.0,34700.0,34,0,employed,education,0.234,0.1707,498,approve,0
+50,50700.0,32700.0,29,0,unemployed,education,0.188,0.2464,465,approve,0
+46,32000.0,3300.0,20,1,employed,car,0.061,0.1112,534,approve,0
+37,36600.0,39300.0,11,0,employed,debt consolidation,0.264,0.3302,435,decline,0
+51,63500.0,34400.0,30,0,employed,education,0.136,0.105,538,approve,0
+54,27700.0,29300.0,25,1,employed,debt consolidation,0.06,0.4853,388,decline,0
+55,53100.0,8200.0,27,0,unemployed,education,0.085,0.1047,539,approve,0
+59,40700.0,35100.0,37,1,employed,car,0.149,0.1613,503,approve,1
+31,50600.0,23000.0,3,1,employed,education,0.138,0.2251,473,approve,0
+63,71200.0,18500.0,37,1,employed,car,0.311,0.0712,569,approve,0
+41,27100.0,1400.0,16,1,employed,home,0.214,0.1707,498,approve,0
+35,33300.0,11400.0,14,1,self-employed,home,0.056,0.1721,497,approve,1
+48,64900.0,16300.0,19,0,employed,debt consolidation,0.452,0.1931,487,approve,1
+42,47600.0,19800.0,22,1,employed,home,0.331,0.186,490,approve,0
+53,63300.0,19800.0,25,0,employed,medical,0.219,0.0756,564,approve,0
+48,64300.0,3900.0,21,0,employed,medical,0.435,0.1486,510,approve,0
+65,66700.0,31300.0,41,1,employed,debt consolidation,0.274,0.1782,494,approve,1
+36,54000.0,36100.0,10,0,employed,medical,0.06,0.3191,439,decline,0
+40,35900.0,39600.0,15,0,employed,education,0.168,0.2434,466,approve,0
+43,45600.0,24900.0,22,1,self-employed,education,0.239,0.2233,474,approve,0
+47,88300.0,5300.0,25,1,employed,debt consolidation,0.112,0.0835,557,approve,0
+67,40500.0,31100.0,44,0,unemployed,education,0.286,0.2569,461,decline,0
+27,60600.0,2600.0,0,0,employed,debt consolidation,0.091,0.0822,558,approve,0
+52,10300.0,39200.0,27,0,employed,education,0.116,0.5754,362,decline,1
+32,343800.0,34900.0,10,1,employed,car,0.138,0.2531,462,decline,0
+38,82000.0,3300.0,18,0,employed,debt consolidation,0.414,0.1251,524,approve,1
+67,23700.0,39600.0,46,1,employed,medical,0.131,0.4317,404,decline,0
+63,53600.0,37900.0,43,0,employed,medical,0.422,0.3191,439,decline,0
+55,45900.0,28500.0,26,0,employed,car,0.224,0.1115,534,approve,0
+60,119500.0,23500.0,33,0,employed,debt consolidation,0.428,0.162,502,approve,0
+32,56300.0,24000.0,8,2,self-employed,education,0.049,0.2675,457,decline,0
+34,29500.0,1700.0,6,0,employed,car,0.077,0.1426,513,approve,0
+61,173900.0,3900.0,38,0,employed,medical,0.102,0.043,608,approve,0
+41,47900.0,5600.0,18,0,self-employed,debt consolidation,0.066,0.0805,560,approve,0
+31,31700.0,39300.0,8,0,employed,medical,0.457,0.6,355,decline,1
+53,96100.0,10900.0,33,1,unemployed,education,0.259,0.1612,503,approve,1
+35,47600.0,36500.0,6,0,employed,medical,0.281,0.435,403,decline,1
+21,69600.0,29500.0,0,0,self-employed,home,0.051,0.2682,456,decline,0
+39,42600.0,16600.0,16,0,self-employed,car,0.44,0.2645,458,decline,0
+34,34200.0,4800.0,9,1,employed,education,0.216,0.1718,497,approve,0
+23,49900.0,18400.0,2,1,self-employed,car,0.12,0.2446,465,approve,1
+30,53900.0,34000.0,1,2,self-employed,medical,0.275,0.5425,372,decline,1
+65,122700.0,28300.0,42,0,self-employed,education,0.368,0.1509,509,approve,0
+44,148400.0,39900.0,17,1,employed,car,0.09,0.166,500,approve,0
+49,61000.0,31100.0,20,0,employed,education,0.539,0.2916,448,decline,1
+48,58400.0,39300.0,20,0,unemployed,medical,0.12,0.2923,448,decline,0
+22,63700.0,32700.0,2,1,employed,home,0.231,0.3112,441,decline,0
+43,39900.0,38600.0,23,1,employed,debt consolidation,0.305,0.2744,454,decline,0
+40,70200.0,27300.0,13,1,employed,debt consolidation,0.253,0.2372,468,approve,0
+58,29100.0,37900.0,33,0,employed,car,0.207,0.2873,449,decline,0
+36,47800.0,26300.0,14,0,employed,medical,0.035,0.1579,505,approve,0
+47,56900.0,25000.0,18,0,employed,education,0.219,0.1179,529,approve,0
+66,34500.0,35400.0,37,1,employed,home,0.149,0.2123,478,approve,0
+44,53000.0,39900.0,22,0,employed,education,0.388,0.3042,444,decline,0
+69,32800.0,22000.0,41,0,employed,education,0.053,0.0599,582,approve,0
+34,105200.0,8200.0,5,2,employed,education,0.17,0.1858,490,approve,0
+57,86700.0,7000.0,36,2,self-employed,home,0.07,0.0866,554,approve,0
+28,95400.0,4900.0,8,0,employed,education,0.12,0.0952,546,approve,0
+41,42400.0,39700.0,20,0,employed,debt consolidation,0.3,0.2424,466,approve,0
+44,86400.0,18800.0,19,0,employed,medical,0.292,0.1117,533,approve,0
+45,,26000.0,24,1,employed,home,0.3,0.1782,494,approve,1
+51,78600.0,33800.0,23,0,employed,medical,0.316,0.1645,501,approve,0
+40,43600.0,26700.0,11,1,unemployed,home,0.248,0.3708,422,decline,0
+55,36500.0,29100.0,33,1,unemployed,car,0.079,0.2469,464,approve,0
+32,28400.0,1400.0,4,2,employed,education,0.321,0.3651,424,decline,0
+68,51100.0,31700.0,40,1,employed,car,0.367,0.217,476,approve,0
+22,82700.0,1100.0,0,0,employed,car,0.278,0.1275,523,approve,0
+45,54200.0,15000.0,24,0,employed,home,0.06,0.0548,589,approve,0
+50,20200.0,28900.0,23,1,employed,debt consolidation,0.404,0.6854,328,decline,0
+23,21700.0,16200.0,0,1,self-employed,car,0.448,0.5062,382,decline,1
+43,24400.0,1400.0,15,0,self-employed,home,0.544,0.2528,462,decline,0
+61,118600.0,2000.0,37,1,employed,education,0.232,0.0677,573,approve,0
+65,,6400.0,36,0,employed,home,0.096,0.0334,627,approve,0
+24,133200.0,3900.0,0,0,unemployed,medical,0.239,0.2516,463,decline,0
+64,53400.0,28700.0,37,1,self-employed,education,0.12,0.1519,508,approve,0
+32,67300.0,20900.0,8,0,self-employed,medical,0.35,0.2806,452,decline,1
+31,60100.0,7400.0,3,3,self-employed,debt consolidation,0.26,0.2794,452,decline,0
+27,69300.0,16100.0,0,1,employed,debt consolidation,0.184,0.1781,494,approve,0
+44,76200.0,1900.0,23,1,employed,car,0.2,0.0838,556,approve,0
+22,113800.0,19200.0,0,0,employed,home,0.371,0.2589,460,decline,0
+47,34400.0,30900.0,18,2,employed,car,0.112,0.3408,431,decline,0
+55,26200.0,19000.0,28,0,employed,car,0.25,0.1548,506,approve,0
+28,55300.0,14700.0,4,0,employed,medical,0.12,0.1334,519,approve,0
+68,54500.0,37000.0,45,0,employed,car,0.245,0.1271,523,approve,0
+28,154200.0,39600.0,2,0,unemployed,medical,0.329,0.4501,398,decline,1
+66,,39500.0,38,1,employed,education,0.045,0.1609,503,approve,0
+63,34600.0,15000.0,41,0,self-employed,home,0.233,0.0661,575,approve,1
+28,85000.0,14700.0,0,0,employed,home,0.086,0.1068,537,approve,0
+54,52300.0,22600.0,31,1,employed,medical,0.303,0.1343,518,approve,0
+44,63000.0,34900.0,16,1,unemployed,debt consolidation,0.477,0.428,405,decline,0
+26,34000.0,6300.0,0,0,employed,medical,0.157,0.1704,498,approve,1
+23,19000.0,23900.0,0,2,employed,medical,0.07,0.5084,381,decline,1
+35,53600.0,31600.0,6,1,self-employed,home,0.122,0.3123,441,decline,0
+42,47700.0,30500.0,17,1,self-employed,home,0.491,0.402,413,decline,1
+27,44700.0,2800.0,3,0,employed,car,0.304,0.1771,495,approve,0
+27,35900.0,14700.0,0,0,employed,car,0.247,0.2505,463,decline,1
+32,23700.0,27400.0,9,1,employed,home,0.302,0.5263,376,decline,1
+62,80400.0,36900.0,36,1,employed,debt consolidation,0.228,0.1467,511,approve,0
+44,76600.0,30500.0,20,1,employed,car,0.155,0.157,505,approve,0
+32,48500.0,1300.0,7,2,self-employed,debt consolidation,0.178,0.2128,478,approve,0
+56,79200.0,33200.0,28,1,employed,debt consolidation,0.183,0.1418,514,approve,1
+63,93000.0,28300.0,43,0,employed,medical,0.238,0.142,514,approve,0
+23,46000.0,30100.0,0,0,employed,debt consolidation,0.129,0.2949,447,decline,0
+59,29900.0,15500.0,36,0,employed,car,0.036,0.0634,578,approve,0
+36,54000.0,33000.0,16,1,self-employed,car,0.223,0.2761,453,decline,1
+40,33300.0,3600.0,20,0,employed,medical,0.378,0.1903,488,approve,1
+44,59500.0,34700.0,15,1,employed,education,0.174,0.1473,511,approve,1
+56,24300.0,6900.0,32,0,employed,education,0.172,0.0541,590,approve,0
+56,67000.0,2900.0,33,2,employed,debt consolidation,0.147,0.0569,586,approve,0
+55,36700.0,30100.0,28,0,employed,debt consolidation,0.181,0.1751,496,approve,0
+34,84100.0,23700.0,10,0,employed,debt consolidation,0.258,0.1446,512,approve,0
+40,53900.0,4100.0,18,1,self-employed,car,0.093,0.0943,547,approve,0
+42,46400.0,15100.0,19,0,self-employed,medical,0.27,0.1637,502,approve,0
+57,38900.0,23000.0,28,1,employed,home,0.159,0.0901,551,approve,0
+63,29400.0,32500.0,40,0,self-employed,debt consolidation,0.131,0.2597,459,decline,1
+24,71100.0,1900.0,0,2,employed,education,0.284,0.1917,488,approve,1
+68,45200.0,8500.0,44,2,employed,medical,0.277,0.1389,515,approve,0
+37,17400.0,18000.0,17,0,employed,home,0.258,0.308,442,decline,1
+56,25800.0,26900.0,27,0,employed,medical,0.485,0.3736,421,decline,1
+53,82800.0,36500.0,33,1,employed,education,0.175,0.0996,543,approve,0
+67,71600.0,33800.0,40,0,employed,home,0.346,0.1224,526,approve,0
+55,33500.0,13800.0,33,0,employed,medical,0.204,0.0545,590,approve,0
+64,21500.0,8300.0,39,0,employed,car,0.458,0.1312,520,approve,0
+40,76500.0,16200.0,11,1,employed,medical,0.111,0.2164,477,approve,0
+34,53600.0,16800.0,13,0,self-employed,education,0.52,0.2677,456,decline,0
+21,84200.0,34600.0,0,0,self-employed,medical,0.095,0.3682,423,decline,1
+42,29500.0,36700.0,20,0,employed,car,0.091,0.3546,427,decline,0
+45,37500.0,21700.0,21,0,employed,home,0.483,0.2541,462,decline,0
+30,139700.0,24200.0,10,0,employed,car,0.108,0.1139,532,approve,0
+30,31200.0,3100.0,2,1,employed,car,0.257,0.1952,486,approve,0
+67,81500.0,32700.0,43,1,employed,car,0.232,0.1373,516,approve,0
+50,82200.0,4800.0,21,2,employed,debt consolidation,0.075,0.0808,559,approve,0
+68,117900.0,6000.0,46,0,self-employed,medical,0.304,0.0879,553,approve,0
+55,66600.0,25200.0,29,0,employed,car,0.096,0.0591,584,approve,0
+21,41900.0,23800.0,0,1,employed,education,0.231,0.2744,454,decline,1
+38,66300.0,4000.0,16,1,employed,car,0.294,0.1426,513,approve,0
+45,70100.0,2000.0,23,0,employed,medical,0.37,0.1133,532,approve,1
+55,24200.0,15000.0,26,0,employed,education,0.211,0.0997,543,approve,0
+33,123500.0,23800.0,10,0,employed,education,0.116,0.1412,514,approve,0
+24,57200.0,3300.0,2,0,self-employed,medical,0.321,0.1967,485,approve,0
+54,33100.0,27000.0,26,0,unemployed,home,0.404,0.3684,423,decline,0
+54,64000.0,27700.0,33,0,self-employed,car,0.421,0.2118,479,approve,0
+32,70300.0,14400.0,5,0,employed,education,0.356,0.1798,493,approve,0
+36,16200.0,25300.0,8,1,unemployed,debt consolidation,0.286,0.5957,356,decline,1
+41,206100.0,11700.0,17,1,employed,medical,0.16,0.1682,499,approve,0
+68,57500.0,25200.0,42,0,employed,education,0.192,0.0736,567,approve,0
+58,57200.0,14500.0,37,0,employed,education,0.11,0.029,637,approve,0
+45,47000.0,39600.0,23,0,employed,debt consolidation,0.14,0.2196,475,approve,0
+46,69200.0,19000.0,20,0,employed,medical,0.218,0.1185,529,approve,0
+43,77900.0,38500.0,22,0,self-employed,car,0.109,0.1232,525,approve,0
+64,31900.0,8500.0,41,1,self-employed,car,0.138,0.076,564,approve,0
+29,45600.0,9700.0,2,2,unemployed,debt consolidation,0.198,0.405,412,decline,1
+33,77700.0,6700.0,11,1,employed,medical,0.302,0.2252,473,approve,0
+52,105100.0,37700.0,25,0,employed,medical,0.077,0.159,504,approve,0
+31,126800.0,24200.0,4,0,self-employed,education,0.086,0.1751,496,approve,0
+23,46100.0,28900.0,0,0,employed,debt consolidation,0.167,0.3251,437,decline,0
+44,38200.0,34600.0,22,1,employed,car,0.436,0.4919,386,decline,1
+64,59800.0,26100.0,41,2,employed,home,0.251,0.1983,485,approve,0
+24,27600.0,13700.0,0,2,employed,debt consolidation,0.182,0.4025,412,decline,1
+26,29900.0,15500.0,0,0,employed,debt consolidation,0.085,0.2454,465,approve,0
+25,51400.0,16400.0,2,0,employed,debt consolidation,0.29,0.2405,467,approve,0
+40,39200.0,7700.0,14,0,employed,education,0.285,0.1175,529,approve,0
+36,53500.0,14000.0,8,1,employed,education,0.27,0.2255,473,approve,0
+26,61100.0,16800.0,3,0,employed,home,0.516,0.3144,440,decline,0
+23,93400.0,2100.0,0,3,employed,home,0.059,0.1864,490,approve,1
+33,42100.0,39900.0,5,1,employed,home,0.262,0.4636,394,decline,0
+33,54500.0,2800.0,4,0,self-employed,medical,0.144,0.1367,517,approve,0
+23,42900.0,24200.0,0,2,employed,debt consolidation,0.104,0.3489,429,decline,0
+68,95300.0,34700.0,43,0,employed,home,0.126,0.0995,543,approve,0
+47,81700.0,21600.0,22,1,unemployed,medical,0.254,0.2491,464,approve,0
+49,30900.0,29300.0,28,1,self-employed,home,0.025,0.2441,465,approve,0
+42,28600.0,2000.0,14,0,self-employed,car,0.149,0.1372,517,approve,0
+62,29200.0,17500.0,38,0,self-employed,car,0.159,0.1251,524,approve,0
+65,31400.0,32100.0,40,1,employed,debt consolidation,0.075,0.2093,480,approve,1
+40,40100.0,39000.0,14,1,self-employed,car,0.341,0.36,425,decline,0
+27,63100.0,39000.0,2,0,employed,home,0.16,0.3223,438,decline,0
+26,39800.0,21300.0,0,1,employed,debt consolidation,0.406,0.4102,410,decline,1
+61,49700.0,15400.0,40,1,employed,car,0.376,0.1211,527,approve,0
+52,46500.0,24300.0,24,1,employed,home,0.46,0.3296,435,decline,0
+62,66800.0,35700.0,36,0,self-employed,home,0.034,0.1142,532,approve,0
+45,56100.0,16100.0,19,1,self-employed,medical,0.277,0.1798,493,approve,0
+66,36600.0,9800.0,37,1,unemployed,home,0.205,0.1192,528,approve,1
+30,49900.0,32100.0,8,0,employed,medical,0.076,0.302,444,decline,1
+30,61400.0,3700.0,2,0,employed,car,0.452,0.2355,469,approve,0
+62,84600.0,39800.0,38,0,employed,car,0.122,0.1189,528,approve,0
+34,72000.0,13900.0,6,0,employed,education,0.461,0.265,458,decline,0
+65,20300.0,17300.0,45,1,employed,debt consolidation,0.237,0.1738,496,approve,0
+67,60700.0,11400.0,45,0,employed,car,0.282,0.0531,592,approve,0
+63,38200.0,3400.0,41,0,employed,home,0.544,0.0771,563,approve,0
+41,66700.0,29200.0,19,0,employed,medical,0.088,0.1859,490,approve,0
+39,37800.0,14700.0,16,2,unemployed,home,0.086,0.2936,447,decline,1
+43,41300.0,37000.0,15,1,employed,medical,0.365,0.3711,422,decline,0
+50,50900.0,30600.0,23,1,self-employed,car,0.174,0.1814,493,approve,1
+69,64900.0,33600.0,40,1,self-employed,home,0.176,0.1349,518,approve,0
+22,30300.0,12300.0,0,0,employed,debt consolidation,0.118,0.2151,477,approve,0
+44,45500.0,11900.0,15,0,employed,education,0.135,0.063,579,approve,0
+65,21200.0,33200.0,38,0,employed,debt consolidation,0.032,0.4464,399,decline,1
+43,44900.0,5000.0,17,0,employed,medical,0.196,0.0828,557,approve,0
+65,92700.0,12700.0,41,0,employed,debt consolidation,0.433,0.0784,562,approve,0
+33,62600.0,34900.0,7,2,employed,debt consolidation,0.098,0.3358,433,decline,0
+36,52300.0,8300.0,12,1,employed,education,0.252,0.1687,499,approve,0
+32,16700.0,5900.0,9,0,employed,home,0.345,0.38,419,decline,1
+67,39600.0,11900.0,43,1,employed,medical,0.275,0.0684,572,approve,0
+52,130800.0,21700.0,29,0,employed,medical,0.433,0.1569,505,approve,0
+60,191700.0,36400.0,34,0,employed,debt consolidation,0.176,0.1082,536,approve,0
+44,42700.0,34000.0,22,0,employed,debt consolidation,0.104,0.1359,517,approve,0
+65,51600.0,4500.0,37,0,employed,education,0.215,0.0367,620,approve,0
+41,62200.0,28000.0,19,0,employed,home,0.142,0.0953,546,approve,0
+36,51000.0,10800.0,10,0,employed,education,0.11,0.1294,521,approve,0
+40,65200.0,15500.0,16,0,employed,medical,0.194,0.1286,522,approve,0
+27,127600.0,10900.0,1,1,self-employed,debt consolidation,0.155,0.2215,475,approve,0
+44,52500.0,24900.0,17,1,employed,debt consolidation,0.236,0.205,482,approve,1
+33,56800.0,9100.0,5,2,employed,education,0.285,0.2316,470,approve,1
+59,16300.0,16900.0,35,0,unemployed,home,0.065,0.2889,449,decline,0
+34,52800.0,34100.0,10,0,employed,car,0.263,0.2299,471,approve,0
+57,60800.0,18000.0,36,2,employed,home,0.121,0.082,558,approve,0
+58,90000.0,1900.0,37,0,employed,medical,0.294,0.0636,578,approve,0
+26,84500.0,2100.0,0,1,employed,home,0.17,0.1337,519,approve,0
+28,53700.0,28300.0,0,0,employed,medical,0.115,0.3028,444,decline,0
+53,67500.0,11800.0,32,0,self-employed,education,0.193,0.0863,554,approve,0
+56,,28300.0,32,0,employed,home,0.281,0.1553,506,approve,0
+58,,21000.0,34,2,employed,home,0.442,0.2317,470,approve,0
+51,26900.0,6900.0,26,0,employed,home,0.072,0.0783,562,approve,0
+25,97000.0,10900.0,0,0,employed,education,0.152,0.1364,517,approve,0
+43,82000.0,38200.0,22,0,employed,car,0.174,0.1094,535,approve,0
+62,32700.0,25200.0,38,1,employed,medical,0.312,0.1815,493,approve,0
+60,64600.0,32300.0,38,2,employed,medical,0.032,0.2647,458,decline,0
+43,47100.0,9000.0,14,0,employed,car,0.233,0.103,540,approve,0
+43,63300.0,24800.0,22,0,unemployed,car,0.514,0.3393,432,decline,1
+30,85300.0,33000.0,2,0,employed,debt consolidation,0.211,0.2181,476,approve,0
+34,40900.0,37400.0,11,0,employed,home,0.318,0.3305,435,decline,1
+32,43500.0,9400.0,10,0,employed,home,0.223,0.1199,528,approve,0
+63,70200.0,11000.0,43,0,self-employed,home,0.051,0.0379,617,approve,0
+44,55300.0,23900.0,15,0,employed,debt consolidation,0.477,0.2532,462,decline,0
+28,37500.0,36700.0,7,0,employed,medical,0.296,0.505,382,decline,1
+29,78800.0,21700.0,6,1,self-employed,medical,0.235,0.2941,447,decline,0
+22,43900.0,37500.0,1,1,employed,education,0.151,0.4614,395,decline,0
+35,80900.0,34100.0,14,1,employed,home,0.132,0.1663,500,approve,0
+21,15900.0,13100.0,1,0,self-employed,medical,0.261,0.4238,406,decline,1
+43,84100.0,19600.0,19,1,employed,debt consolidation,0.095,0.1286,522,approve,1
+63,71000.0,38000.0,39,0,employed,car,0.179,0.0804,560,approve,0
+23,22500.0,34400.0,0,1,employed,medical,0.049,0.6545,338,decline,1
+46,38600.0,13000.0,21,0,employed,education,0.105,0.0819,558,approve,0
+65,43900.0,12500.0,39,0,employed,debt consolidation,0.046,0.0322,629,approve,0
+60,111000.0,15400.0,31,2,employed,home,0.412,0.1962,486,approve,0
+21,25300.0,29700.0,1,2,employed,debt consolidation,0.13,0.6331,345,decline,1
+37,37400.0,28200.0,12,0,employed,home,0.195,0.2552,461,decline,1
+64,29800.0,15500.0,37,1,self-employed,education,0.199,0.1212,527,approve,0
+67,81700.0,37500.0,44,0,self-employed,debt consolidation,0.363,0.1662,500,approve,1
+31,55200.0,36600.0,7,1,unemployed,education,0.196,0.4554,397,decline,1
+34,58500.0,18300.0,5,2,employed,medical,0.306,0.3296,435,decline,1
+36,110800.0,10600.0,14,1,employed,medical,0.241,0.1754,496,approve,0
+37,26400.0,39200.0,8,0,employed,education,0.076,0.5752,362,decline,1
+56,111800.0,35300.0,27,0,employed,medical,0.227,0.1493,509,approve,0
+54,78500.0,14900.0,25,0,employed,education,0.063,0.0495,597,approve,0
+52,44600.0,31800.0,29,1,employed,education,0.49,0.3996,413,decline,1
+34,84800.0,5800.0,10,1,unemployed,car,0.138,0.2353,469,approve,0
+47,95200.0,15500.0,25,0,employed,home,0.205,0.081,559,approve,0
+46,68800.0,13800.0,17,3,employed,debt consolidation,0.323,0.2617,459,decline,0
+35,44600.0,38300.0,6,1,employed,debt consolidation,0.121,0.3682,423,decline,1
+39,74500.0,30700.0,10,1,self-employed,car,0.136,0.2678,456,decline,1
+66,44100.0,35900.0,44,0,unemployed,debt consolidation,0.177,0.2495,463,approve,0
+21,45100.0,5300.0,0,1,employed,education,0.345,0.2436,466,approve,1
+32,65100.0,32000.0,12,1,unemployed,debt consolidation,0.224,0.3463,430,decline,0
+43,35100.0,32500.0,21,0,employed,car,0.373,0.3693,423,decline,1
+38,81000.0,35300.0,10,2,employed,medical,0.461,0.5072,382,decline,1
+59,82600.0,30700.0,39,1,employed,debt consolidation,0.137,0.1166,530,approve,0
+31,30100.0,24800.0,8,0,self-employed,education,0.128,0.3364,433,decline,0
+23,59100.0,21100.0,0,0,employed,education,0.158,0.1498,509,approve,0
+62,46300.0,38900.0,42,0,employed,home,0.197,0.1258,524,approve,0
+39,49100.0,18000.0,10,1,employed,home,0.371,0.3149,440,decline,0
+35,22500.0,28000.0,10,0,employed,education,0.275,0.5289,376,decline,0
+35,51800.0,8000.0,12,0,employed,debt consolidation,0.302,0.1309,520,approve,0
+47,72300.0,13300.0,22,1,employed,car,0.041,0.1044,539,approve,0
+60,44200.0,31400.0,31,1,employed,education,0.22,0.1989,484,approve,0
+68,49700.0,23400.0,39,0,employed,home,0.01,0.0655,576,approve,0
+49,26600.0,22900.0,29,1,employed,debt consolidation,0.51,0.3518,428,decline,0
+62,54300.0,6000.0,41,0,self-employed,education,0.434,0.1252,524,approve,0
+54,65700.0,9000.0,29,0,employed,debt consolidation,0.244,0.0874,553,approve,0
+59,27200.0,38300.0,32,0,unemployed,debt consolidation,0.212,0.4975,385,decline,1
+30,64900.0,14700.0,8,0,self-employed,home,0.131,0.1151,531,approve,0
+48,25900.0,22000.0,25,1,unemployed,medical,0.308,0.4165,408,decline,0
+39,121000.0,15900.0,13,0,unemployed,car,0.359,0.2493,463,approve,0
+24,25900.0,39200.0,3,0,employed,medical,0.385,0.7453,306,decline,1
+69,32300.0,22700.0,44,1,employed,education,0.223,0.0899,551,approve,0
+35,37900.0,7500.0,9,0,employed,home,0.194,0.1122,533,approve,0
+48,61100.0,28400.0,26,1,employed,medical,0.192,0.2303,471,approve,0
+58,26900.0,26500.0,33,0,self-employed,education,0.262,0.3027,444,decline,0
+58,76700.0,6200.0,31,0,employed,car,0.236,0.0769,563,approve,1
+46,41400.0,33100.0,23,1,employed,medical,0.219,0.3197,438,decline,1
+37,61600.0,1700.0,15,0,self-employed,debt consolidation,0.497,0.1827,492,approve,0
+31,24500.0,17800.0,6,0,self-employed,medical,0.273,0.3841,418,decline,0
+39,22500.0,5000.0,16,0,employed,debt consolidation,0.149,0.1381,516,approve,0
+39,101500.0,36600.0,12,0,employed,car,0.052,0.2031,483,approve,0
+28,37300.0,8100.0,3,0,employed,debt consolidation,0.128,0.1224,526,approve,1
+23,47200.0,36200.0,1,1,employed,home,0.23,0.4975,385,decline,1
+44,56000.0,30200.0,21,0,employed,education,0.166,0.1164,530,approve,0
+43,89700.0,3000.0,15,0,employed,car,0.105,0.0478,600,approve,0
+25,74000.0,33500.0,0,1,employed,home,0.323,0.3507,428,decline,0
+49,43300.0,2100.0,23,0,self-employed,debt consolidation,0.321,0.1358,517,approve,0
+36,53500.0,34700.0,14,0,employed,car,0.153,0.1408,514,approve,0
+48,43400.0,16100.0,25,0,employed,education,0.274,0.1408,514,approve,0
+42,36600.0,35800.0,18,0,employed,education,0.108,0.1963,486,approve,1
+36,32600.0,4300.0,14,0,employed,home,0.219,0.0885,552,approve,0
+21,107800.0,12000.0,0,1,employed,home,0.334,0.2173,476,approve,0
+65,30600.0,24500.0,43,1,employed,home,0.097,0.1244,525,approve,0
+37,20500.0,7800.0,16,0,self-employed,home,0.142,0.2265,473,approve,0
+28,39000.0,22400.0,2,1,self-employed,debt consolidation,0.143,0.3311,435,decline,1
+52,66600.0,27100.0,30,2,employed,home,0.45,0.3377,432,decline,1
+30,63400.0,6300.0,9,0,employed,home,0.208,0.1037,539,approve,0
+46,20600.0,39700.0,17,0,employed,car,0.187,0.5647,365,decline,1
+50,15900.0,14300.0,24,1,employed,car,0.152,0.2896,449,decline,1
+56,220400.0,19200.0,31,1,employed,debt consolidation,0.341,0.1555,506,approve,0
+47,75300.0,3100.0,21,0,self-employed,education,0.191,0.0687,572,approve,0
+62,28900.0,20400.0,39,0,employed,home,0.118,0.084,556,approve,0
+51,48600.0,10700.0,23,0,employed,car,0.469,0.2165,477,approve,0
+57,77800.0,1800.0,34,2,self-employed,medical,0.389,0.1921,488,approve,0
+66,83000.0,37200.0,37,0,employed,education,0.129,0.098,544,approve,0
+63,77100.0,27700.0,39,0,employed,medical,0.394,0.1584,504,approve,0
+37,33200.0,13700.0,13,1,employed,education,0.533,0.3399,432,decline,0
+64,33600.0,25000.0,40,1,employed,medical,0.414,0.1995,484,approve,1
+33,63100.0,34800.0,10,0,employed,education,0.365,0.3032,444,decline,0
+33,21900.0,22800.0,6,1,self-employed,debt consolidation,0.242,0.468,393,decline,0
+61,75600.0,33200.0,35,2,employed,home,0.025,0.1814,493,approve,0
+66,,29100.0,43,0,employed,medical,0.547,0.2744,454,decline,1
+28,61000.0,10600.0,2,0,employed,education,0.16,0.1294,521,approve,1
+64,41500.0,29300.0,36,0,employed,education,0.16,0.1142,532,approve,0
+41,98600.0,25200.0,19,1,self-employed,car,0.184,0.2059,481,approve,0
+69,46100.0,10400.0,49,1,employed,car,0.307,0.0794,561,approve,0
+27,55000.0,12700.0,2,1,employed,home,0.393,0.3417,431,decline,0
+42,75300.0,38900.0,19,1,employed,debt consolidation,0.235,0.1875,490,approve,0
+46,52200.0,21700.0,23,2,employed,car,0.593,0.38,419,decline,0
+35,46500.0,5500.0,13,0,self-employed,home,0.062,0.0914,550,approve,0
+23,40000.0,19500.0,2,0,employed,medical,0.229,0.2829,451,decline,1
+28,43500.0,34400.0,2,0,unemployed,medical,0.502,0.6007,354,decline,1
+44,38800.0,21200.0,23,1,employed,debt consolidation,0.258,0.1958,486,approve,0
+25,77600.0,25600.0,3,0,employed,education,0.251,0.2333,470,approve,0
+65,117600.0,2900.0,45,5,employed,home,0.129,0.1031,540,approve,0
+57,57900.0,27600.0,36,3,employed,education,0.352,0.2717,455,decline,1
+67,26700.0,11000.0,40,1,self-employed,debt consolidation,0.17,0.1168,530,approve,0
+64,97800.0,31900.0,39,1,employed,home,0.43,0.2511,463,decline,0
+44,30600.0,5300.0,18,0,employed,car,0.161,0.0937,548,approve,0
+30,60400.0,23600.0,8,1,self-employed,home,0.09,0.2131,478,approve,0
+58,104700.0,38300.0,31,1,employed,medical,0.271,0.2086,480,approve,0
+21,57500.0,13500.0,0,1,employed,medical,0.327,0.2287,472,approve,0
+23,68700.0,6100.0,0,0,unemployed,car,0.067,0.2185,476,approve,0
+29,46700.0,4600.0,4,3,employed,debt consolidation,0.348,0.3104,441,decline,1
+29,80400.0,15400.0,6,0,employed,home,0.342,0.188,489,approve,0
+59,38300.0,22800.0,38,0,employed,debt consolidation,0.287,0.1288,522,approve,0
+66,36300.0,14800.0,43,2,employed,home,0.129,0.0971,545,approve,0
+24,73600.0,35400.0,4,1,employed,medical,0.057,0.3203,438,decline,1
+65,29700.0,6900.0,37,0,employed,medical,0.175,0.0617,580,approve,0
+63,56200.0,28100.0,41,1,self-employed,medical,0.144,0.238,468,approve,1
+59,44000.0,16500.0,37,1,unemployed,car,0.06,0.1195,528,approve,0
+25,79700.0,33200.0,0,0,employed,car,0.347,0.3336,434,decline,0
+30,78000.0,38900.0,4,0,employed,car,0.275,0.2607,459,decline,0
+32,29800.0,34800.0,4,0,employed,debt consolidation,0.139,0.5864,359,decline,1
+49,67300.0,20500.0,27,0,employed,education,0.14,0.0693,571,approve,1
+48,72500.0,15700.0,21,0,employed,home,0.099,0.0711,569,approve,0
+47,42300.0,34700.0,22,3,employed,home,0.263,0.4162,408,decline,1
+37,63900.0,10400.0,17,0,self-employed,education,0.487,0.2013,483,approve,0
+22,28300.0,28200.0,0,0,self-employed,home,0.224,0.5981,355,decline,1
+23,41000.0,27400.0,2,1,employed,education,0.047,0.267,457,decline,1
+29,39100.0,2100.0,2,0,employed,debt consolidation,0.191,0.1254,524,approve,0
+68,134500.0,30700.0,39,1,self-employed,medical,0.227,0.2098,480,approve,0
+23,38000.0,28500.0,0,0,unemployed,education,0.218,0.5138,380,decline,1
+58,40800.0,7900.0,29,0,employed,education,0.183,0.0492,598,approve,0
+33,60800.0,29400.0,9,1,employed,education,0.504,0.42,407,decline,0
+40,48700.0,31000.0,17,0,employed,car,0.485,0.38,419,decline,1
+58,75500.0,33800.0,30,0,employed,debt consolidation,0.312,0.1396,515,approve,0
+68,77100.0,34500.0,41,0,employed,debt consolidation,0.348,0.1331,519,approve,0
+68,130500.0,31300.0,46,0,employed,medical,0.272,0.1533,507,approve,0
+61,46400.0,27600.0,38,0,employed,medical,0.319,0.1649,501,approve,1
+43,26100.0,7100.0,16,0,employed,education,0.249,0.1248,524,approve,0
+30,23400.0,1400.0,8,0,employed,education,0.465,0.3342,434,decline,0
+51,82400.0,22400.0,26,0,employed,medical,0.276,0.0896,551,approve,0
+49,51700.0,6300.0,24,1,employed,education,0.058,0.0852,555,approve,0
+64,62900.0,12400.0,38,0,self-employed,medical,0.166,0.0481,599,approve,0
+35,71600.0,37000.0,13,0,employed,education,0.097,0.1632,502,approve,1
+37,45100.0,36300.0,11,0,self-employed,education,0.288,0.3422,431,decline,0
+37,47100.0,29900.0,11,1,employed,car,0.282,0.2979,446,decline,1
+56,101100.0,24000.0,27,1,employed,debt consolidation,0.475,0.278,453,decline,1
+50,37900.0,17300.0,26,1,employed,car,0.324,0.1791,494,approve,0
+25,25600.0,36800.0,0,0,employed,car,0.157,0.677,331,decline,1
+38,29300.0,11400.0,14,1,employed,debt consolidation,0.287,0.2604,459,decline,0
+42,57100.0,14600.0,20,0,employed,education,0.186,0.0798,560,approve,1
+45,31400.0,20200.0,19,3,employed,medical,0.312,0.3223,438,decline,1
+30,56100.0,15400.0,6,0,employed,education,0.183,0.166,500,approve,1
+42,132500.0,23200.0,22,1,self-employed,debt consolidation,0.259,0.2249,473,approve,0
+48,46100.0,18600.0,25,1,employed,education,0.34,0.1883,489,approve,1
+68,30000.0,21700.0,41,0,employed,education,0.264,0.1,542,approve,0
+69,73300.0,6600.0,44,0,employed,car,0.317,0.0526,593,approve,0
+43,95100.0,14100.0,19,0,unemployed,education,0.382,0.2607,459,decline,0
+30,148700.0,14500.0,10,0,employed,education,0.373,0.1972,485,approve,0
+32,54700.0,28900.0,10,0,self-employed,home,0.17,0.2928,448,decline,0
+30,59100.0,22200.0,10,1,employed,home,0.085,0.1451,512,approve,0
+63,52600.0,39900.0,38,1,employed,car,0.299,0.2417,466,approve,0
+49,44400.0,22300.0,28,1,employed,car,0.271,0.18,493,approve,0
+53,43500.0,39500.0,26,1,employed,debt consolidation,0.21,0.2184,476,approve,0
+68,53400.0,15600.0,46,1,unemployed,car,0.551,0.2535,462,decline,0
+31,29300.0,2000.0,4,0,employed,debt consolidation,0.155,0.1666,500,approve,0
+28,52000.0,20300.0,2,0,employed,home,0.34,0.2739,454,decline,0
+21,68900.0,16700.0,0,1,unemployed,medical,0.439,0.3981,414,decline,1
+53,42700.0,27600.0,24,0,employed,debt consolidation,0.215,0.1191,528,approve,0
+32,27900.0,39500.0,12,0,employed,home,0.142,0.5549,368,decline,0
+56,196200.0,37900.0,31,0,employed,medical,0.15,0.1466,511,approve,1
+58,20600.0,32700.0,35,1,self-employed,home,0.267,0.5345,374,decline,1
+32,29300.0,15600.0,12,0,employed,debt consolidation,0.123,0.1739,496,approve,0
+51,43900.0,34900.0,29,0,employed,debt consolidation,0.292,0.2059,481,approve,0
+50,101600.0,37200.0,22,0,employed,education,0.167,0.1168,530,approve,0
+32,,34300.0,10,0,employed,home,0.236,0.2704,456,decline,0
+49,17800.0,35200.0,22,2,unemployed,home,0.287,0.6653,334,decline,1
+30,48400.0,11700.0,6,0,employed,education,0.194,0.1913,488,approve,0
+44,33800.0,25200.0,24,0,employed,debt consolidation,0.269,0.193,487,approve,0
+42,62500.0,18800.0,17,0,employed,education,0.163,0.0772,563,approve,0
+45,51600.0,39800.0,25,0,employed,car,0.192,0.1743,496,approve,1
+30,48300.0,26400.0,4,0,employed,medical,0.156,0.2615,459,decline,1
+35,79500.0,25000.0,15,1,employed,debt consolidation,0.02,0.1366,517,approve,0
+48,38700.0,29500.0,28,3,employed,debt consolidation,0.111,0.3251,437,decline,1
+27,57300.0,19300.0,4,0,employed,medical,0.516,0.3484,429,decline,0
+43,81000.0,32900.0,20,1,employed,home,0.087,0.1132,532,approve,0
+33,37200.0,29400.0,8,1,employed,education,0.361,0.4666,394,decline,0
+41,33900.0,39700.0,18,0,employed,medical,0.137,0.2909,448,decline,1
+32,61900.0,35300.0,9,0,employed,medical,0.333,0.4005,413,decline,1
+45,59700.0,6100.0,24,0,self-employed,car,0.182,0.0614,581,approve,0
+54,43000.0,37100.0,25,2,employed,medical,0.198,0.4169,408,decline,0
+47,77300.0,11500.0,22,0,employed,education,0.057,0.0602,582,approve,0
+60,31500.0,22700.0,31,0,employed,car,0.165,0.0868,554,approve,0
+66,190000.0,15500.0,46,1,employed,debt consolidation,0.457,0.1458,511,approve,0
+51,88400.0,23700.0,23,0,employed,home,0.031,0.0848,556,approve,0
+48,46100.0,14500.0,27,1,unemployed,medical,0.136,0.1951,486,approve,0
+29,100100.0,1900.0,5,0,unemployed,education,0.333,0.2506,463,decline,1
+32,56400.0,11600.0,10,0,unemployed,education,0.351,0.2834,451,decline,0
+35,58300.0,23100.0,15,0,unemployed,medical,0.281,0.2571,460,decline,1
+64,49800.0,24700.0,41,3,self-employed,debt consolidation,0.063,0.2125,478,approve,0
+45,34200.0,4400.0,20,0,self-employed,home,0.233,0.1156,531,approve,0
+36,34600.0,37600.0,15,1,self-employed,car,0.126,0.3437,431,decline,0
+54,200600.0,35500.0,25,2,employed,home,0.293,0.2943,447,decline,0
+55,37100.0,35100.0,30,0,employed,home,0.265,0.2716,455,decline,0
+36,35700.0,37400.0,16,2,employed,home,0.339,0.5046,383,decline,1
+21,23100.0,16900.0,0,0,employed,education,0.311,0.3984,414,decline,0
+50,21100.0,12300.0,25,0,employed,education,0.085,0.1539,507,approve,0
+29,53100.0,37300.0,7,1,self-employed,debt consolidation,0.111,0.3166,439,decline,0
+26,50300.0,14900.0,1,2,self-employed,debt consolidation,0.413,0.4232,406,decline,1
+48,30200.0,37600.0,28,0,employed,education,0.239,0.3558,427,decline,0
+57,63200.0,31700.0,29,1,employed,education,0.15,0.1321,520,approve,0
+41,59400.0,8600.0,14,0,employed,debt consolidation,0.05,0.0636,578,approve,0
+54,70100.0,39800.0,27,1,self-employed,medical,0.241,0.2489,464,approve,0
+67,21600.0,27500.0,38,0,employed,car,0.181,0.2719,455,decline,1
+57,23800.0,4400.0,32,0,employed,medical,0.261,0.1056,538,approve,0
+57,170400.0,30600.0,31,0,employed,debt consolidation,0.158,0.1253,524,approve,0
+37,43400.0,12100.0,14,0,self-employed,home,0.224,0.1234,525,approve,0
+63,63800.0,28700.0,41,0,employed,medical,0.21,0.1416,514,approve,0
+30,66400.0,3900.0,2,2,employed,home,0.3,0.2045,482,approve,0
+62,93800.0,35900.0,40,0,employed,medical,0.16,0.1508,509,approve,0
+53,35200.0,17700.0,32,0,employed,debt consolidation,0.126,0.0485,599,approve,0
+64,39900.0,25900.0,40,0,self-employed,home,0.358,0.1509,509,approve,0
+56,36300.0,35600.0,31,1,self-employed,debt consolidation,0.222,0.2567,461,decline,0
+29,74500.0,26400.0,2,1,employed,car,0.22,0.2047,482,approve,1
+49,63800.0,7100.0,29,0,employed,debt consolidation,0.142,0.0496,597,approve,0
+56,46100.0,5000.0,36,2,employed,medical,0.112,0.0919,549,approve,0
+69,64500.0,25900.0,44,1,employed,home,0.048,0.0882,552,approve,0
+26,48300.0,38700.0,5,0,employed,debt consolidation,0.492,0.5062,382,decline,0
+53,41300.0,18600.0,29,0,employed,education,0.063,0.0691,572,approve,0
+58,24600.0,11400.0,30,1,self-employed,education,0.242,0.2079,480,approve,0
+58,54100.0,28400.0,30,0,employed,home,0.116,0.1017,541,approve,0
+48,71100.0,28500.0,20,2,employed,car,0.179,0.2612,459,decline,1
+66,52500.0,2700.0,43,1,employed,medical,0.158,0.0413,611,approve,0
+69,77800.0,8000.0,49,0,self-employed,debt consolidation,0.349,0.0941,547,approve,0
+34,,30000.0,6,0,unemployed,car,0.27,0.4029,412,decline,1
+41,84600.0,12900.0,21,0,employed,medical,0.013,0.1071,537,approve,0
+44,28100.0,33800.0,17,1,unemployed,debt consolidation,0.112,0.4975,385,decline,0
+34,42700.0,34400.0,6,0,self-employed,debt consolidation,0.24,0.4305,404,decline,1
+42,32900.0,15800.0,21,0,self-employed,home,0.495,0.2845,450,decline,0
+47,21100.0,39400.0,23,2,employed,debt consolidation,0.254,0.6909,326,decline,1
+51,65300.0,8500.0,24,1,employed,education,0.305,0.1191,528,approve,0
+49,117500.0,14900.0,24,2,employed,medical,0.287,0.1836,492,approve,0
+59,11800.0,30600.0,32,0,employed,car,0.14,0.53,375,decline,1
+68,50800.0,15400.0,43,0,self-employed,medical,0.3,0.089,552,approve,0
+22,60100.0,37100.0,0,0,employed,car,0.152,0.3413,431,decline,0
+51,100200.0,24800.0,26,1,employed,car,0.118,0.1134,532,approve,0
+47,39500.0,2600.0,24,0,employed,car,0.144,0.0512,594,approve,0
+69,27100.0,20600.0,44,0,self-employed,car,0.213,0.1381,516,approve,0
+34,50100.0,19700.0,7,0,self-employed,car,0.255,0.1854,491,approve,0
+66,57100.0,39200.0,37,1,employed,medical,0.348,0.2918,448,decline,0
+53,32800.0,27700.0,32,0,employed,home,0.342,0.1885,489,approve,0
+24,65500.0,27400.0,0,1,employed,debt consolidation,0.39,0.3481,429,decline,0
+46,91400.0,37100.0,21,0,employed,education,0.116,0.1187,528,approve,0
+42,34500.0,17300.0,20,1,employed,medical,0.401,0.3341,434,decline,0
+57,54600.0,20800.0,28,0,unemployed,home,0.225,0.1565,505,approve,0
+67,60800.0,16000.0,47,3,employed,medical,0.235,0.1677,499,approve,0
+28,55000.0,14500.0,7,1,employed,home,0.057,0.1752,496,approve,0
+50,33400.0,39200.0,21,0,employed,car,0.049,0.1866,490,approve,1
+65,43500.0,19100.0,41,1,employed,home,0.165,0.0388,616,approve,0
+63,40800.0,33500.0,41,1,employed,medical,0.281,0.29,448,decline,0
+32,91600.0,19900.0,5,0,employed,debt consolidation,0.303,0.1701,498,approve,0
+58,58500.0,34900.0,35,1,employed,home,0.267,0.1694,499,approve,0
+44,56600.0,19800.0,17,1,employed,medical,0.216,0.1724,497,approve,0
+54,26400.0,20000.0,33,0,employed,debt consolidation,0.184,0.1339,519,approve,0
+36,17500.0,3400.0,14,1,employed,home,0.149,0.2488,464,approve,0
+53,21200.0,30900.0,24,0,employed,car,0.345,0.574,362,decline,1
+42,101000.0,3600.0,21,0,employed,debt consolidation,0.341,0.1146,531,approve,0
+66,38700.0,11400.0,39,1,employed,education,0.047,0.0304,634,approve,0
+59,23700.0,6500.0,38,0,unemployed,car,0.274,0.2518,462,decline,0
+68,79100.0,9400.0,43,0,employed,car,0.353,0.0607,581,approve,0
+52,26900.0,31200.0,27,1,employed,car,0.117,0.5668,365,decline,0
+66,41200.0,14400.0,37,0,self-employed,medical,0.254,0.0803,560,approve,0
+47,45000.0,23100.0,27,1,employed,debt consolidation,0.29,0.1835,492,approve,0
+50,26700.0,14200.0,29,0,unemployed,education,0.075,0.2735,454,decline,0
+60,18300.0,19900.0,36,0,self-employed,car,0.202,0.2058,481,approve,0
+55,30800.0,31100.0,34,0,employed,home,0.26,0.2828,451,decline,1
+63,120900.0,10200.0,37,1,self-employed,debt consolidation,0.326,0.1194,528,approve,0
+30,44600.0,39600.0,10,1,employed,car,0.374,0.4744,391,decline,1
+24,48800.0,29200.0,0,1,employed,debt consolidation,0.148,0.3141,440,decline,0
+41,33500.0,37300.0,18,0,employed,debt consolidation,0.266,0.27,456,decline,0
+34,29900.0,26300.0,14,0,employed,medical,0.277,0.3245,437,decline,0
+63,47500.0,12000.0,37,1,self-employed,debt consolidation,0.616,0.1803,493,approve,0
+63,76600.0,20400.0,34,1,self-employed,education,0.215,0.086,554,approve,0
+35,36600.0,3300.0,15,0,employed,education,0.096,0.0788,561,approve,0
+46,43900.0,37700.0,25,2,employed,medical,0.321,0.456,397,decline,1
+25,28200.0,15300.0,0,0,employed,education,0.168,0.2885,449,decline,1
+61,28900.0,26600.0,37,2,employed,car,0.24,0.2607,459,decline,1
+47,43700.0,37100.0,27,1,self-employed,car,0.183,0.2423,466,approve,0
+47,21500.0,10100.0,25,1,employed,home,0.18,0.2313,471,approve,0
+54,27600.0,23400.0,30,0,employed,medical,0.312,0.2216,475,approve,0
+67,49600.0,7100.0,46,2,employed,home,0.359,0.1324,520,approve,0
+31,28700.0,17300.0,9,1,employed,education,0.154,0.3026,444,decline,1
+69,86800.0,16500.0,44,1,employed,medical,0.161,0.0422,609,approve,0
+23,80200.0,2200.0,0,0,self-employed,education,0.366,0.1923,487,approve,0
+56,,14200.0,28,0,employed,car,0.15,0.0464,602,approve,0
+56,43700.0,30200.0,31,1,employed,car,0.062,0.1702,498,approve,0
+54,49900.0,28000.0,33,0,self-employed,home,0.43,0.2498,463,approve,0
+52,99400.0,18200.0,28,3,employed,medical,0.145,0.1631,502,approve,0
+32,66600.0,27100.0,3,0,employed,education,0.397,0.3456,430,decline,0
+64,61100.0,17900.0,37,1,employed,medical,0.2,0.0697,571,approve,0
+57,35100.0,4300.0,31,1,employed,medical,0.33,0.0937,548,approve,0
+64,75400.0,7100.0,42,0,employed,debt consolidation,0.292,0.0402,613,approve,0
+41,,11200.0,20,1,employed,education,0.043,0.1073,537,approve,0
+28,49600.0,19200.0,6,0,employed,education,0.065,0.1774,495,approve,0
+26,20800.0,4900.0,6,1,employed,education,0.221,0.3288,435,decline,0
+41,63600.0,12700.0,15,1,employed,education,0.438,0.2407,467,approve,0
+42,33200.0,33100.0,14,0,employed,car,0.399,0.4262,405,decline,1
+56,97600.0,21400.0,30,0,self-employed,home,0.084,0.0716,569,approve,0
+30,30900.0,14500.0,4,1,employed,home,0.102,0.2389,468,approve,0
+41,17500.0,27200.0,14,2,employed,education,0.057,0.4551,397,decline,1
+64,32100.0,4600.0,35,0,employed,debt consolidation,0.017,0.0334,627,approve,0
+61,29600.0,12800.0,34,2,employed,medical,0.205,0.1472,511,approve,0
+50,30500.0,9700.0,29,2,employed,medical,0.07,0.1385,516,approve,0
+44,34100.0,21200.0,19,0,self-employed,education,0.403,0.2757,454,decline,0
+69,20200.0,14000.0,44,1,employed,debt consolidation,0.058,0.1255,524,approve,0
+57,36700.0,22000.0,35,1,employed,medical,0.215,0.1125,533,approve,0
+66,32900.0,22300.0,38,0,employed,medical,0.193,0.0911,550,approve,0
+63,41300.0,35200.0,42,0,employed,debt consolidation,0.411,0.3249,437,decline,0
+53,72700.0,22500.0,31,1,unemployed,medical,0.067,0.1433,513,approve,0
+40,86200.0,12500.0,16,0,employed,education,0.106,0.0671,574,approve,0
+32,56700.0,20100.0,8,1,self-employed,home,0.346,0.2768,453,decline,1
+29,57200.0,9900.0,7,0,employed,car,0.378,0.1877,490,approve,0
+42,93200.0,9500.0,19,0,employed,debt consolidation,0.103,0.07,571,approve,0
+61,79300.0,4800.0,40,0,employed,home,0.068,0.0191,668,approve,0
+63,71600.0,31700.0,43,0,employed,medical,0.016,0.1346,518,approve,0
+63,37200.0,35300.0,35,2,employed,medical,0.045,0.3502,428,decline,0
+26,54800.0,26200.0,0,3,self-employed,home,0.472,0.517,379,decline,0
+27,80300.0,27100.0,5,0,employed,car,0.251,0.2198,475,approve,0
+27,32800.0,30100.0,0,2,employed,education,0.274,0.5717,363,decline,1
+23,57200.0,1600.0,0,3,employed,car,0.195,0.2085,480,approve,0
+45,42700.0,32800.0,23,3,employed,medical,0.308,0.465,394,decline,1
+23,49900.0,29900.0,0,1,employed,education,0.224,0.3844,418,decline,0
+27,52600.0,33300.0,1,2,unemployed,car,0.262,0.5187,378,decline,1
+62,57300.0,36700.0,37,0,unemployed,education,0.07,0.2204,475,approve,0
+35,16200.0,27600.0,8,0,self-employed,education,0.166,0.478,390,decline,1
+56,47200.0,15100.0,34,1,self-employed,education,0.497,0.2094,480,approve,0
+34,87100.0,9200.0,7,0,employed,home,0.224,0.1096,535,approve,0
+53,33300.0,5100.0,26,1,employed,car,0.135,0.0826,558,approve,0
+62,72900.0,20300.0,35,0,self-employed,car,0.138,0.0421,609,approve,0
+67,34500.0,34100.0,47,1,employed,education,0.148,0.1522,508,approve,0
+52,71600.0,5300.0,29,1,employed,debt consolidation,0.137,0.0565,587,approve,0
+27,46800.0,32500.0,6,0,employed,education,0.09,0.291,448,decline,1
+43,35000.0,33100.0,14,0,employed,education,0.161,0.1701,498,approve,0
+39,30300.0,13700.0,17,0,self-employed,car,0.424,0.2725,455,decline,0
+51,33800.0,7500.0,31,1,employed,medical,0.318,0.1046,539,approve,0
+38,51800.0,3000.0,12,1,employed,medical,0.175,0.1618,503,approve,0
+51,15100.0,7600.0,22,0,employed,car,0.164,0.2019,483,approve,0
+64,74900.0,7500.0,42,2,employed,debt consolidation,0.119,0.0588,584,approve,0
+69,128800.0,7700.0,42,0,self-employed,debt consolidation,0.461,0.1444,512,approve,1
+64,95500.0,6600.0,42,0,employed,debt consolidation,0.329,0.0574,586,approve,0
+37,91300.0,15400.0,11,0,employed,medical,0.126,0.1351,518,approve,0
+37,68800.0,19100.0,17,0,employed,education,0.305,0.0962,545,approve,0
+47,34600.0,36800.0,25,2,employed,education,0.291,0.4212,407,decline,1
+52,139300.0,37200.0,32,0,employed,education,0.227,0.1064,537,approve,0
+48,121300.0,30300.0,26,0,employed,car,0.047,0.0957,546,approve,0
+46,32600.0,16500.0,19,0,employed,medical,0.307,0.1619,502,approve,0
+23,97000.0,25200.0,0,0,employed,car,0.288,0.2296,471,approve,0
+24,98000.0,2100.0,4,0,employed,car,0.255,0.1257,524,approve,0
+38,32100.0,4900.0,18,1,employed,debt consolidation,0.358,0.1917,488,approve,1
+47,75400.0,34500.0,22,1,employed,medical,0.159,0.2205,475,approve,0
+59,45500.0,26100.0,31,1,self-employed,car,0.212,0.1389,516,approve,0
+28,22700.0,25200.0,1,0,self-employed,debt consolidation,0.339,0.548,370,decline,1
+43,70600.0,4700.0,14,2,employed,education,0.262,0.148,510,approve,0
+34,46100.0,23500.0,12,0,employed,medical,0.453,0.3423,431,decline,0
+66,88900.0,34200.0,38,1,employed,education,0.119,0.1032,540,approve,0
+49,46900.0,31900.0,27,0,unemployed,home,0.084,0.2685,456,decline,0
+45,73800.0,33100.0,25,1,employed,car,0.092,0.1402,515,approve,0
+43,55400.0,24500.0,21,2,employed,home,0.387,0.3139,440,decline,1
+59,55200.0,7300.0,37,0,employed,home,0.03,0.0283,639,approve,0
+56,21400.0,38800.0,28,1,employed,education,0.193,0.6395,343,decline,1
+53,,16600.0,32,1,employed,education,0.081,0.0719,568,approve,0
+48,63900.0,13200.0,21,1,employed,education,0.135,0.0881,552,approve,0
+33,48400.0,24500.0,12,0,employed,medical,0.122,0.1957,486,approve,0
+51,19900.0,30000.0,31,0,employed,home,0.45,0.5892,358,decline,1
+55,36300.0,27900.0,31,0,employed,car,0.472,0.2955,447,decline,1
+55,93300.0,36400.0,35,0,unemployed,education,0.096,0.1885,489,approve,0
+24,34500.0,32800.0,0,0,employed,car,0.038,0.3418,431,decline,1
+35,44400.0,3600.0,10,0,employed,medical,0.102,0.1414,514,approve,0
+51,29700.0,22800.0,27,0,employed,debt consolidation,0.091,0.1006,542,approve,1
+68,55700.0,15900.0,42,0,employed,car,0.588,0.1114,534,approve,0
+29,78100.0,14600.0,2,1,employed,debt consolidation,0.607,0.3367,433,decline,0
+57,65000.0,16500.0,31,1,employed,education,0.325,0.1099,535,approve,0
+39,32100.0,34900.0,14,0,employed,education,0.457,0.4532,397,decline,0
+22,47800.0,35400.0,1,1,employed,car,0.093,0.3552,427,decline,1
+21,47700.0,7300.0,0,1,employed,debt consolidation,0.098,0.1985,485,approve,0
+64,35700.0,30900.0,43,1,employed,medical,0.099,0.2579,460,decline,1
+54,,15200.0,29,0,employed,debt consolidation,0.238,0.1212,527,approve,0
+66,56700.0,40000.0,40,0,unemployed,home,0.206,0.2459,465,approve,0
+51,57200.0,5200.0,23,0,self-employed,car,0.209,0.078,562,approve,0
+25,70700.0,5600.0,0,1,employed,home,0.112,0.1559,506,approve,0
+30,53400.0,34600.0,4,0,self-employed,medical,0.227,0.4216,407,decline,1
+56,,20000.0,27,0,self-employed,debt consolidation,0.109,0.07,571,approve,0
+30,23200.0,35000.0,8,1,unemployed,education,0.412,0.7152,317,decline,1
+40,71700.0,19900.0,12,1,unemployed,car,0.265,0.2962,446,decline,0
+56,37200.0,34200.0,35,0,employed,education,0.129,0.1568,505,approve,0
+62,36500.0,22300.0,33,0,employed,car,0.181,0.0696,571,approve,0
+45,86800.0,32600.0,25,0,employed,home,0.246,0.1396,515,approve,0
+55,114800.0,16000.0,29,2,employed,home,0.18,0.0977,544,approve,1
+22,177800.0,13800.0,0,0,employed,home,0.034,0.1021,541,approve,0
+27,87400.0,19500.0,6,1,employed,medical,0.339,0.2904,448,decline,0
+69,31400.0,27300.0,46,1,employed,home,0.327,0.1658,500,approve,0
+32,26200.0,27400.0,9,0,employed,medical,0.045,0.4104,410,decline,0
+23,40500.0,27400.0,3,0,employed,education,0.477,0.4825,389,decline,0
+49,55300.0,17000.0,22,0,employed,education,0.057,0.0651,576,approve,0
+45,70500.0,6400.0,17,0,employed,debt consolidation,0.245,0.1265,523,approve,0
+50,53100.0,24800.0,29,0,employed,car,0.139,0.0588,584,approve,0
+68,57800.0,12700.0,41,1,employed,medical,0.436,0.1191,528,approve,0
+64,18500.0,17200.0,44,0,employed,debt consolidation,0.021,0.1271,523,approve,0
+38,42300.0,37600.0,9,0,unemployed,medical,0.218,0.4874,388,decline,1
+50,37300.0,18500.0,26,0,employed,medical,0.09,0.087,553,approve,0
+61,30300.0,19900.0,38,0,self-employed,debt consolidation,0.122,0.1241,525,approve,0
+36,32500.0,20500.0,11,0,employed,car,0.334,0.2228,474,approve,0
+59,65000.0,20400.0,37,1,employed,education,0.172,0.0446,605,approve,0
+60,74000.0,31700.0,36,0,employed,education,0.31,0.1182,529,approve,0
+56,47600.0,10300.0,30,0,employed,education,0.235,0.104,539,approve,0
+65,24000.0,17700.0,44,0,unemployed,car,0.079,0.2509,463,decline,0
+30,53400.0,20800.0,10,0,employed,home,0.035,0.1216,527,approve,0
+63,84500.0,5500.0,43,0,employed,medical,0.414,0.067,574,approve,0
+57,51400.0,13500.0,36,1,employed,car,0.172,0.0498,597,approve,0
+37,47600.0,2000.0,12,0,employed,home,0.202,0.0785,562,approve,0
+24,24900.0,18000.0,0,0,unemployed,home,0.161,0.4914,386,decline,1
+67,24000.0,13800.0,41,1,employed,car,0.281,0.1008,542,approve,0
+41,30300.0,3400.0,17,1,employed,debt consolidation,0.151,0.1763,495,approve,1
+24,82000.0,22500.0,2,0,self-employed,debt consolidation,0.383,0.3584,426,decline,1
+56,154300.0,26600.0,36,0,unemployed,car,0.315,0.1615,503,approve,0
+29,23800.0,16600.0,6,2,self-employed,home,0.04,0.3995,413,decline,1
+34,62700.0,9400.0,8,0,employed,debt consolidation,0.119,0.0759,564,approve,0
+22,36300.0,11700.0,0,1,employed,medical,0.199,0.2813,452,decline,1
+51,65600.0,30000.0,24,0,employed,medical,0.223,0.1494,509,approve,0
+56,25100.0,8300.0,27,0,employed,home,0.244,0.0876,553,approve,0
+60,75700.0,31600.0,36,0,unemployed,debt consolidation,0.011,0.1566,505,approve,0
+57,97000.0,30500.0,29,1,employed,medical,0.133,0.1969,485,approve,0
+44,58400.0,2900.0,21,0,unemployed,car,0.127,0.1448,512,approve,0
+67,73900.0,25300.0,40,0,self-employed,medical,0.287,0.1361,517,approve,0
+24,90200.0,39100.0,3,1,employed,medical,0.364,0.4798,390,decline,1
+59,71000.0,14100.0,39,1,unemployed,education,0.227,0.1119,533,approve,0
+58,106300.0,16400.0,37,0,employed,debt consolidation,0.37,0.1003,542,approve,0
+28,28400.0,13700.0,6,0,self-employed,car,0.065,0.2379,468,approve,1
+52,28200.0,2000.0,24,0,employed,debt consolidation,0.123,0.0709,569,approve,0
+62,48300.0,15400.0,40,2,unemployed,home,0.09,0.1429,513,approve,0
+27,23200.0,6600.0,3,0,employed,medical,0.211,0.3065,443,decline,0
+23,103000.0,32200.0,0,1,employed,car,0.397,0.3887,417,decline,1
+54,86500.0,18100.0,31,0,self-employed,debt consolidation,0.201,0.0823,558,approve,0
+54,34000.0,21700.0,31,1,employed,education,0.188,0.0897,551,approve,0
+66,21900.0,15100.0,39,1,employed,car,0.439,0.1879,490,approve,0
+29,39500.0,31300.0,8,0,employed,education,0.36,0.449,399,decline,0
+62,57500.0,11300.0,37,2,self-employed,debt consolidation,0.172,0.0857,555,approve,0
+30,62200.0,17000.0,8,1,self-employed,home,0.347,0.2748,454,decline,0
+66,123500.0,27100.0,44,1,employed,home,0.407,0.1785,494,approve,0
+62,59600.0,23300.0,36,1,employed,debt consolidation,0.338,0.1429,513,approve,0
+43,92000.0,21600.0,19,2,employed,debt consolidation,0.138,0.1625,502,approve,1
+27,38500.0,21600.0,5,1,employed,debt consolidation,0.408,0.4406,401,decline,0
+53,54300.0,29400.0,25,0,unemployed,car,0.095,0.1851,491,approve,0
+53,31000.0,34300.0,30,2,self-employed,home,0.048,0.3212,438,decline,0
+50,121600.0,24100.0,27,1,employed,debt consolidation,0.098,0.11,535,approve,0
+25,75200.0,35300.0,0,0,self-employed,medical,0.458,0.5057,382,decline,1
+42,36800.0,13500.0,14,1,employed,home,0.058,0.1343,518,approve,0
+54,87400.0,17400.0,32,2,employed,car,0.098,0.0985,544,approve,0
+46,41600.0,36900.0,21,0,employed,medical,0.39,0.4091,410,decline,1
+52,22400.0,11100.0,29,0,employed,home,0.373,0.1948,486,approve,0
+48,,25700.0,26,0,self-employed,home,0.357,0.1924,487,approve,0
+22,83900.0,13500.0,0,2,employed,debt consolidation,0.288,0.2395,467,approve,1
+27,60400.0,3600.0,1,2,employed,medical,0.253,0.2217,474,approve,0
+47,45800.0,24300.0,27,0,employed,medical,0.349,0.1865,490,approve,0
+60,49700.0,33200.0,39,1,employed,education,0.287,0.1589,504,approve,0
+62,37400.0,5400.0,35,3,employed,education,0.352,0.1606,503,approve,0
+56,24600.0,23400.0,29,1,unemployed,car,0.161,0.332,434,decline,1
+37,138900.0,34500.0,11,0,employed,home,0.069,0.2241,473,approve,1
+48,48700.0,39900.0,21,1,employed,car,0.37,0.3666,423,decline,0
+21,83400.0,24200.0,0,1,employed,education,0.153,0.1722,497,approve,0
+45,31500.0,22900.0,24,0,employed,car,0.159,0.1192,528,approve,0
+51,77900.0,15800.0,24,0,employed,debt consolidation,0.232,0.1011,542,approve,0
+50,31700.0,23600.0,25,0,employed,car,0.37,0.2158,477,approve,0
+63,24300.0,4900.0,40,0,employed,home,0.181,0.0491,598,approve,0
+38,19800.0,24300.0,15,0,employed,medical,0.158,0.3334,434,decline,1
+29,70400.0,24600.0,6,0,employed,medical,0.205,0.1872,490,approve,0
+56,32700.0,13800.0,34,1,employed,medical,0.203,0.0708,570,approve,0
+23,66800.0,1600.0,0,0,employed,education,0.087,0.0731,567,approve,0
+39,45300.0,28800.0,13,1,employed,education,0.296,0.2952,447,decline,0
+31,46900.0,27500.0,2,0,unemployed,home,0.217,0.415,409,decline,0
+39,75400.0,24400.0,15,0,self-employed,home,0.287,0.183,492,approve,0
+47,90200.0,2700.0,20,1,employed,debt consolidation,0.12,0.0734,567,approve,0
+34,39300.0,12300.0,13,0,self-employed,education,0.09,0.1474,510,approve,0
+56,28100.0,28400.0,31,0,employed,medical,0.286,0.4228,406,decline,0
+60,37000.0,37500.0,40,2,employed,car,0.085,0.2831,451,decline,0
+50,,10500.0,29,0,self-employed,car,0.216,0.0835,557,approve,0
+48,,25300.0,26,0,employed,home,0.028,0.0871,553,approve,0
+55,105100.0,20500.0,31,1,employed,medical,0.552,0.2025,483,approve,0
+30,58800.0,15300.0,1,2,employed,education,0.285,0.2479,464,approve,1
+66,56700.0,10000.0,40,1,employed,debt consolidation,0.339,0.0756,564,approve,0
+23,66800.0,12900.0,2,0,employed,home,0.226,0.143,513,approve,0
+39,40300.0,37400.0,10,0,self-employed,home,0.434,0.5165,379,decline,0
+61,39400.0,8700.0,40,1,employed,debt consolidation,0.042,0.0256,646,approve,0
+27,38400.0,11000.0,4,2,employed,medical,0.232,0.3795,419,decline,1
+46,43200.0,12200.0,17,0,employed,education,0.418,0.1734,497,approve,0
+39,52300.0,2500.0,18,0,employed,education,0.164,0.0449,604,approve,0
+62,50100.0,14100.0,37,0,employed,education,0.204,0.0385,616,approve,0
+41,51500.0,18800.0,12,0,employed,debt consolidation,0.301,0.1681,499,approve,0
+38,56400.0,25800.0,12,1,employed,education,0.118,0.2031,483,approve,0
+35,59400.0,4400.0,12,1,employed,debt consolidation,0.032,0.0946,547,approve,0
+25,43500.0,26700.0,1,1,employed,car,0.247,0.3185,439,decline,1
+66,27800.0,16600.0,37,0,self-employed,debt consolidation,0.171,0.1384,516,approve,0
+63,42100.0,31800.0,37,0,unemployed,car,0.33,0.2603,459,decline,1
+23,32600.0,10500.0,2,2,employed,home,0.377,0.4728,392,decline,1
+51,41700.0,17800.0,30,0,self-employed,medical,0.213,0.1055,538,approve,0
+49,43600.0,9300.0,27,0,employed,medical,0.296,0.0835,557,approve,0
+67,50100.0,33400.0,43,0,self-employed,car,0.294,0.1458,511,approve,0
+37,42000.0,5700.0,12,1,self-employed,home,0.022,0.1387,516,approve,0
+33,61800.0,30300.0,11,0,employed,debt consolidation,0.339,0.242,466,approve,0
+28,117600.0,27300.0,8,1,unemployed,home,0.288,0.3552,427,decline,0
+54,75200.0,5800.0,34,1,self-employed,debt consolidation,0.13,0.0771,563,approve,0
+55,56400.0,21400.0,29,1,employed,car,0.257,0.1201,528,approve,0
+28,90000.0,39600.0,0,1,employed,debt consolidation,0.105,0.2714,455,decline,0
+62,15800.0,3600.0,39,0,employed,car,0.218,0.1202,527,approve,0
+31,34900.0,13500.0,4,0,unemployed,home,0.353,0.3615,425,decline,1
+56,39500.0,1300.0,27,0,employed,medical,0.357,0.0823,558,approve,0
+68,163200.0,27800.0,40,1,unemployed,car,0.164,0.147,511,approve,0
+21,58300.0,29800.0,0,1,employed,education,0.032,0.2425,466,approve,1
+34,43700.0,1200.0,8,4,employed,medical,0.115,0.2552,461,decline,1
+39,37400.0,34500.0,13,2,employed,medical,0.331,0.5097,381,decline,1
+48,46700.0,27400.0,27,1,employed,debt consolidation,0.074,0.1466,511,approve,0
+52,77900.0,27800.0,27,1,employed,debt consolidation,0.159,0.1628,502,approve,0
+55,74200.0,32900.0,28,1,employed,medical,0.178,0.195,486,approve,0
+53,27600.0,35100.0,33,2,self-employed,education,0.535,0.5687,364,decline,0
+35,18300.0,6100.0,14,0,employed,medical,0.178,0.2488,464,approve,0
+32,25100.0,11700.0,3,1,employed,car,0.143,0.2467,464,approve,0
+33,23300.0,20600.0,9,0,employed,debt consolidation,0.308,0.3889,416,decline,1
+36,58100.0,25000.0,12,1,employed,car,0.081,0.13,521,approve,0
+58,48500.0,29600.0,29,1,employed,home,0.122,0.1526,508,approve,0
+58,,38000.0,36,0,employed,debt consolidation,0.233,0.1537,507,approve,0
+66,49800.0,18900.0,46,0,unemployed,car,0.278,0.1681,499,approve,0
+40,37300.0,33600.0,16,1,employed,education,0.074,0.2242,473,approve,0
+59,68900.0,12900.0,32,1,employed,debt consolidation,0.3,0.1006,542,approve,0
+27,16600.0,33400.0,0,1,employed,medical,0.202,0.7404,308,decline,1
+26,107500.0,37000.0,5,0,employed,education,0.564,0.4009,413,decline,1
+64,86300.0,13600.0,35,0,employed,medical,0.326,0.072,568,approve,0
+61,60100.0,17900.0,32,0,employed,medical,0.282,0.1101,535,approve,0
+38,44000.0,12100.0,18,0,employed,debt consolidation,0.094,0.0647,577,approve,0
+55,59400.0,9900.0,30,1,self-employed,car,0.419,0.1897,489,approve,0
+27,21800.0,1700.0,5,0,employed,debt consolidation,0.257,0.3126,441,decline,1
+61,21100.0,36700.0,39,2,employed,home,0.191,0.5417,372,decline,1
+61,39400.0,11500.0,34,0,employed,car,0.259,0.0651,576,approve,0
+51,46300.0,29000.0,29,0,employed,car,0.184,0.1151,531,approve,0
+65,38700.0,1600.0,40,0,employed,car,0.317,0.0578,585,approve,0
+38,80000.0,24800.0,14,1,employed,education,0.083,0.1303,521,approve,1
+61,70700.0,13200.0,39,0,employed,medical,0.133,0.0366,620,approve,0
+39,,39200.0,16,1,employed,debt consolidation,0.077,0.2067,481,approve,1
+60,60100.0,9900.0,38,0,unemployed,debt consolidation,0.317,0.1396,515,approve,1
+40,39700.0,19800.0,18,0,employed,medical,0.37,0.2199,475,approve,1
+55,45000.0,18400.0,32,0,employed,medical,0.104,0.0807,559,approve,0
+65,42500.0,36600.0,44,0,self-employed,car,0.379,0.2568,461,decline,0
+44,47200.0,14400.0,22,0,employed,home,0.251,0.1044,539,approve,0
+37,71800.0,29300.0,16,0,employed,education,0.437,0.2788,452,decline,1
+27,57200.0,31900.0,0,1,employed,education,0.154,0.3396,432,decline,0
+43,81700.0,12700.0,19,1,employed,car,0.109,0.1257,524,approve,0
+26,53600.0,14900.0,1,1,employed,car,0.037,0.1779,494,approve,0
+38,54000.0,25600.0,18,0,employed,medical,0.179,0.1624,502,approve,0
+63,64300.0,38600.0,40,0,self-employed,home,0.108,0.1327,519,approve,0
+55,58100.0,37000.0,33,0,employed,car,0.112,0.0712,569,approve,0
+31,54700.0,28400.0,2,1,unemployed,medical,0.031,0.4477,399,decline,0
+31,43700.0,16200.0,2,0,employed,home,0.297,0.2157,477,approve,0
+46,33800.0,3000.0,26,0,self-employed,debt consolidation,0.116,0.0638,578,approve,0
+51,54000.0,5100.0,26,0,employed,medical,0.503,0.1564,505,approve,0
+24,,14000.0,1,2,employed,car,0.25,0.291,448,decline,1
+23,107600.0,20400.0,0,0,employed,education,0.24,0.209,480,approve,0
+49,42500.0,3100.0,29,0,self-employed,car,0.191,0.0576,586,approve,0
+53,42200.0,12000.0,31,0,employed,home,0.433,0.139,515,approve,0
+65,87400.0,38800.0,43,1,employed,debt consolidation,0.365,0.1937,487,approve,0
+54,63300.0,26900.0,30,0,employed,debt consolidation,0.102,0.0786,561,approve,0
+42,70500.0,2400.0,18,0,unemployed,education,0.042,0.1478,510,approve,0
+42,47400.0,18700.0,21,1,employed,medical,0.151,0.1999,484,approve,0
+64,51900.0,8200.0,38,1,employed,car,0.154,0.0332,627,approve,0
+21,28400.0,28100.0,0,0,employed,home,0.22,0.5982,355,decline,0
+45,27900.0,20200.0,19,1,self-employed,medical,0.27,0.3024,444,decline,0
+55,,10800.0,27,0,employed,car,0.305,0.109,535,approve,0
+61,25300.0,6000.0,35,0,employed,home,0.272,0.0668,574,approve,0
+26,57400.0,36400.0,2,1,employed,home,0.135,0.3496,429,decline,0
+37,76800.0,16700.0,16,0,self-employed,home,0.377,0.2087,480,approve,0
+68,59300.0,26800.0,48,1,employed,home,0.15,0.1031,540,approve,0
+48,40400.0,30900.0,19,0,employed,home,0.056,0.1364,517,approve,0
+33,58500.0,32300.0,9,0,employed,debt consolidation,0.287,0.2372,468,approve,0
+69,67800.0,25900.0,44,0,employed,car,0.212,0.0782,562,approve,0
+32,28400.0,3200.0,9,2,employed,home,0.192,0.2711,455,decline,0
+30,47000.0,26900.0,10,0,employed,debt consolidation,0.241,0.2101,479,approve,0
+56,36100.0,20400.0,27,0,employed,medical,0.037,0.0828,557,approve,0
+50,49900.0,4400.0,21,1,employed,home,0.099,0.0664,575,approve,0
+35,49300.0,33300.0,15,0,self-employed,education,0.324,0.2403,467,approve,0
+51,60400.0,23100.0,30,3,employed,car,0.443,0.323,437,decline,1
+58,45300.0,4500.0,36,1,unemployed,car,0.13,0.0973,545,approve,0
+47,35000.0,18600.0,25,0,employed,home,0.129,0.0788,561,approve,0
+63,140900.0,32800.0,40,0,employed,medical,0.216,0.1379,516,approve,0
+63,63500.0,23200.0,36,2,employed,education,0.351,0.1917,488,approve,0
+57,154000.0,38700.0,29,0,employed,medical,0.291,0.1771,495,approve,0
+32,22100.0,8000.0,11,0,employed,car,0.251,0.2298,471,approve,0
+52,34600.0,6600.0,32,0,self-employed,car,0.532,0.1876,490,approve,0
+59,26700.0,36800.0,39,0,employed,home,0.061,0.3812,419,decline,0
+35,76700.0,25600.0,7,1,employed,medical,0.132,0.2563,461,decline,0
+35,44300.0,31100.0,14,0,employed,debt consolidation,0.238,0.1871,490,approve,0
+41,81400.0,38900.0,15,0,employed,car,0.268,0.1534,507,approve,1
+34,58800.0,34800.0,7,1,employed,car,0.395,0.4569,396,decline,1
+58,40200.0,10500.0,33,1,self-employed,medical,0.189,0.0932,548,approve,0
+34,40700.0,19800.0,7,0,employed,debt consolidation,0.277,0.2307,471,approve,0
+33,121400.0,4700.0,13,2,employed,medical,0.268,0.1955,486,approve,0
+33,97000.0,5200.0,8,0,employed,education,0.28,0.1619,502,approve,0
+41,63100.0,34500.0,13,0,employed,car,0.056,0.1467,511,approve,0
+56,67900.0,7000.0,33,1,employed,car,0.237,0.0815,559,approve,0
+60,69000.0,26800.0,40,1,employed,education,0.412,0.1712,498,approve,0
+41,136400.0,17100.0,14,0,employed,medical,0.393,0.1522,508,approve,1
+51,32200.0,37400.0,30,0,employed,debt consolidation,0.106,0.1827,492,approve,0
+62,45600.0,23800.0,36,0,self-employed,debt consolidation,0.215,0.1215,527,approve,0
+36,57200.0,5500.0,14,0,self-employed,home,0.088,0.0818,558,approve,0
+64,23100.0,28300.0,42,1,employed,education,0.042,0.3608,425,decline,0
+60,49200.0,22700.0,33,0,employed,education,0.186,0.0906,550,approve,0
+40,29800.0,39500.0,20,0,employed,car,0.152,0.3725,422,decline,0
+63,43100.0,2200.0,35,1,employed,home,0.312,0.0701,570,approve,0
+54,27300.0,16400.0,31,2,employed,debt consolidation,0.168,0.2102,479,approve,1
+44,33100.0,28300.0,21,0,self-employed,home,0.22,0.2035,482,approve,0
+67,49500.0,28400.0,44,2,employed,education,0.071,0.2025,483,approve,0
+46,21100.0,28000.0,18,0,employed,medical,0.102,0.4712,392,decline,1
+27,15300.0,37100.0,1,0,employed,education,0.118,0.6826,329,decline,1
+58,88300.0,27100.0,36,0,employed,education,0.389,0.1435,513,approve,0
+38,48000.0,22500.0,15,0,employed,education,0.245,0.1314,520,approve,0
+29,42400.0,25100.0,8,1,employed,debt consolidation,0.441,0.4376,402,decline,1
+22,55300.0,15600.0,1,2,self-employed,education,0.238,0.3066,443,decline,1
+54,35500.0,25200.0,28,0,self-employed,car,0.121,0.1078,536,approve,0
+55,55300.0,7600.0,26,0,employed,car,0.072,0.0381,617,approve,0
+50,41600.0,7100.0,22,0,employed,debt consolidation,0.46,0.2131,478,approve,1
+45,34000.0,12400.0,20,1,employed,education,0.323,0.1771,495,approve,0
+21,57900.0,39800.0,0,0,employed,debt consolidation,0.081,0.2947,447,decline,0
+66,69100.0,4900.0,41,2,employed,home,0.293,0.1116,534,approve,0
+22,57200.0,22900.0,0,0,self-employed,debt consolidation,0.185,0.2231,474,approve,0
+68,66000.0,15300.0,43,0,employed,home,0.398,0.0535,591,approve,0
+66,46600.0,32200.0,38,1,employed,debt consolidation,0.237,0.202,483,approve,0
+58,35100.0,25400.0,30,3,employed,car,0.194,0.2749,454,decline,1
+44,51400.0,3500.0,19,0,employed,education,0.009,0.0448,605,approve,0
+29,49600.0,2000.0,0,0,employed,medical,0.137,0.1204,527,approve,0
+47,22300.0,8200.0,18,0,self-employed,debt consolidation,0.205,0.1783,494,approve,0
+33,30500.0,3400.0,8,3,employed,debt consolidation,0.321,0.346,430,decline,0
+33,49200.0,26800.0,12,0,employed,education,0.244,0.2093,480,approve,0
+63,60600.0,6600.0,34,1,employed,education,0.094,0.031,632,approve,0
+61,33600.0,35700.0,39,1,self-employed,home,0.074,0.2031,483,approve,1
+44,28800.0,31200.0,18,2,employed,education,0.084,0.4521,398,decline,1
+40,64900.0,36400.0,19,1,employed,medical,0.134,0.2495,463,approve,0
+35,65100.0,15700.0,6,0,employed,medical,0.395,0.2152,477,approve,0
+48,54000.0,33000.0,19,0,employed,debt consolidation,0.423,0.3307,435,decline,0
+33,80400.0,29400.0,7,0,self-employed,home,0.314,0.3008,445,decline,0
+36,27300.0,6300.0,10,2,employed,debt consolidation,0.199,0.2686,456,decline,0
+66,28700.0,22600.0,37,0,employed,education,0.196,0.0996,543,approve,1
+54,39100.0,5000.0,34,1,employed,debt consolidation,0.164,0.0441,606,approve,0
+57,37000.0,17900.0,29,0,employed,home,0.207,0.0732,567,approve,0
+67,58900.0,36800.0,47,0,self-employed,home,0.132,0.1221,526,approve,1
+42,59800.0,33000.0,14,1,employed,car,0.27,0.2353,469,approve,1
+48,43000.0,10000.0,20,2,employed,car,0.318,0.2367,468,approve,0
+52,94000.0,28000.0,25,0,employed,debt consolidation,0.125,0.1158,531,approve,0
+68,63300.0,29000.0,43,0,unemployed,medical,0.161,0.1914,488,approve,0
+67,59700.0,36700.0,45,0,self-employed,car,0.235,0.1359,517,approve,0
+69,59900.0,7700.0,44,0,employed,medical,0.068,0.0371,619,approve,0
+45,38000.0,33600.0,16,0,employed,home,0.349,0.2628,458,decline,1
+37,42800.0,11100.0,14,2,employed,debt consolidation,0.301,0.2732,454,decline,1
+50,38000.0,24100.0,26,0,employed,debt consolidation,0.341,0.1843,491,approve,0
+65,61700.0,25800.0,42,0,unemployed,car,0.285,0.1631,502,approve,0
+55,56700.0,11900.0,26,0,self-employed,debt consolidation,0.523,0.2023,483,approve,0
+53,45300.0,33300.0,27,0,self-employed,home,0.197,0.1861,490,approve,0
+45,54200.0,35600.0,16,0,employed,medical,0.534,0.3981,414,decline,1
+60,55000.0,5100.0,36,1,employed,education,0.571,0.14,515,approve,0
+42,34100.0,4700.0,18,0,employed,education,0.105,0.1064,537,approve,0
+22,24200.0,26600.0,0,0,self-employed,car,0.215,0.5036,383,decline,1
+65,92700.0,38600.0,38,0,employed,medical,0.335,0.2062,481,approve,0
+45,26100.0,30100.0,16,2,employed,medical,0.481,0.6636,335,decline,1
+36,50500.0,24300.0,9,0,employed,car,0.179,0.1161,530,approve,0
+61,38500.0,32200.0,39,0,employed,home,0.022,0.1163,530,approve,0
+30,81000.0,9600.0,6,1,employed,medical,0.153,0.1627,502,approve,1
+38,34800.0,25400.0,14,0,employed,medical,0.186,0.2121,479,approve,0
+59,151500.0,5500.0,31,2,employed,home,0.113,0.0705,570,approve,0
+44,34700.0,20500.0,22,0,self-employed,medical,0.148,0.1431,513,approve,0
+27,14300.0,37400.0,1,0,self-employed,home,0.154,0.7038,321,decline,1
+69,107600.0,35700.0,40,0,unemployed,debt consolidation,0.134,0.193,487,approve,0
+48,46800.0,2500.0,21,4,employed,debt consolidation,0.349,0.2311,471,approve,1
+26,,28400.0,0,0,self-employed,home,0.203,0.4185,408,decline,1
+33,40600.0,26300.0,11,1,employed,car,0.493,0.4167,408,decline,1
+37,81600.0,4000.0,15,0,employed,debt consolidation,0.187,0.0553,589,approve,0
+67,15500.0,10700.0,47,0,employed,education,0.461,0.1834,492,approve,1
+56,20300.0,35000.0,36,0,employed,home,0.156,0.5006,384,decline,1
+48,63800.0,12200.0,23,1,employed,education,0.185,0.0928,548,approve,0
+39,23800.0,21700.0,14,0,employed,home,0.254,0.1855,491,approve,1
+28,37400.0,31900.0,0,0,employed,medical,0.178,0.4643,394,decline,1
+61,29500.0,13500.0,38,1,employed,education,0.262,0.0726,568,approve,0
+42,96500.0,34500.0,18,0,employed,medical,0.132,0.1973,485,approve,0
+41,31200.0,25400.0,13,0,self-employed,debt consolidation,0.057,0.2289,472,approve,1
+53,47700.0,37400.0,26,0,unemployed,car,0.313,0.3218,438,decline,0
+27,32100.0,34700.0,4,0,employed,home,0.228,0.5003,384,decline,0
+35,105700.0,35900.0,8,0,employed,home,0.051,0.2543,462,decline,0
+65,38500.0,10600.0,37,1,employed,education,0.193,0.0306,633,approve,0
+22,53100.0,23800.0,0,2,self-employed,medical,0.324,0.4351,403,decline,0
+22,31600.0,34500.0,0,1,employed,home,0.238,0.5865,359,decline,1
+41,75300.0,14200.0,21,0,employed,medical,0.403,0.1721,497,approve,0
+52,89800.0,37100.0,30,1,employed,car,0.187,0.1469,511,approve,0
+31,63000.0,22400.0,2,1,self-employed,debt consolidation,0.041,0.2172,476,approve,0
+49,55000.0,36400.0,23,0,self-employed,car,0.166,0.1544,507,approve,0
+50,19200.0,26400.0,22,1,employed,education,0.341,0.4372,402,decline,0
+64,33900.0,36500.0,36,0,employed,medical,0.128,0.2459,465,approve,0
+66,84100.0,8800.0,46,0,employed,education,0.06,0.0295,636,approve,0
+60,41400.0,2400.0,32,0,employed,home,0.186,0.0386,616,approve,0
+25,35700.0,38200.0,0,1,employed,home,0.01,0.4177,408,decline,0
+52,40300.0,22900.0,31,0,employed,home,0.252,0.1043,539,approve,0
+28,31700.0,34600.0,3,1,employed,car,0.176,0.517,379,decline,1
+63,54600.0,36900.0,41,0,self-employed,debt consolidation,0.089,0.1517,508,approve,0
+58,37000.0,28300.0,37,1,employed,education,0.309,0.2224,474,approve,0
+43,40600.0,22400.0,18,1,employed,debt consolidation,0.137,0.1511,508,approve,1
+50,33500.0,16600.0,27,2,unemployed,debt consolidation,0.442,0.4014,413,decline,1
+40,43200.0,7500.0,15,1,employed,car,0.181,0.1495,509,approve,0
+21,40300.0,1100.0,0,0,employed,debt consolidation,0.286,0.1797,493,approve,0
+57,86800.0,15900.0,28,2,employed,education,0.228,0.129,522,approve,0
+38,23800.0,23000.0,14,0,employed,car,0.55,0.3425,431,decline,0
+22,59100.0,34400.0,0,1,employed,education,0.59,0.4974,385,decline,0
+23,41600.0,30700.0,1,0,employed,education,0.168,0.3829,418,decline,0
+53,57000.0,23000.0,29,2,employed,home,0.147,0.1355,518,approve,0
+23,45600.0,12100.0,3,1,employed,home,0.409,0.3673,423,decline,1
+21,19000.0,33900.0,1,0,self-employed,debt consolidation,0.051,0.5959,356,decline,1
+40,25900.0,30900.0,12,0,employed,car,0.176,0.5137,380,decline,1
+49,23000.0,4800.0,25,0,employed,medical,0.059,0.1235,525,approve,0
+63,85700.0,11300.0,39,0,self-employed,medical,0.112,0.0464,602,approve,0
+39,29400.0,11600.0,17,0,employed,debt consolidation,0.051,0.1101,535,approve,0
+41,32300.0,14400.0,12,0,employed,medical,0.496,0.2809,452,decline,0
+31,35200.0,12500.0,2,1,employed,debt consolidation,0.138,0.2001,484,approve,0
+54,42000.0,22300.0,31,0,employed,medical,0.194,0.0915,549,approve,0
